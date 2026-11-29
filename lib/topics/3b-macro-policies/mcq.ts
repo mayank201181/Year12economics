@@ -2543,7 +2543,7 @@ export const mcqPapers: Paper[] = [
           "Weigh the unemployment drop (~11% to under 4%) against its impact on low-wage workers.",
         ],
         explanation:
-          "Germany's market-based Hartz reforms shortened unemployment benefit durations and expanded flexible 'mini-jobs', helping slash structural unemployment from ~11% to under 4% over the following decade — yet critics highlighted rising low-wage employment and wider income inequality. Confusing Hartz reforms with Quantitative Easing or public infrastructure mixes up distinct policy toolkits.",
+          "Germany's market-based Hartz reforms shortened unemployment benefit durations and expanded flexible 'mini-jobs', helping slash structural unemployment from ~11% in 2005 to under 4% by the late 2010s — yet critics highlighted rising low-wage employment and wider income inequality. Confusing Hartz reforms with Quantitative Easing or public infrastructure mixes up distinct policy toolkits.",
       },
       {
         id: "3b-macro-policies-m6-q09",
@@ -2694,7 +2694,7 @@ export const mcqPapers: Paper[] = [
         options: [
           "Because progressive income taxation had been abolished in both economies prior to 2020",
           "Because Debt-to-GDP ratios had already reached zero, eliminating all sovereign borrowing",
-          "Because base interest rates were already near the zero lower bound, requiring direct income support",
+          "Because base interest rates were already low and were soon cut to the zero lower bound, requiring direct income support",
           "Because supply-side education reforms could close the lockdown output gap within four weeks",
         ],
         answerIndex: 2,
@@ -2703,7 +2703,7 @@ export const mcqPapers: Paper[] = [
           "Contrast what monetary rate cuts versus direct fiscal transfers can achieve during an immediate lockdown slump.",
         ],
         explanation:
-          "With central-bank policy rates already pinned near the **zero lower bound**, conventional interest-rate cuts had minimal room left; direct discretionary fiscal packages ($2.2 trillion US CARES Act; UK Furlough Scheme) sustained household incomes and `AD` directly to avert depression (at the cost of higher Debt-to-GDP). Expecting education reforms to fix a lockdown slump ignores 5–15 year supply-side lags.",
+          "With central-bank policy rates already low and swiftly cut to the **zero lower bound** in March 2020, conventional interest-rate cuts had little room left; direct discretionary fiscal packages ($2.2 trillion US CARES Act; UK Furlough Scheme) sustained household incomes and `AD` directly to avert depression (at the cost of higher Debt-to-GDP). Expecting education reforms to fix a lockdown slump ignores 5–15 year supply-side lags.",
       },
       {
         id: "3b-macro-policies-m6-q16",

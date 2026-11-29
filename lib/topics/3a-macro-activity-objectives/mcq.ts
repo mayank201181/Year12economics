@@ -1030,7 +1030,7 @@ export const mcqPapers: Paper[] = [
         question:
           "In a wealthy economy, every resident earns well above $20/day (PPP), yet 16% of households earn less than 50% of the national median income and struggle to afford internet access, decent housing, or school trips. This situation best illustrates:",
         options: [
-          "Widespread absolute poverty measured by the World Bank $2.15/day extreme line",
+          "Widespread absolute poverty measured by the World Bank $2.15/day (2017 PPP) extreme line",
           "Significant relative poverty despite the near-elimination of extreme absolute poverty",
           "Perfect income equality paired with a Gini coefficient close to zero",
           "Severe structural deflation depressing the national median household income",
@@ -1382,7 +1382,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 0,
         explanation:
-          "**Minimum Income Standards (MIS)** estimates the minimum budget required for a household to attain a socially acceptable standard of living within a specific society — going beyond bare physical survival ($2.15/day World Bank extreme line) while grounding poverty in real-world living costs rather than an arbitrary share of median income.",
+          "**Minimum Income Standards (MIS)** estimates the minimum budget required for a household to attain a socially acceptable standard of living within a specific society — going beyond bare physical survival ($2.15/day (2017 PPP) World Bank extreme line) while grounding poverty in real-world living costs rather than an arbitrary share of median income.",
         hints: [
           "Focus on the phrase 'minimum household budget for a socially acceptable standard of living in a specific society'.",
           "Distinguish this budget-based indicator from the international $2.15/day line and the Gini coefficient.",
@@ -2048,7 +2048,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 3,
         explanation:
-          "Using `CPI = (Cost of Basket in Current Year ÷ Cost of Basket in Base Year) × 100 = (940 ÷ 800) × 100 = 1.175 × 100 =` **117.5**. Adding the $140 dollar rise directly to 100 yields the common trap 140.0 (forgetting to divide by the $800 base cost), while inverting the ratio gives 85.1.",
+          "Using `CPI = (Cost of Basket in Current Year ÷ Cost of Basket in Base Year) × 100 = (940 ÷ 800) × 100 = 1.175 × 100 =` **117.5**. Treating the $140 dollar rise itself as the index number yields the common trap 140.0 (forgetting to divide by the $800 base cost), while inverting the ratio gives 85.1.",
         hints: [
           "Apply CPI = (Basket Cost in 2025 ÷ Basket Cost in Base Year) × 100.",
           "Divide $940 by $800 carefully before multiplying by 100.",
@@ -2422,7 +2422,7 @@ export const mcqPapers: Paper[] = [
         options: [
           "Both absolute poverty and relative poverty fall by exactly half across the population",
           "Absolute poverty stays unchanged while relative poverty falls sharply to near zero",
-          "Absolute poverty falls as families cross the $2.15/day line, while relative poverty stays unchanged",
+          "Absolute poverty falls as families cross the $2.15/day (2017 PPP) line, while relative poverty stays unchanged",
           "Both absolute poverty and relative poverty increase because doubling incomes widens the Gini coefficient",
         ],
         answerIndex: 2,

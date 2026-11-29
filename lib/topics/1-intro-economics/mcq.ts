@@ -1058,7 +1058,7 @@ export const mcqPapers: Paper[] = [
         options: [
           "Keynesian multiplier theory",
           "Doughnut ecological economics",
-          "Classical utility and marginalism",
+          "Marginal utility analysis (marginalism)",
           "Behavioural choice architecture",
         ],
         answerIndex: 2,
@@ -2626,7 +2626,7 @@ export const mcqPapers: Paper[] = [
           "**Anchoring bias** occurs when individuals rely heavily on an initial reference number (here, the $450 crossed-out tag) when judging value, pulling their willingness to pay upward even if the anchor is arbitrary. Students sometimes confuse anchoring with framing or with macroeconomic terms like sticky wages.",
         hints: [
           "Which cognitive bias describes relying too heavily on the very first reference figure presented?",
-          "Think of the ship metaphor used by Kahneman and Tversky for getting mentally fixed on an initial number.",
+          "Think of how a ship's anchor holds it near one spot, just as a first number fixes later judgements.",
         ],
       },
       {
@@ -2830,7 +2830,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 1,
         explanation:
-          "Behavioural choice architecture excels at overcoming friction and status-quo bias (like pension enrolment or default green electricity plans), yet nudges alone cannot stop powerful industrial externalities — where Adam Smith's price signals (carbon taxes, permits) and direct legal regulations remain vital. Students often fall into false binaries, assuming each newer school completely erases all insights from earlier centuries.",
+          "Behavioural choice architecture excels at overcoming friction and status-quo bias (like pension enrolment or default green electricity plans), yet nudges alone cannot stop powerful industrial externalities — where price signals (Pigouvian carbon taxes, tradable permits) and direct legal regulations remain vital. Students often fall into false binaries, assuming each newer school completely erases all insights from earlier centuries.",
         hints: [
           "Ask what nudges do well (gentle everyday inertia) versus what still requires stronger price signals or laws (heavy industrial pollution).",
           "Avoid extreme statements claiming nudges erase scarcity or that prices no longer affect incentives.",

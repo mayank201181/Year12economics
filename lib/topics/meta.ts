@@ -331,7 +331,7 @@ export const TOPIC_META: TopicMeta[] = [
         id: "p3-ten-mark-policy",
         heading: "Mastering the 10-Mark HL Paper 3 Policy Recommendation Question",
         level: "HL",
-        covers: "Structuring the compulsory 10-mark Policy Recommendation (2 per Paper 3, 20/60 marks!): committing to ONE clear policy anchored directly in the stimulus text & your earlier Paper 3 calculations, explaining the exact economic transmission mechanism (with diagram logic), and evaluating stakeholder impacts, short- vs long-run trade-offs, elasticities, and complementary policies to hit Band 8–10.",
+        covers: "Structuring the compulsory 10-mark Policy Recommendation (2 per Paper 3, 20/60 marks!): committing to ONE clear policy anchored directly in the stimulus text & your earlier Paper 3 calculations, explaining the exact economic transmission mechanism (with diagram logic), and evaluating stakeholder impacts, short- vs long-run trade-offs, elasticities, and complementary policies to hit Band 9–10.",
       },
     ],
   },

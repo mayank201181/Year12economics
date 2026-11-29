@@ -7,7 +7,7 @@ export const guide: TopicGuide = {
   icon: "🧮",
   level: "HL",
   summary:
-    "Master IB Economics HL Paper 3 (30% of HL grade, 1h 45m, 60 marks): multi-step quantitative chains across Micro, Macro & Global Economics plus the Band 8–10 blueprint for the compulsory 10-mark Policy Recommendation.",
+    "Master IB Economics HL Paper 3 (30% of HL grade, 1h 45m, 60 marks): multi-step quantitative chains across Micro, Macro & Global Economics plus the Band 9–10 blueprint for the compulsory 10-mark Policy Recommendation.",
   intro:
     "HL Paper 3 is where economics becomes applied quantitative policy analysis. Across **two compulsory 30-mark case studies** (60 marks total, 1 hour 45 minutes), the examiner gives you fresh country or industry data, asks you to calculate elasticities, equilibria, taxes, multipliers, tariffs, or Balance of Payments entries, and finishes **each** question with a compulsory **10-mark Policy Recommendation** (`Recommend`). That means **20 of the 60 marks (one-third of Paper 3!)** come from synthesising your calculations into a sharp, justified policy choice. Nail both the exact algebra and the D-A-T-E-C policy architecture and Paper 3 becomes your highest-scoring paper.",
 
@@ -497,9 +497,9 @@ Let free-trade world price be {{P_w}} (domestic supply {{Q_1}}, demand {{Q_2}}, 
       level: "HL",
       discovery: {
         problem:
-          "Two HL candidates answer the same 10-mark Paper 3 Policy Recommendation: *\"Using the text/data provided and your knowledge of economics, recommend a policy which could be introduced by the government of Valoria to reduce its 6.4% structural unemployment rate and narrow its Gini coefficient of 0.49.\"* Candidate A writes a tidy essay describing five different policies (subsidies, lower interest rates, tariffs, education, minimum wages) with zero numbers from the stimulus. Candidate B commits to ONE primary policy (targeted vocational retraining & regional apprenticeship subsidies), anchors directly in Valoria's `6.4%` structural unemployment, `Gini = 0.49`, `debt-to-GDP = 42%`, and `k = 2.0`, explains the `LRAS`/`AD` transmission, evaluates time lags + fiscal cost + geographic immobility, and adds a complementary transfer buffer. Which candidate enters Band 8–10, and what separates them?",
+          "Two HL candidates answer the same 10-mark Paper 3 Policy Recommendation: *\"Using the text/data provided and your knowledge of economics, recommend a policy which could be introduced by the government of Valoria to reduce its 6.4% structural unemployment rate and narrow its Gini coefficient of 0.49.\"* Candidate A writes a tidy essay describing five different policies (subsidies, lower interest rates, tariffs, education, minimum wages) with zero numbers from the stimulus. Candidate B commits to ONE primary policy (targeted vocational retraining & regional apprenticeship subsidies), anchors directly in Valoria's `6.4%` structural unemployment, `Gini = 0.49`, `debt-to-GDP = 42%`, and `k = 2.0`, explains the `LRAS`/`AD` transmission, evaluates time lags + fiscal cost + geographic immobility, and adds a complementary transfer buffer. Which candidate enters Band 9–10, and what separates them?",
         idea:
-          "Candidate A is capped in **Band 3–4** because IB Paper 3 explicitly penalises 'shopping lists' of generic policies unlinked to the case study. Candidate B hits **Band 8–10 (9–10/10)** by committing clearly to a **single coherent policy recommendation** (optionally supported by a targeted complement), weaving quantitative findings from earlier sub-parts directly into the rationale, unpacking rigorous economic theory/transmission, and evaluating context-specific constraints!",
+          "Candidate A is capped in **Band 3–4** because IB Paper 3 explicitly penalises 'shopping lists' of generic policies unlinked to the case study. Candidate B hits **Band 9–10 (9–10/10)** by committing clearly to a **single coherent policy recommendation** (optionally supported by a targeted complement), weaving quantitative findings from earlier sub-parts directly into the rationale, unpacking rigorous economic theory/transmission, and evaluating context-specific constraints!",
       },
       body: `Each HL Paper 3 exam contains **two compulsory 10-mark Policy Recommendation questions** (\`commandTerm: "Recommend"\`) — worth **20 out of 60 marks (33%)**. Unlike Paper 1 essays, you do **not** bring external real-world examples; instead, your evidence is **the unseen stimulus text, data tables, and the exact calculations you just completed in parts (a)–(e)**!
 
@@ -512,7 +512,7 @@ Let free-trade world price be {{P_w}} (domestic supply {{Q_1}}, demand {{Q_2}}, 
 | **Band 3** | 5–7 | Clear recommended policy justified with accurate economic theory/transmission and explicit references to text/data; some valid strengths/limitations considered, though synthesis or evaluation may be uneven. |
 | **Band 4** | 8–10 | **Fully justified, decisive recommendation** seamlessly anchored in BOTH stimulus text/data AND earlier quantitative findings; thorough causal transmission (with accurate diagram logic); nuanced evaluation of stakeholder impacts, short- vs long-run trade-offs, elasticities/assumptions, and pragmatic complementary measures. |
 
-### The D-A-T-E-C Blueprint for Band 8–10 (15–18 Minutes per 10m Q)
+### The D-A-T-E-C Blueprint for Band 9–10 (15–18 Minutes per 10m Q)
 1. **D — Decide Decisively (2 sentences):** Commit to **ONE primary policy** (e.g., *a targeted $6 bn interventionist capital-spending package on green grids and youth training*, OR *a $25/tonne carbon tax paired with low-income household rebates*). Never hedge with *"the government could do A, B, C, or D."*
 2. **A — Anchor in Stimulus & Your Calculations:** Quote at least **3–4 specific figures** from the tables/extracts and **explicitly reference your own Paper 3 calculations** (e.g., *"Given our calculated multiplier \`k = 2.5\` and $15 bn deflationary gap, a $6 bn injection closes the gap while respecting the low 38% debt-to-GDP ratio"*).
 3. **T — Trace the Transmission Mechanism (+ Diagram Logic):** Explain *how* the policy solves the targeted economic problem step by step, referencing the exact curve shifts (e.g. \`AD\` rightwards along Keynesian \`AS\`, or \`S = MPC\` shifting towards \`MSC\`, or \`LRAS\` shifting rightwards) and explaining why alternative policies fit less well in this context (e.g., monetary policy blocked by a 0.5% zero lower bound).
@@ -522,7 +522,7 @@ Let free-trade world price be {{P_w}} (domestic supply {{Q_1}}, demand {{Q_2}}, 
    - **A**ssumptions & Elasticities (\`PED\` determines whether a carbon tax cuts emissions or mainly raises regressive revenue; high \`MPM\` shrinks actual \`k\`),
    - **P**riorities & Fiscal/External Constraints (opportunity cost, budget deficit, WTO retaliation risk).
 5. **C — Complementary Measure & Reasoned Judgement (3 sentences):** Add ONE targeted complementary policy that directly neutralises your biggest identified limitation (e.g., recycling indirect-tax revenue into lump-sum transfers to offset regressivity) and conclude clearly why the recommended package delivers the strongest net gain.`,
-      diagram: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 320" role="img" aria-label="Five-pillar D-A-T-E-C architecture diagram showing how Decision, Anchor Data, Transmission Mechanism, Evaluation of Trade-offs, and Complementary Policy build from Band 1-2 up to Band 8-10 on HL Paper 3">
+      diagram: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 320" role="img" aria-label="Five-pillar D-A-T-E-C architecture diagram showing how Decision, Anchor Data, Transmission Mechanism, Evaluation of Trade-offs, and Complementary Policy build from Band 1-2 up to Band 9-10 on HL Paper 3">
   <rect width="560" height="320" rx="14" fill="#fffdf8" stroke="#e5dcc8" stroke-width="1.5"/>
   <text x="280" y="25" text-anchor="middle" font-family="system-ui,sans-serif" font-size="14" font-weight="700" fill="#1f2937">D-A-T-E-C Architecture for the 10-Mark Paper 3 Policy Question</text>
   <!-- 5 Pillars -->
@@ -586,14 +586,14 @@ Let free-trade world price be {{P_w}} (domestic supply {{Q_1}}, demand {{Q_2}}, 
   <text x="322" y="282" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9.5" fill="#1e40af">D + A + T (+ partial E)</text>
 
   <rect x="398" y="248" width="142" height="44" rx="6" fill="#d1fae5" stroke="#059669" stroke-width="2"/>
-  <text x="469" y="267" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11.5" font-weight="800" fill="#065f46">Band 8–10 ★</text>
+  <text x="469" y="267" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11.5" font-weight="800" fill="#065f46">Band 9–10 ★</text>
   <text x="469" y="282" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9.5" font-weight="700" fill="#065f46">Full D-A-T-E-C synthesis</text>
 </svg>`,
       diagramCaption:
-        "Hitting Band 8–10 requires all five D-A-T-E-C pillars: commit to one primary policy, anchor it in your calculations and stimulus data, trace the economic transmission, evaluate 2–3 context-specific trade-offs, and pair with a targeted complementary mitigator.",
+        "Hitting Band 9–10 requires all five D-A-T-E-C pillars: commit to one primary policy, anchor it in your calculations and stimulus data, trace the economic transmission, evaluate 2–3 context-specific trade-offs, and pair with a targeted complementary mitigator.",
       workedExamples: [
         {
-          title: "Band 8–10 Policy Blueprint: Republic of Meridia (Deflationary Gap)",
+          title: "Band 9–10 Policy Blueprint: Republic of Meridia (Deflationary Gap)",
           problem:
             "**Stimulus Summary — Republic of Meridia:** Real GDP growth = **0.4%**, CPI inflation = **2.1%**, Deflationary gap = **$15 billion**, Youth unemployment = **16.5%**, Debt-to-GDP = **38%**, Central bank base rate = **0.5%**, Business confidence = low, Multiplier calculated in part (b) = **2.5** (`MPS = 0.15`, `MPT = 0.15`, `MPM = 0.10`).\n\n*Recommend a policy that the government of Meridia could introduce to close its deflationary gap and reduce youth unemployment.* [10 marks]",
           steps: [
@@ -604,7 +604,7 @@ Let free-trade world price be {{P_w}} (domestic supply {{Q_1}}, demand {{Q_2}}, 
             "**C — Complementary Measure & Judgement:** Pair the capital package with temporary **targeted youth hiring tax credits** (faster impact lag to bridge the 12-month construction delay). Overall, targeted fiscal capital spending best aligns Meridia's fiscal headroom, multiplier size, and structural youth needs.",
           ],
           answer:
-            "Band 8–10 structure: Commit to $6 bn targeted fiscal capital + apprenticeship spending, cite k = 2.5, $15 bn gap, 38% debt, 0.5% interest rate, 16.5% youth unemployment, trace AD + LRAS shifts, evaluate lags/import leakages/crowding out, and add a short-run hiring credit complement.",
+            "Band 9–10 structure: Commit to $6 bn targeted fiscal capital + apprenticeship spending, cite k = 2.5, $15 bn gap, 38% debt, 0.5% interest rate, 16.5% youth unemployment, trace AD + LRAS shifts, evaluate lags/import leakages/crowding out, and add a short-run hiring credit complement.",
           yourTurn: {
             question:
               "In the Meridia case above (`$6 billion` fiscal injection, `MPS + MPT = 0.30`), suppose imported capital machinery raises `MPM` from `0.10` to `0.20`. Calculate the **actual total increase in Real GDP** (in $ billion) achieved by the `$6 billion` stimulus.",
@@ -616,7 +616,7 @@ Let free-trade world price be {{P_w}} (domestic supply {{Q_1}}, demand {{Q_2}}, 
         {
           title: "Evaluating Policy Fit: Rejecting a Mismatched Alternative",
           problem:
-            "Why would recommending **expansionary monetary policy (cutting interest rates)** score poorly in Meridia's stimulus, and how can mentioning it briefly actually **strengthen** your Band 8–10 fiscal recommendation?",
+            "Why would recommending **expansionary monetary policy (cutting interest rates)** score poorly in Meridia's stimulus, and how can mentioning it briefly actually **strengthen** your Band 9–10 fiscal recommendation?",
           steps: [
             "Meridia's base interest rate is already **0.5%** (near the zero lower bound) and **business confidence is low** — classical liquidity-trap conditions where cheaper borrowing fails to spur private investment (`I`).",
             "Do NOT waste two paragraphs writing a second recommendation; instead, devote **two crisp contrast sentences** in your rationale explaining why direct fiscal spending outperforms monetary easing given Meridia's exact data (`0.5%` rate vs `38%` debt-to-GDP).",
@@ -737,7 +737,7 @@ Let free-trade world price be {{P_w}} (domestic supply {{Q_1}}, demand {{Q_2}}, 
       "On tariff problems, total deadweight loss equals production DWL `½(Q_3−Q_1)t` PLUS consumption DWL `½(Q_2−Q_4)t`, and CS loss must equal `a + b + c + d`.",
       "Exchange-rate percentage changes are asymmetric: `%Δ(quote currency) = [(e_1 / e_2) − 1] × 100`, not `−%Δ(base currency)`.",
       "On the 10-mark Policy Recommendation, NEVER bring outside real-world examples — synthesise the stimulus text, data tables, and your own earlier Paper 3 calculations.",
-      "Commit to ONE primary policy upfront, justify why it outperforms an alternative in that data context, evaluate 2–3 SLAP trade-offs, and add ONE targeted complementary mitigator to reach Band 8–10.",
+      "Commit to ONE primary policy upfront, justify why it outperforms an alternative in that data context, evaluate 2–3 SLAP trade-offs, and add ONE targeted complementary mitigator to reach Band 9–10.",
     ],
     misconceptions: [
       {
@@ -766,7 +766,7 @@ Let free-trade world price be {{P_w}} (domestic supply {{Q_1}}, demand {{Q_2}}, 
         level: "HL",
       },
       {
-        wrong: "In the 10-mark Paper 3 Policy Question, listing four different government policies shows broader economic knowledge and scores Band 8–10.",
+        wrong: "In the 10-mark Paper 3 Policy Question, listing four different government policies shows broader economic knowledge and scores Band 9–10.",
         right: "Examiners explicitly cap 'shopping-list' answers in Band 3–4. Commit to ONE clear primary policy anchored in the stimulus data, then add at most one targeted complementary mitigator.",
         level: "HL",
       },

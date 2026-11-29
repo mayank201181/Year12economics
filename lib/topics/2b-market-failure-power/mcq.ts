@@ -1568,7 +1568,7 @@ export const mcqPapers: Paper[] = [
           "Link the dynamic fee to internalising the external time-delay imposed on other commuters.",
         ],
         explanation:
-          "ERP gantries make congested expressways **excludable** and charge higher fees during peak hours, forcing motorists to internalise the external congestion and pollution costs imposed on third parties (converting an overused CPR into a priced club/toll good). A frequent trap is claiming pricing eliminates rivalry itself rather than managing rivalrous demand.",
+          "ERP gantries make congested expressways **excludable** and charge higher fees during peak hours, forcing motorists to internalise the external congestion and pollution costs imposed on third parties (converting an overused CPR into a priced, excludable road whose scarce peak capacity is rationed by price). A frequent trap is claiming pricing eliminates rivalry itself rather than managing rivalrous demand.",
       },
       {
         id: "2b-market-failure-power-m4-q12",

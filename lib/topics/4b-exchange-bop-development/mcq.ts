@@ -2276,13 +2276,13 @@ export const mcqPapers: Paper[] = [
           "Why does **Costa Rica** consistently rank far above several much wealthier, higher-HDI industrialised nations on the **Happy Planet Index (HPI)**?",
         options: [
           "HPI ranks nations purely by GNI per capita adjusted for market exchange rates",
-          "HPI divides inequality-adjusted well-being and life expectancy by ecological footprint, penalising high-carbon wealth",
+          "HPI divides well-being and life expectancy by ecological footprint, penalising high-carbon wealth",
           "HPI assigns zero weight to life expectancy and measures only tropical forest area",
           "HPI defines a lower score closer to zero as superior environmental sustainability",
         ],
         answerIndex: 1,
         explanation:
-          "Because `HPI = (Well-being × Life Expectancy × Inequality adjustment) / Ecological Footprint`, countries like Costa Rica that achieve long, healthy, high-well-being lives with a modest **ecological footprint** outscore wealthy nations whose massive carbon and resource consumption inflates the denominator. Thinking lower HPI is better confuses HPI with GII/MPI.",
+          "Because `HPI ≈ (Well-being × Life Expectancy) / Ecological Footprint`, countries like Costa Rica that achieve long, healthy, high-well-being lives with a modest **ecological footprint** outscore wealthy nations whose massive carbon and resource consumption inflates the denominator. Thinking lower HPI is better confuses HPI with GII/MPI.",
         hints: [
           "Check what sits in the *denominator* of the Happy Planet Index formula.",
           "What happens to a country's HPI score when its ecological footprint is very large?",

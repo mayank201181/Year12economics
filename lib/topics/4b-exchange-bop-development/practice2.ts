@@ -514,11 +514,11 @@ export const morePapers: Paper[] = [
         question:
           "Explain how the **Happy Planet Index (HPI)** integrates environmental sustainability into measuring progress, and explain why **Costa Rica** can outrank much wealthier industrialised nations on HPI.",
         modelAnswer:
-          "Unlike HDI, which omits ecological damage completely, the Happy Planet Index computes (Well-being × Life Expectancy × Inequality adjustment) divided by Ecological Footprint, where a higher score reflects stronger sustainable well-being. Placing ecological footprint in the denominator directly measures how efficiently a nation converts planetary resources and carbon emissions into long, equitable, satisfying lives. Costa Rica achieves a life expectancy above 80 years, strong subjective well-being, near-universal literacy, and nearly 100% renewable electricity while maintaining a modest ecological footprint. By contrast, many wealthy industrialised economies achieve high incomes only through massive per-capita carbon emissions and material consumption, inflating their denominator and pulling down their HPI scores.",
+          "Unlike HDI, which omits ecological damage completely, the Happy Planet Index computes (Well-being × Life Expectancy) divided by Ecological Footprint, where a higher score reflects stronger sustainable well-being. Placing ecological footprint in the denominator directly measures how efficiently a nation converts planetary resources and carbon emissions into long, equitable, satisfying lives. Costa Rica achieves a life expectancy above 80 years, strong subjective well-being, near-universal literacy, and nearly 100% renewable electricity while maintaining a modest ecological footprint. By contrast, many wealthy industrialised economies achieve high incomes only through massive per-capita carbon emissions and material consumption, inflating their denominator and pulling down their HPI scores.",
         markScheme: [
           {
-            point: "States the HPI structure: `(Well-being × Life Expectancy × Inequality adjustment) / Ecological Footprint` (higher score = better).",
-            keywords: ["divided by ecological footprint", "higher score", "inequality adjustment"],
+            point: "States the HPI structure: `(Well-being × Life Expectancy) / Ecological Footprint` (higher score = better).",
+            keywords: ["divided by ecological footprint", "higher score", "life expectancy"],
           },
           {
             point: "Explains how the ecological-footprint denominator captures environmental efficiency and sustainability.",

@@ -784,7 +784,7 @@ export const morePapers: Paper[] = [
         commonError:
           "Mischaracterising opt-out default choices as compulsory laws that abolish individual freedom, or failing to weigh real-world examples against ethical and low-income equity limitations.",
         hints: [
-          "Anchor your strengths in named IB guide examples: UK NEST (2012) workplace pensions and Singapore's HOTA organ donation.",
+          "Anchor your strengths in named real-world examples such as UK NEST (2012) workplace pensions and Singapore's HOTA organ donation.",
           "Balance low fiscal cost and preserved choice against ethical concerns (inattention/paternalism) and uneven impacts across income groups.",
         ],
       },

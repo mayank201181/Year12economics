@@ -731,7 +731,7 @@ export const morePapers: Paper[] = [
           },
           {
             point: "Evaluates retaliation and trade-war escalation risk (1930 Smoot–Hawley or US–China tariffs).",
-            keywords: ["smoot-hawley", "retaliatory counter-tariffs", "us-china"],
+            keywords: ["smoot–hawley", "retaliatory counter-tariffs", "us–china"],
           },
           {
             point: "Evaluates political-economy abuse: domestic lobbies stretching 'strategic' claims to ordinary goods like footwear or sugar.",

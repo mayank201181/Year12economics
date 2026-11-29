@@ -626,7 +626,7 @@ export const morePapers: Paper[] = [
         question:
           "Explain how the **Tinbergen Principle** justifies pairing **one primary policy** with **one targeted complementary measure** on HL Paper 3's 10-mark Policy Recommendation, and contrast this with a Band 3–4 'shopping-list' response. [4 marks]",
         modelAnswer:
-          "The Tinbergen Principle states that achieving multiple independent economic goals typically requires at least as many distinct policy instruments, because a single intervention rarely secures efficiency, equity, and macroeconomic stability simultaneously without unintended side effects. On HL Paper 3, committing decisively to one primary policy targets the core problem revealed by the data, while adding one tightly matched complementary measure neutralises its sharpest limitation — for example, pairing a Pigouvian carbon tax (cutting negative externalities) with targeted lump-sum low-income rebates (offsetting the tax's regressive burden). By contrast, a Band 3–4 shopping-list response lists three or four disconnected policies with equal weight and shallow theory, signalling indecisiveness and preventing deep transmission or evaluation. Focused primary-plus-complement synthesis therefore earns Band 8–10 credit while thinking like an applied treasury economist.",
+          "The Tinbergen Principle states that achieving multiple independent economic goals typically requires at least as many distinct policy instruments, because a single intervention rarely secures efficiency, equity, and macroeconomic stability simultaneously without unintended side effects. On HL Paper 3, committing decisively to one primary policy targets the core problem revealed by the data, while adding one tightly matched complementary measure neutralises its sharpest limitation — for example, pairing a Pigouvian carbon tax (cutting negative externalities) with targeted lump-sum low-income rebates (offsetting the tax's regressive burden). By contrast, a Band 3–4 shopping-list response lists three or four disconnected policies with equal weight and shallow theory, signalling indecisiveness and preventing deep transmission or evaluation. Focused primary-plus-complement synthesis therefore earns Band 9–10 credit while thinking like an applied treasury economist.",
         markScheme: [
           {
             point: "Explains the Tinbergen Principle: hitting multiple goals (efficiency, equity, stability) requires matching instruments because one tool creates side effects.",
@@ -642,7 +642,7 @@ export const morePapers: Paper[] = [
           },
           {
             point: "Contrasts sharply with a Band 3–4 shopping list of 3–4 disconnected equal options lacking commitment or deep evaluation.",
-            keywords: ["disconnected", "indecisiveness", "band 8-10", "shallow theory"],
+            keywords: ["disconnected", "indecisiveness", "band 9-10", "shallow theory"],
           },
         ],
         hints: [
@@ -662,7 +662,7 @@ export const morePapers: Paper[] = [
         guideRef: "p3-ten-mark-policy",
         marks: 4,
         question:
-          "Explain how briefly **rejecting a competing policy alternative** using stimulus figures strengthens a **Band 8–10** HL Paper 3 Policy Recommendation without weakening commitment to one primary policy. [4 marks]",
+          "Explain how briefly **rejecting a competing policy alternative** using stimulus figures strengthens a **Band 9–10** HL Paper 3 Policy Recommendation without weakening commitment to one primary policy. [4 marks]",
         modelAnswer:
           "Top-band Paper 3 evaluation asks examiners to reward comparative judgement showing not only how the recommended policy works, but why it outperforms the most obvious rival instrument in that specific country's data. Devoting two or three sharp sentences early in the rationale to ruling out a mismatched alternative — for instance dismissing expansionary monetary policy when base interest rates already sit near a 0.5% zero lower bound amid weak business confidence, or rejecting debt-funded fiscal stimulus when debt exceeds 90% of GDP and MPM is high — proves sophisticated quantitative synthesis. Crucially, keeping the rejection brief and explicitly subordinate preserves decisive commitment to one primary recommendation, avoiding the trap of writing a balanced multi-policy Paper 1 essay that hedges between equal options.",
         markScheme: [
@@ -684,7 +684,7 @@ export const morePapers: Paper[] = [
           },
         ],
         hints: [
-          "Focus on WHY comparing against one obvious rival improves Band 8–10 justification.",
+          "Focus on WHY comparing against one obvious rival improves Band 9–10 justification.",
           "Include a concrete stimulus constraint example (like a 0.5% interest rate or 90% debt) and explain how to keep the contrast concise.",
         ],
         commonError:

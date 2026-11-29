@@ -304,7 +304,7 @@ export const practice: TopicPractice = {
       ],
       answerIndex: 3,
       explanation:
-        "The **Happy Planet Index (HPI)** divides inequality-adjusted well-being and life expectancy by **ecological footprint**, rewarding countries that deliver high human well-being sustainably.",
+        "The **Happy Planet Index (HPI)** divides well-being and life expectancy by **ecological footprint**, rewarding countries that deliver high human well-being sustainably.",
       hints: [
         "Neither HDI, GII, nor MPI includes carbon emissions or resource consumption.",
         "Recall the indicator whose formula divides well-being × life expectancy by ecological footprint.",

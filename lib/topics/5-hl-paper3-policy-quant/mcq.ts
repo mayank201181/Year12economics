@@ -661,7 +661,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 1,
         explanation:
-          "Total tax = ($15,000 × 0%) + ($30,000 × 10%) + ($25,000 × 20%) = $0 + $3,000 + $5,000 = $8,000. ATR = ($8,000 / $70,000) × 100 = 11.43%, while MTR is the top-bracket rate on the next dollar earned (20.00%). In any progressive system, ATR lies strictly below MTR.",
+          "Total tax = ($15,000 × 0%) + ($30,000 × 10%) + ($25,000 × 20%) = $0 + $3,000 + $5,000 = $8,000. ATR = ($8,000 / $70,000) × 100 = 11.43%, while MTR is the top-bracket rate on the next dollar earned (20.00%). For any income above the tax-free threshold in a progressive system, ATR lies strictly below MTR.",
         hints: [
           "Find total tax paid across the three brackets for $70,000 first.",
           "ATR = (Total Tax / Gross Income) × 100%; MTR = top bracket rate.",
@@ -1239,7 +1239,7 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Evaluate",
         guideRef: "p3-ten-mark-policy",
         question:
-          "Which approach to the compulsory **10-mark HL Paper 3 Policy Recommendation** is most closely aligned with reaching **Band 8–10**?",
+          "Which approach to the compulsory **10-mark HL Paper 3 Policy Recommendation** is most closely aligned with reaching **Band 9–10**?",
         options: [
           "Listing four separate demand- and supply-side policies with brief general descriptions of each",
           "Committing to one primary policy anchored in stimulus data and earlier calculations, plus trade-off evaluation",
@@ -1248,12 +1248,12 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 1,
         explanation:
-          "Band 8–10 requires a decisive commitment to ONE coherent primary policy (optionally backed by one targeted complement), tightly justified using the unseen stimulus text, data tables, and prior Paper 3 calculations, paired with balanced trade-off evaluation. Shopping lists of four policies cap responses in Band 3–4.",
+          "Band 9–10 requires a decisive commitment to ONE coherent primary policy (optionally backed by one targeted complement), tightly justified using the unseen stimulus text, data tables, and prior Paper 3 calculations, paired with balanced trade-off evaluation. Shopping lists of four policies cap responses in Band 3–4.",
         hints: [
           "Recall the first two letters of D-A-T-E-C: Decide and Anchor.",
           "Paper 3 uses the stimulus text and your calculations — not external memorised Paper 1 examples.",
         ],
-        strategy: "Apply D-A-T-E-C to distinguish Band 8–10 from Band 3–4",
+        strategy: "Apply D-A-T-E-C to distinguish Band 9–10 from Band 3–4",
       },
       {
         id: "5-hl-paper3-policy-quant-m3-q12",
@@ -1287,7 +1287,7 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Recommend",
         guideRef: "p3-ten-mark-policy",
         question:
-          "Earlier Paper 3 parts calculate fuel {{|PED| = 0.25}} and show low-income households spend **6.8%** of income on fuel versus **1.9%** for high-income households. Which recommendation best demonstrates **Band 8–10 synthesis** to cut carbon emissions?",
+          "Earlier Paper 3 parts calculate fuel {{|PED| = 0.25}} and show low-income households spend **6.8%** of income on fuel versus **1.9%** for high-income households. Which recommendation best demonstrates **Band 9–10 synthesis** to cut carbon emissions?",
         options: [
           "Impose an immediate flat fuel tax with no transfers, arguing that |PED| = 0.25 guarantees massive short-run emission cuts",
           "Remove all fuel taxes permanently so household purchasing power rises and carbon emissions automatically fall",
@@ -1337,19 +1337,19 @@ export const mcqPapers: Paper[] = [
         question:
           "On a 10-mark Policy Question, a candidate recommends targeted vocational retraining for a country with **9.1% structural unemployment** and **Gini = 0.47**, accurately citing stimulus figures and explaining the rightward {{LRAS}} shift — but never discusses limitations, time lags, or opportunity costs. Which markband outcome is most likely?",
         options: [
-          "Band 8–10 (9–10 marks) because data integration and diagram theory are both completely accurate",
+          "Band 9–10 (top markband) because data integration and diagram theory are both completely accurate",
           "Band 1–2 (1–2 marks) because vocational retraining is never an appropriate policy for structural unemployment",
-          "Band 5–7 because reaching Band 8–10 strictly requires balanced evaluation of policy trade-offs and constraints",
+          "Band 5–6 because reaching Band 9–10 requires effective, balanced evaluation of policy trade-offs and constraints",
           "Band 0 because a single policy without four alternative options cannot receive any credit on Paper 3",
         ],
         answerIndex: 2,
         explanation:
-          "Clear commitment, accurate stimulus anchoring, and solid LRAS transmission securely lift an answer into Band 5–7, but the official Band 8–10 descriptor demands nuanced evaluation of limitations, stakeholder trade-offs, short- vs long-run lags, and assumptions. One-sided advocacy cannot reach top band.",
+          "Clear commitment, accurate stimulus anchoring, and solid LRAS transmission lift an answer into Band 5–6 (synthesis present but evaluation lacking balance), but the official Band 9–10 descriptor demands nuanced evaluation of limitations, stakeholder trade-offs, short- vs long-run lags, and assumptions. One-sided advocacy cannot reach top band.",
         hints: [
           "Check which D-A-T-E-C pillars the candidate hit (D, A, T) and which crucial pillars were omitted (E, C).",
           "In IB AO3 questions, strong analysis without evaluation caps out in the upper-middle band.",
         ],
-        strategy: "Evaluation (E + C) is the gatekeeper from Band 5–7 to Band 8–10",
+        strategy: "Evaluation (E + C) is the gatekeeper from Band 5–7 to Band 9–10",
       },
       {
         id: "5-hl-paper3-policy-quant-m3-q16",
@@ -1368,7 +1368,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 1,
         explanation:
-          "By the BoP identity CA + KA + FA + NEO = 0, we have 14 + 0 + (−4 − 5 + Reserves) + 0 = 0, so Reserves = −$5 billion. Under IMF/IB accounting rules, buying (accumulating) foreign reserve assets is a financial outflow entered with a minus (−) sign, whereas selling (drawing down) reserves enters with a plus (+) sign. Treating reserve accumulation as +$5 billion reverses the sign convention.",
+          "By the BoP identity CA + KA + FA + NEO = 0, we have 14 + 0 + (−4 − 5 + Reserves) + 0 = 0, so Reserves = −$5 billion. Under the IB credit/debit sign convention, buying (accumulating) foreign reserve assets is a financial outflow entered with a minus (−) sign, whereas selling (drawing down) reserves enters with a plus (+) sign. Treating reserve accumulation as +$5 billion reverses the sign convention.",
         hints: [
           "Solve CA + KA + (Net FDI + Net Portfolio + Official Reserves) + NEO = 0 for Official Reserves.",
           "Recall that accumulating foreign reserves is recorded as a debit (−), while selling reserves is a credit (+).",
@@ -1455,7 +1455,7 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Evaluate",
         guideRef: "p3-ten-mark-policy",
         question:
-          "In earlier Paper 3 sub-parts, you calculated {{k = 2.5}} (from {{MPS = 0.15}}, {{MPT = 0.15}}, {{MPM = 0.10}}) and recommended a **$12 billion** public transit package to close a **$30 billion** deflationary gap. Which quantitative evaluation point adds the sharpest Band 8–10 insight?",
+          "In earlier Paper 3 sub-parts, you calculated {{k = 2.5}} (from {{MPS = 0.15}}, {{MPT = 0.15}}, {{MPM = 0.10}}) and recommended a **$12 billion** public transit package to close a **$30 billion** deflationary gap. Which quantitative evaluation point adds the sharpest Band 9–10 insight?",
         options: [
           "If importing rail rolling stock lifts MPM from 0.10 to 0.30, k rises to 5.0 and overheats GDP by $30 billion",
           "Regardless of how much machinery is imported, a $12 billion public project always delivers the full $30 billion GDP gain",
@@ -1469,7 +1469,7 @@ export const mcqPapers: Paper[] = [
           "Recompute MPW = 0.15 + 0.15 + 0.30 and take its reciprocal k = 1 / MPW.",
           "Multiply the new multiplier by $12 billion and compare against the $30 billion deflationary gap.",
         ],
-        strategy: "Run a quick parameter-sensitivity check (e.g. higher MPM) for Band 8–10 evaluation",
+        strategy: "Run a quick parameter-sensitivity check (e.g. higher MPM) for Band 9–10 evaluation",
       },
     ],
   },
@@ -1884,7 +1884,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 0,
         explanation:
-          "Band 8–10 demands committing upfront to ONE coherent primary instrument anchored in the exact stimulus data: because |PED| = 0.35 is highly inelastic and low-income families buy 60% of volume, a tiered manufacturer levy encourages sugar reformulation while targeted vouchers offset regressivity. Listing five equal tools caps marks in Band 3–4, and claiming |PED| = 0.35 yields an 80% drop contradicts inelastic demand.",
+          "Band 9–10 demands committing upfront to ONE coherent primary instrument anchored in the exact stimulus data: because |PED| = 0.35 is highly inelastic and low-income families buy 60% of volume, a tiered manufacturer levy encourages sugar reformulation while targeted vouchers offset regressivity. Listing five equal tools caps marks in Band 3–4, and claiming |PED| = 0.35 yields an 80% drop contradicts inelastic demand.",
         hints: [
           "Check which option commits to ONE primary policy while explicitly addressing both |PED| = 0.35 and the 60% low-income share.",
           "Avoid shopping lists and verify that elasticity logic matches |PED| < 1.",
@@ -1923,7 +1923,7 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Evaluate",
         guideRef: "p3-ten-mark-policy",
         question:
-          "Earlier Paper 3 parts show a regional rail utility has falling {{AC}} ({{MC < AC}}) across market demand and earns **$480k/day** abnormal profit at {{MC = MR}}. Why might a Band 8–10 Policy Recommendation favour **fair-return pricing ({{P = AC}})** over **marginal-cost pricing ({{P = MC}})**?",
+          "Earlier Paper 3 parts show a regional rail utility has falling {{AC}} ({{MC < AC}}) across market demand and earns **$480k/day** abnormal profit at {{MC = MR}}. Why might a Band 9–10 Policy Recommendation favour **fair-return pricing ({{P = AC}})** over **marginal-cost pricing ({{P = MC}})**?",
         options: [
           "Because P = AC maximises abnormal monopoly profit whereas P = MC forces immediate market exit",
           "Because P = MC causes permanent losses where MC < AC, requiring ongoing taxpayer subsidies, whereas P = AC expands output while staying financially self-sustaining",
@@ -1947,7 +1947,7 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Evaluate",
         guideRef: "p3-ten-mark-policy",
         question:
-          "Stimulus calculations show a proposed rent ceiling would create a **30,000-unit housing shortage**, while short-run housing supply has {{PES = 0.25}}. Why does briefly contrasting **rent ceilings** against **social-housing construction** strengthen a Band 8–10 recommendation?",
+          "Stimulus calculations show a proposed rent ceiling would create a **30,000-unit housing shortage**, while short-run housing supply has {{PES = 0.25}}. Why does briefly contrasting **rent ceilings** against **social-housing construction** strengthen a Band 9–10 recommendation?",
         options: [
           "It signals examiners that recommending both a strict rent freeze and a housing tax together automatically earns full marks",
           "It proves that binding rent ceilings permanently eliminate housing shortages whenever short-run PES sits below 1.0",
@@ -2088,7 +2088,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 3,
         explanation:
-          "Only the extra dollars inside each bracket are taxed at that bracket's rate: the first $10,000 of the raise ($72,001 to $82,000) is taxed at 25% ($2,500), and the remaining $10,000 ($82,001 to $92,000) is taxed at 40% ($4,000). Total extra tax = $6,500, or ($6,500 / $20,000) × 100 = 32.5% of the raise. Charging 40% across the entire $20,000 ($8,000) forgets the $10,000 room left in the 25% band, while $17,500 reflects the false myth that entering a higher bracket retroactively raises tax on prior income.",
+          "Only the extra dollars inside each bracket are taxed at that bracket's rate: the first $10,000 of the raise ($72,001 to $82,000) is taxed at 25% ($2,500), and the remaining $10,000 ($82,001 to $92,000) is taxed at 40% ($4,000). Total extra tax = $6,500, or ($6,500 / $20,000) × 100 = 32.5% of the raise. Charging 40% across the entire $20,000 ($8,000) forgets the $10,000 room left in the 25% band, while $17,500 (87.5% of the raise) has no basis in bracket arithmetic, since entering a higher bracket never raises the tax on income already taxed in lower bands.",
         hints: [
           "Split the $20,000 raise at the $82,000 bracket boundary: $10,000 stays in the 25% band and $10,000 enters the 40% band.",
           "Sum the extra tax from both slices, then divide by $20,000 to get the effective rate on the raise.",
@@ -2424,7 +2424,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 2,
         explanation:
-          "With public debt near 98% of GDP and investors already demanding 7.8% bond yields, extra deficit borrowing risks acute crowding out, soaring interest payments, and loss of market confidence. Anchoring the retraining recommendation in budget-neutral reallocation (phasing out fossil-fuel subsidies to fund green-skills retraining) respects Country T's fiscal constraint while directly tackling structural mismatch and 4.2% inflation.",
+          "With public debt near 98% of GDP and investors already demanding 7.8% bond yields, extra deficit borrowing risks acute crowding out, soaring interest payments, and loss of market confidence. Anchoring the retraining recommendation in budget-neutral reallocation (phasing out fossil-fuel subsidies to fund green-skills retraining) respects Country T's fiscal constraint while directly tackling structural mismatch without adding deficit-financed demand to 4.2% inflation.",
         hints: [
           "Connect 98% debt and 7.8% sovereign yields to the Priorities & Fiscal Constraints (P) pillar of SLAP.",
           "Notice how budget-neutral reallocation funds supply-side reform without widening the deficit.",
@@ -2439,7 +2439,7 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Evaluate",
         guideRef: "p3-ten-mark-policy",
         question:
-          "Stimulus data show an economy entering a recession with a steeply progressive tax code ({{ATR = 14%}}, {{MTR = 35%}}, {{MPT = 0.22}}). How should a candidate synthesise this tax-structure data inside a **Band 8–10 Policy Recommendation**?",
+          "Stimulus data show an economy entering a recession with a steeply progressive tax code ({{ATR = 14%}}, {{MTR = 35%}}, {{MPT = 0.22}}). How should a candidate synthesise this tax-structure data inside a **Band 9–10 Policy Recommendation**?",
         options: [
           "Recognise that high MPT = 0.22 cushions disposable income via automatic stabilisers during the slump, yet shrinks k so discretionary fiscal stimulus must be calibrated larger",
           "Argue that progressive income taxes deepen recessions because laid-off workers automatically pay higher average tax rates when earnings drop",
@@ -2789,17 +2789,17 @@ export const mcqPapers: Paper[] = [
         question:
           "On a 10-mark HL Paper 3 Policy Recommendation, a candidate writes: *\"The government could raise tariffs, lower interest rates, increase education spending, or cut corporate taxes,\"* briefly describing each with only one passing reference to the stimulus table and no trade-off evaluation. Which markband outcome applies?",
         options: [
-          "Band 8–10, because listing four distinct policy branches shows wide knowledge of the IB syllabus",
-          "Band 5–7, because accurate textbook definitions outweigh the lack of commitment or data anchoring",
+          "Band 9–10, because listing four distinct policy branches shows wide knowledge of the IB syllabus",
+          "Band 5–6, because accurate textbook definitions outweigh the lack of commitment or data anchoring",
           "Band 3–4, because an unfocused policy list with superficial data use and no evaluation caps marks in Band 2",
           "Band 0, because mentioning more than one policy automatically disqualifies the response from earning credit",
         ],
         answerIndex: 2,
         explanation:
-          "Under the official IB HL Paper 3 10-mark markbands, Band 2 (3–4 marks) explicitly captures answers that identify a policy or list multiple unfocused policies with basic theory, superficial use of stimulus data, and little or no evaluation. Reaching Band 5–7 requires committing clearly to one recommended policy backed by data; reaching Band 8–10 adds thorough causal transmission, quantitative synthesis, and SLAP evaluation.",
+          "Under the official IB HL Paper 3 10-mark markbands, Band 2 (3–4 marks) captures answers that identify a policy or list multiple unfocused policies with basic theory, superficial use of stimulus data, and little or no evaluation. Reaching Band 5–6 requires explaining an appropriate policy with some relevant text/data; reaching Band 9–10 adds thorough causal transmission, quantitative synthesis, and SLAP evaluation.",
         hints: [
           "Match the candidate's three traits ('shopping list', superficial data, zero evaluation) directly to the 10-mark markband table.",
-          "Remember shopping-list answers still earn some credit (not Band 0) but are firmly capped below Band 5–7.",
+          "Remember shopping-list answers still earn some credit (not Band 0) but are firmly capped below Band 5–6.",
         ],
         strategy: "Avoid policy shopping lists — decisive commitment to ONE primary policy unlocks upper bands",
       },

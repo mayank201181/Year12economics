@@ -2740,7 +2740,7 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Calculate",
         guideRef: "trade-protection-diagrams",
         question:
-          "A small importing country levies a **25% ad valorem tariff** on rice when the world price is **`$200/tonne`** (giving a `$50/tonne` duty and `$250/tonne` domestic price). If a bumper global harvest lowers the world price to **`$160/tonne`**, what happen to the dollar tariff per tonne and domestic rice price?",
+          "A small importing country levies a **25% ad valorem tariff** on rice when the world price is **`$200/tonne`** (giving a `$50/tonne` duty and `$250/tonne` domestic price). If a bumper global harvest lowers the world price to **`$160/tonne`**, what happens to the dollar tariff per tonne and domestic rice price?",
         options: [
           "Dollar tariff stays at $50/tonne and domestic price falls to $210/tonne",
           "Dollar tariff rises to $60/tonne and domestic price stays fixed at $250/tonne",
