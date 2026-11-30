@@ -60,7 +60,7 @@ export const guide: TopicGuide = {
         '<line x1="60" y1="225" x2="60" y2="45" stroke="#1f2937" stroke-width="2"/>' +
         '<text x="158" y="254" text-anchor="middle" font-size="11" font-weight="700" fill="#374151">Robotics (units)</text>' +
         '<text x="20" y="135" text-anchor="middle" font-size="11" font-weight="700" fill="#374151" transform="rotate(-90 20 135)">Coffee (tonnes)</text>' +
-        '<text x="158" y="42" text-anchor="middle" font-size="12" font-weight="800" fill="#b45309">Country A (OC: 1R = 2C)</text>' +
+        '<text x="158" y="42" text-anchor="middle" font-size="12" font-weight="800" fill="#b45309">Vietnam (OC: 1R = 2C)</text>' +
         '<line x1="60" y1="65" x2="150" y2="225" stroke="#b45309" stroke-width="2.8"/>' +
         '<line x1="60" y1="65" x2="180" y2="225" stroke="#15803d" stroke-width="2" stroke-dasharray="6 4"/>' +
         '<circle cx="120" cy="145" r="4.5" fill="#15803d"/>' +
@@ -69,12 +69,12 @@ export const guide: TopicGuide = {
         '<text x="53" y="69" text-anchor="end" font-size="10.5" font-weight="700" fill="#1f2937">120</text>' +
         '<text x="150" y="240" text-anchor="middle" font-size="10.5" font-weight="700" fill="#b45309">60</text>' +
         '<text x="184" y="240" text-anchor="middle" font-size="10" font-weight="700" fill="#15803d">80</text>' +
-        '<text x="90" y="196" font-size="10" font-weight="700" fill="#b45309">PPC_A</text>' +
+        '<text x="90" y="196" font-size="10" font-weight="700" fill="#b45309">PPC_Vietnam</text>' +
         '<line x1="335" y1="225" x2="530" y2="225" stroke="#1f2937" stroke-width="2"/>' +
         '<line x1="335" y1="225" x2="335" y2="45" stroke="#1f2937" stroke-width="2"/>' +
         '<text x="433" y="254" text-anchor="middle" font-size="11" font-weight="700" fill="#374151">Robotics (units)</text>' +
         '<text x="295" y="135" text-anchor="middle" font-size="11" font-weight="700" fill="#374151" transform="rotate(-90 295 135)">Coffee (tonnes)</text>' +
-        '<text x="433" y="42" text-anchor="middle" font-size="12" font-weight="800" fill="#0369a1">Country B (OC: 1R = 1C)</text>' +
+        '<text x="433" y="42" text-anchor="middle" font-size="12" font-weight="800" fill="#0369a1">Japan (OC: 1R = 1C)</text>' +
         '<line x1="335" y1="92" x2="485" y2="225" stroke="#0369a1" stroke-width="2.8"/>' +
         '<line x1="335" y1="55" x2="485" y2="225" stroke="#15803d" stroke-width="2" stroke-dasharray="6 4"/>' +
         '<circle cx="410" cy="140" r="4.5" fill="#15803d"/>' +
@@ -83,11 +83,11 @@ export const guide: TopicGuide = {
         '<text x="328" y="96" text-anchor="end" font-size="10.5" font-weight="700" fill="#0369a1">100</text>' +
         '<text x="328" y="60" text-anchor="end" font-size="10" font-weight="700" fill="#15803d">150</text>' +
         '<text x="485" y="240" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0369a1">100</text>' +
-        '<text x="372" y="198" font-size="10" font-weight="700" fill="#0369a1">PPC_B</text>' +
+        '<text x="372" y="198" font-size="10" font-weight="700" fill="#0369a1">PPC_Japan</text>' +
         '<text x="280" y="266" text-anchor="middle" font-size="9.5" fill="#4b5563">Dashed green lines = Trading possibilities at ToT 1 Robotics = 1.5 Coffee (strictly between 1 and 2)</text>' +
         '</svg>',
       diagramCaption:
-        "Different PPC slopes mean different opportunity costs: Country A has a steeper slope (comparative advantage in Coffee), Country B has a flatter slope (comparative advantage in Robotics). Trading at 1R = 1.5C pushes both nations' consumption possibilities outside their PPCs.",
+        "Different PPC slopes mean different opportunity costs: Vietnam (from the worked example below) has a steeper slope (comparative advantage in Coffee), Japan has a flatter slope (comparative advantage in Robotics). Trading at 1R = 1.5C pushes both nations' consumption possibilities outside their PPCs.",
       workedExamples: [
         {
           title: "[HL] Finding Comparative Advantage & Valid Terms of Trade",
@@ -198,8 +198,8 @@ export const guide: TopicGuide = {
         '<polygon points="340,175 340,220 390,220" fill="#fecaca" opacity="0.95"/>' +
         '<line x1="70" y1="265" x2="495" y2="265" stroke="#1f2937" stroke-width="2"/>' +
         '<line x1="70" y1="265" x2="70" y2="42" stroke="#1f2937" stroke-width="2"/>' +
-        '<line x1="70" y1="265" x2="320" y2="49" stroke="#15803d" stroke-width="2.6"/>' +
-        '<line x1="125" y1="49" x2="465" y2="265" stroke="#b45309" stroke-width="2.6"/>' +
+        '<line x1="80" y1="265" x2="320" y2="49" stroke="#15803d" stroke-width="2.6"/>' +
+        '<line x1="200" y1="49" x2="440" y2="265" stroke="#b45309" stroke-width="2.6"/>' +
         '<line x1="70" y1="220" x2="475" y2="220" stroke="#0369a1" stroke-width="2.2"/>' +
         '<line x1="70" y1="175" x2="475" y2="175" stroke="#dc2626" stroke-width="2.2"/>' +
         '<line x1="130" y1="220" x2="130" y2="265" stroke="#6b7280" stroke-width="1.3" stroke-dasharray="4 3"/>' +

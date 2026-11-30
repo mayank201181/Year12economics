@@ -501,7 +501,7 @@ Let free-trade world price be {{P_w}} (domestic supply {{Q_1}}, demand {{Q_2}}, 
         idea:
           "Candidate A is capped in **Band 3–4** because IB Paper 3 explicitly penalises 'shopping lists' of generic policies unlinked to the case study. Candidate B hits **Band 9–10 (9–10/10)** by committing clearly to a **single coherent policy recommendation** (optionally supported by a targeted complement), weaving quantitative findings from earlier sub-parts directly into the rationale, unpacking rigorous economic theory/transmission, and evaluating context-specific constraints!",
       },
-      body: `Each HL Paper 3 exam contains **two compulsory 10-mark Policy Recommendation questions** (\`commandTerm: "Recommend"\`) — worth **20 out of 60 marks (33%)**. Unlike Paper 1 essays, you do **not** bring external real-world examples; instead, your evidence is **the unseen stimulus text, data tables, and the exact calculations you just completed in parts (a)–(e)**!
+      body: `Each HL Paper 3 exam contains **two compulsory 10-mark Policy Recommendation questions** (\`commandTerm: "Recommend"\`) — worth **20 out of 60 marks (33%)**. Unlike Paper 1 essays, you do **not** bring external real-world examples; instead, your evidence is **the unseen stimulus text, data tables, and the exact calculations you just completed in the part (a) sub-questions**!
 
 ### The Official IB HL Paper 3 10-Mark Markbands
 | Band | Marks | What Examiners Actually Look For |
@@ -509,8 +509,9 @@ Let free-trade world price be {{P_w}} (domestic supply {{Q_1}}, demand {{Q_2}}, 
 | **Band 0** | 0 | No relevant standard reached. |
 | **Band 1** | 1–2 | Vague or unsupported policy claim; minimal theory and almost no reference to the stimulus text or data. |
 | **Band 2** | 3–4 | Policy identified with basic economic theory or a list of multiple unfocused policies; superficial use of text/data; little or no evaluation. |
-| **Band 3** | 5–7 | Clear recommended policy justified with accurate economic theory/transmission and explicit references to text/data; some valid strengths/limitations considered, though synthesis or evaluation may be uneven. |
-| **Band 4** | 8–10 | **Fully justified, decisive recommendation** seamlessly anchored in BOTH stimulus text/data AND earlier quantitative findings; thorough causal transmission (with accurate diagram logic); nuanced evaluation of stakeholder impacts, short- vs long-run trade-offs, elasticities/assumptions, and pragmatic complementary measures. |
+| **Band 3** | 5–6 | Appropriate policy identified and explained; relevant economic theory only partly used; some support from text/data; superficial synthesis or evaluation. |
+| **Band 4** | 7–8 | Clear recommended policy justified with accurate economic theory/transmission and explicit references to text/data; some valid strengths/limitations considered, though synthesis or evaluation may be uneven. |
+| **Band 5** | 9–10 | **Fully justified, decisive recommendation** seamlessly anchored in BOTH stimulus text/data AND earlier quantitative findings; thorough causal transmission (with accurate diagram logic); nuanced evaluation of stakeholder impacts, short- vs long-run trade-offs, elasticities/assumptions, and pragmatic complementary measures. |
 
 ### The D-A-T-E-C Blueprint for Band 9–10 (15–18 Minutes per 10m Q)
 1. **D — Decide Decisively (2 sentences):** Commit to **ONE primary policy** (e.g., *a targeted $6 bn interventionist capital-spending package on green grids and youth training*, OR *a $25/tonne carbon tax paired with low-income household rebates*). Never hedge with *"the government could do A, B, C, or D."*
@@ -582,7 +583,7 @@ Let free-trade world price be {{P_w}} (domestic supply {{Q_1}}, demand {{Q_2}}, 
   <text x="187" y="282" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9.5" fill="#92400e">Generic / list</text>
 
   <rect x="256" y="248" width="132" height="44" rx="6" fill="#dbeafe" stroke="#3b82f6"/>
-  <text x="322" y="267" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" font-weight="700" fill="#1e40af">Band 5–7</text>
+  <text x="322" y="267" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" font-weight="700" fill="#1e40af">Band 5–8</text>
   <text x="322" y="282" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9.5" fill="#1e40af">D + A + T (+ partial E)</text>
 
   <rect x="398" y="248" width="142" height="44" rx="6" fill="#d1fae5" stroke="#059669" stroke-width="2"/>
@@ -595,7 +596,7 @@ Let free-trade world price be {{P_w}} (domestic supply {{Q_1}}, demand {{Q_2}}, 
         {
           title: "Band 9–10 Policy Blueprint: Republic of Meridia (Deflationary Gap)",
           problem:
-            "**Stimulus Summary — Republic of Meridia:** Real GDP growth = **0.4%**, CPI inflation = **2.1%**, Deflationary gap = **$15 billion**, Youth unemployment = **16.5%**, Debt-to-GDP = **38%**, Central bank base rate = **0.5%**, Business confidence = low, Multiplier calculated in part (b) = **2.5** (`MPS = 0.15`, `MPT = 0.15`, `MPM = 0.10`).\n\n*Recommend a policy that the government of Meridia could introduce to close its deflationary gap and reduce youth unemployment.* [10 marks]",
+            "**Stimulus Summary — Republic of Meridia:** Real GDP growth = **0.4%**, CPI inflation = **2.1%**, Deflationary gap = **$15 billion**, Youth unemployment = **16.5%**, Debt-to-GDP = **38%**, Central bank base rate = **0.5%**, Business confidence = low, Multiplier calculated in part (a) = **2.5** (`MPS = 0.15`, `MPT = 0.15`, `MPM = 0.10`).\n\n*Recommend a policy that the government of Meridia could introduce to close its deflationary gap and reduce youth unemployment.* [10 marks]",
           steps: [
             "**D — Decision:** Recommend **expansionary fiscal policy via a $6 billion targeted capital-spending package** on clean-energy grid upgrades and subsidised youth technical apprenticeships (rather than monetary easing, which is constrained near the 0.5% zero lower bound amid weak business confidence).",
             "**A — Anchor Data:** Using the earlier multiplier {{k = 2.5}}, a **$6 billion** injection generates {{2.5 * 6 = 15}} ($15 bn) in aggregate demand, directly closing the $15 bn deflationary gap. Meridia's low **38% debt-to-GDP** provides ample fiscal space, and mild **2.1% inflation** limits overheating risk.",
@@ -783,7 +784,7 @@ Let free-trade world price be {{P_w}} (domestic supply {{Q_1}}, demand {{Q_2}}, 
       "Computing Producer Surplus as a triangle `½ × Q_e × P_e` when the supply curve has a positive horizontal intercept `c > 0` (omitting the base rectangle `c × P_e`).",
       "Using the total working-age population instead of the **labour force** as the denominator for the unemployment rate.",
       "Reporting only ONE deadweight loss triangle (production OR consumption) when asked for the **total** welfare loss of an import tariff.",
-      "Writing a generic Paper 1 essay for the 10-mark Paper 3 Policy Recommendation without quoting a single number from the stimulus tables or your own earlier parts (a)–(e).",
+      "Writing a generic Paper 1 essay for the 10-mark Paper 3 Policy Recommendation without quoting a single number from the stimulus tables or your own earlier part (a) sub-questions.",
       "Running out of time on Question 2's 10-mark Policy Recommendation — losing 8–10 marks on one neglected section can drop an entire IB grade boundary.",
     ],
     mnemonics: [

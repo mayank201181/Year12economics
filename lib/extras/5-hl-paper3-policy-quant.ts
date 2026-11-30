@@ -4,9 +4,9 @@ export const extras: TopicExtras = {
   hook: "For 105 minutes on HL Paper 3, you stop writing general essays and step into the seat of a Ministry of Finance chief economist: calculate the exact tax wedge, multiplier, or tariff deadweight loss, then put your name behind ONE justified national policy recommendation.",
   didYouKnow: [
     "One-third of HL Paper 3 (20 out of 60 marks) sits inside just two 10-mark Policy Recommendation questions — mastering the D-A-T-E-C structure often lifts an HL grade by a full boundary on its own.",
-    "The **Tinbergen Rule** (from 1969 Nobel laureate Jan Tinbergen) states that hitting N independent economic targets (such as cutting carbon AND protecting low-income equity) requires at least N independent policy instruments — which is why Band 8–10 Paper 3 answers pair a primary policy with a targeted complementary measure.",
+    "The **Tinbergen Rule** (from 1969 Nobel laureate Jan Tinbergen) states that hitting N independent economic targets (such as cutting carbon AND protecting low-income equity) requires at least N independent policy instruments — which is why top-band (9–10 marks) Paper 3 answers pair a primary policy with a targeted complementary measure.",
     "Because bilateral exchange rates are reciprocals, a 50% crash in a country's currency requires a **100% appreciation** just to return to its original level — never invert a depreciation percentage by flipping the sign!",
-    "Small trade-open hubs like Singapore and Ireland have much smaller fiscal multipliers (`k ≈ 0.5–1.0`) than continental economies like the US (`k ≈ 1.4–1.8`) because a high marginal propensity to import (`MPM`) rapidly leaks fiscal injections abroad.",
+    "Small trade-open hubs like Singapore and Ireland have much smaller empirically estimated fiscal multipliers (`k ≈ 0.5–1.0`) than continental economies like the US (`k ≈ 1.4–1.8`) because a high marginal propensity to import (`MPM`) rapidly leaks fiscal injections abroad.",
     "On the Balance of Payments, building up central-bank foreign reserves is entered with a **minus (−) sign** in the Financial Account because the central bank is purchasing foreign assets (an outflow of domestic funds).",
   ],
   activities: [
@@ -54,7 +54,7 @@ export const extras: TopicExtras = {
       svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 215" role="img" aria-label="Horizontal timeline showing optimal 105-minute pacing for IB Economics HL Paper 3 across Question 1 calculations, Question 1 10-mark policy, Question 2 calculations, Question 2 10-mark policy, and final 5-minute units and sign audit">
   <rect width="560" height="215" rx="14" fill="#fffdf8" stroke="#e5dcc8" stroke-width="1.5"/>
   <text x="280" y="26" text-anchor="middle" font-family="system-ui,sans-serif" font-size="14" font-weight="700" fill="#1f2937">Optimal 105-Minute Pacing Plan for HL Paper 3 (60 Marks)</text>
-  <text x="280" y="44" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" fill="#64748b">~1.65 minutes per mark + dedicated 5-minute quantitative units &amp; sign audit</text>
+  <text x="280" y="44" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" fill="#64748b">~1.67 minutes per mark + dedicated 5-minute quantitative units &amp; sign audit</text>
   <!-- Timeline bars: total width 520 (from x=20 to x=540), 105 min => ~4.95 px/min
        Q1 calc: 32m -> 158px (20..178)
        Q1 10m:  18m -> 89px  (180..269)
@@ -62,7 +62,7 @@ export const extras: TopicExtras = {
        Q2 10m:  18m -> 89px  (431..520)
        Audit:    5m -> 20px  (522..542) -> adjust slightly for readability -->
   <rect x="20" y="64" width="150" height="68" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
-  <text x="95" y="88" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11.5" font-weight="800" fill="#1e40af">Q1 Parts (a)–(e)</text>
+  <text x="95" y="88" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11.5" font-weight="800" fill="#1e40af">Q1 Part (a) sub-parts</text>
   <text x="95" y="105" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10.5" font-weight="700" fill="#1e3a8a">32 mins · 20 marks</text>
   <text x="95" y="121" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9.5" fill="#334155">Calc + diagrams</text>
 
@@ -72,7 +72,7 @@ export const extras: TopicExtras = {
   <text x="224" y="121" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9.5" fill="#78350f">D-A-T-E-C ★</text>
 
   <rect x="278" y="64" width="150" height="68" rx="8" fill="#d1fae5" stroke="#059669" stroke-width="1.5"/>
-  <text x="353" y="88" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11.5" font-weight="800" fill="#065f46">Q2 Parts (a)–(e)</text>
+  <text x="353" y="88" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11.5" font-weight="800" fill="#065f46">Q2 Part (a) sub-parts</text>
   <text x="353" y="105" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10.5" font-weight="700" fill="#064e3b">32 mins · 20 marks</text>
   <text x="353" y="121" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9.5" fill="#334155">Calc + diagrams</text>
 

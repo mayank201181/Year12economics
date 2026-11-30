@@ -81,7 +81,7 @@ export const drills: Drill[] = [
           hint: `Replace P with (P − ${t}) in Qs, simplify, then equate Qd and Qs'.`,
           traps: [
             { spec: { type: "number", value: pp }, feedback: `$${num(pp)} is the net producer price Pp; add $${t} to get consumer price Pc.` },
-            { spec: { type: "number", value: clean(pe + t) }, feedback: `Consumers only bear the full $${t} tax if demand is perfectly inelastic.` },
+            { spec: { type: "number", value: clean(pe + t) }, feedback: `Consumers only bear the full $${t} tax if demand is perfectly inelastic or supply is perfectly elastic.` },
           ],
           solution: [
             `Pre-tax equilibrium: {{${a} - ${b}P = ${fmtSupply(c, d)}}} → {{P_e = $${num(pe)}}}, {{Q_e = ${qe}}}.`,

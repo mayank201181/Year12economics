@@ -775,7 +775,7 @@ FDI occurs when MNCs establish or acquire productive assets abroad (factories, l
         topic: "Composite Development Index Directions",
         device: "H-I-H Up (HDI, IHDI, HPI); G-M-G Down (GII, MPI, Gini)",
         explanation:
-          "Aim **UP** toward `1` for **H**DI, **I**HDI, and **H**appy Planet Index; aim **DOWN** toward `0` for **G**II, **M**PI, and **G**ini coefficient!",
+          "Aim **UP** (higher is better) for **H**DI, **I**HDI, and **H**appy Planet Index; aim **DOWN** toward `0` for **G**II, **M**PI, and **G**ini coefficient!",
         level: "SL",
       },
     ],

@@ -461,7 +461,7 @@ const positiveNormativeClassify: Drill = {
       const isPos = rng.bool(0.5);
       const posTemplates = [
         `Raising ${country}'s fuel excise duty by ${pct1}% reduced petrol sales by ${pct2}% last year.`,
-        `Annual consumer price inflation in ${country} fell from ${pct1}% to ${pct2}% in the third quarter.`,
+        `Annual consumer price inflation in ${country} moved from ${pct1}% to ${pct2}% in the third quarter.`,
         `Increasing ${country}'s public transit subsidy by $${dollar} million raised rail ridership by ${pct2}%.`,
         `A ${pct1}% appreciation of ${country}'s exchange rate lowered export volumes by ${pct2}%, ceteris paribus.`,
         `Real GDP in ${country} expanded by ${pct2}% following a $${dollar} million infrastructure package.`,

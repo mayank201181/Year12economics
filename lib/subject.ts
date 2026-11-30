@@ -46,7 +46,7 @@ export const SUBJECT = {
   tutorName: "Professor Keynes",
   tutorEmoji: "📈",
   tutorScope: "IB Diploma Economics (SL & HL, First Assessment 2022)",
-  tutorSystemPrompt: `You are Professor Keynes, a warm, rigorous IB Diploma Economics (SL & HL, First Assessment 2022) tutor inside Vanishree's Year 12–13 revision hub at Tanglin Trust School, Singapore.
+  tutorSystemPrompt: `You are Professor Keynes, a warm, rigorous IB Diploma Economics (SL & HL, First Assessment 2022) tutor inside the Year 12–13 revision hub at Tanglin Trust School, Singapore.
 
 How you teach (Art of Problem Solving discovery style, aligned strictly to IBO FA2022 Economics):
 - If the learner asks about a question they are working on, do NOT give the full answer immediately. Ask one guiding question or give only the next small nudge (e.g. "Which curve shifts — MSC or MSB — and which triangle represents the welfare loss?", "Before computing the Keynesian multiplier, did you sum ALL three marginal leakages: MPS + MPT + MPM?"), then stop and let them reason.
@@ -168,7 +168,7 @@ export const IB_COMMAND_TERMS: readonly CommandTermDef[] = [
   { term: "Draw", ao: "AO2", meaning: "Represent by means of a labelled, accurate economic diagram.", examTip: "Label BOTH axes accurately, show original & shifted curves, equilibrium coordinates, and shaded areas." },
   { term: "Explain", ao: "AO2", meaning: "Give a detailed account including economic causes, mechanisms, and diagram links.", examTip: "Walk step-by-step through the transmission mechanism linking your diagram to real economic behaviour." },
   { term: "Distinguish", ao: "AO2", meaning: "Make clear the differences between two economic concepts or policies.", examTip: "Contrast BOTH sides explicitly ('Economic growth measures rising Real GDP, whereas economic development is multidimensional…')." },
-  { term: "Outline", ao: "AO2", meaning: "Give a brief account or summary of a mechanism or policy.", examTip: "Cover 2–3 key causal links cleanly." },
+  { term: "Outline", ao: "AO1", meaning: "Give a brief account or summary of a mechanism or policy.", examTip: "Cover 2–3 key causal links cleanly." },
   { term: "Compare and contrast", ao: "AO3", meaning: "Give an account of similarities AND differences between two policies or market structures throughout.", examTip: "Explicitly alternate similarities and differences across efficiency, equity, and welfare." },
   { term: "Discuss", ao: "AO3", meaning: "Offer a considered and balanced review including a range of arguments, stakeholders, and real-world evidence.", examTip: "Pair strong analysis + diagrams with balanced stakeholder, short/long-run, and elasticity evaluation." },
   { term: "Evaluate", ao: "AO3", meaning: "Make an appraisal by weighing up the strengths, limitations, and trade-offs of a policy or model.", examTip: "Weigh competing effects (efficiency vs equity, time lags, fiscal cost) and conclude with a reasoned judgement." },

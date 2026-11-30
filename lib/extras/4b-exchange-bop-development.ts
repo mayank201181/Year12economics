@@ -87,7 +87,7 @@ export const extras: TopicExtras = {
         "Notice which items are **traded goods** (closer to market exchange rates) versus **non-traded local services** like haircuts or hawker meals (far cheaper than market rates predict!).",
       ],
       maths:
-        "Implied PPP rate = {{P_local / P_foreign}}; Currency undervaluation % = {{((PPP - e_market) / e_market) * 100}}.",
+        "Implied PPP rate = {{P_local / P_foreign}}; Currency valuation % (negative = undervalued) = {{((PPP - e_market) / e_market) * 100}}.",
     },
     {
       title: "Paper 2 IA Detective: Diagnose a Country's Development Gap",

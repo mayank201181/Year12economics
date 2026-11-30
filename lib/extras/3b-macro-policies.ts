@@ -23,7 +23,7 @@ export const extras: TopicExtras = {
         "Start Round 1 with all 100 chips spent at the Domestic Shop (`+$100m` GDP). Before Round 2, pour 10 chips into Savings, 15 into Tax, and 25 into Imports — leaving 50 chips.",
         "Spend the remaining 50 chips in Round 2 (`+$50m` GDP), then withdraw 50% again into the three leakage cups (5, 7.5, 12.5), leaving 25 chips for Round 3.",
         "Continue for 5 rounds, summing total domestic spending AND summing total chips sitting inside the three leakage cups.",
-        "Now repeat with a closed-economy rule (`MPM = 0.05`, total `MPW = 0.30`) and compare how much larger total GDP becomes!",
+        "Now repeat with a less open economy rule (`MPM = 0.05`, total `MPW = 0.30`) and compare how much larger total GDP becomes!",
       ],
       maths:
         "Total spending approaches {{100 * (1 / 0.50) = $200 million}}, and notice the magic stopping condition: the cascade finishes at the exact moment total leakages in the three cups equal the initial $100m injection ({{0.50 * 200 = 100}})!",

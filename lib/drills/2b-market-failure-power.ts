@@ -593,7 +593,7 @@ export const drills: Drill[] = [
               ? [{ spec: { type: "number" as const, value: combinedNash }, feedback: `$${combinedNash}m is the Nash combined profit; subtract it from the collusive total $${combinedColl}m.` }]
               : []),
           ],
-          hint: "Compare combined profit at (${stratH}, ${stratH}) against combined profit at the Nash equilibrium (${stratL}, ${stratL}).",
+          hint: `Compare combined profit at (${stratH}, ${stratH}) against combined profit at the Nash equilibrium (${stratL}, ${stratL}).`,
           solution: [
             `Collusive combined profit = {{${R} + ${R} = $${combinedColl}}}m.`,
             `Unique Nash equilibrium is (${stratL}, ${stratL}) with combined profit {{${P} + ${P} = $${combinedNash}}}m.`,

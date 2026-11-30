@@ -46,8 +46,8 @@ const SVG_PRICE_CEILING = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 
   <text x="12" y="47" font-size="10" fill="#475569">(S$/kg)</text>
   <text x="242" y="234" font-size="11" font-weight="600" fill="#1e293b">Quantity of Rice</text>
   <polygon points="146,154 146,74 190,114" fill="#ef4444" fill-opacity="0.28" stroke="#b91c1c" stroke-width="1.2" />
-  <line x1="80" y1="194" x2="294" y2="34" stroke="#2563eb" stroke-width="2.4" />
-  <text x="296" y="38" font-size="11" font-weight="700" fill="#2563eb">S</text>
+  <line x1="102" y1="194" x2="278" y2="34" stroke="#2563eb" stroke-width="2.4" />
+  <text x="281" y="38" font-size="11" font-weight="700" fill="#2563eb">S</text>
   <line x1="88" y1="34" x2="306" y2="196" stroke="#0f766e" stroke-width="2.4" />
   <text x="308" y="198" font-size="11" font-weight="700" fill="#0f766e">D</text>
   <line x1="52" y1="154" x2="328" y2="154" stroke="#dc2626" stroke-width="2.2" />

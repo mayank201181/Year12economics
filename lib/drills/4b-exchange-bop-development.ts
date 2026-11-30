@@ -436,7 +436,7 @@ export const drills: Drill[] = [
         solution: [
           `Export volume rises \`${clean(a * depPct)}%\` → \`X₁ = ${v0} × ${clean(1 + a * dep)} = $${clean(x1)}bn\`.`,
           `Import volume falls \`${clean(b * depPct)}%\` to \`${clean(qm1)}bn\`, priced at \`${(1 + dep).toFixed(2)}\` → \`M₁ = ${clean(qm1)} × ${(1 + dep).toFixed(2)} = $${clean(m1)}bn\`.`,
-          `New trade balance = \`${clean(x1)} − ${clean(m1)} = ${num(bal)} $bn\` (consistent with |PED_X| + |PED_M| = \`${mlSum.toFixed(1)}\`).`,
+          `New trade balance = \`${clean(x1)} − ${clean(m1)} = ${num(bal)} $bn\` (the Marshall–Lerner rule is exact only for very small changes, so a sum at or just below 1 can still give a small surplus here; |PED_X| + |PED_M| = \`${mlSum.toFixed(1)}\`).`,
         ],
       };
     },

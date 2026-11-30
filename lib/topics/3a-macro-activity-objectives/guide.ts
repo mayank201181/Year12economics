@@ -407,7 +407,7 @@ Under the ILO definition, a person is **unemployed** if they are of working age,
 - **Cost-push inflation:** leftward SRAS shift from higher wages, energy prices, or imported-input costs → causes **stagflation**.
 - **Disinflation vs Deflation:** **Disinflation** means a slower *positive* inflation rate (e.g. 6% → 2%; prices still rise). **Deflation** means a *negative* inflation rate (average prices fall). While benign supply-side deflation (tech productivity) raises real output, **malign demand-side deflation** triggers a **deflationary spiral**: consumers delay purchases expecting lower future prices → AD falls further → firms slash prices and lay off workers → the **real value of existing debt rises**, squeezing borrowers and banks.
 
-### 4. Sustainable Level of National Debt
+### 4. [HL] Sustainable Level of National Debt
 A **budget deficit** is an annual *flow* ({{G > T}} in one year); **national debt** is the accumulated *stock* of all past deficits minus surpluses, evaluated via the **Debt-to-GDP ratio**. High, rising debt-to-GDP ratios carry major opportunity costs: higher debt-servicing interest crowds out health/education budgets, credit-rating downgrades raise borrowing yields, fiscal capacity shrinks for future recessions, and heavy external debt drains foreign currency.
 
 ### 5. [HL] The Short-Run & Long-Run Phillips Curve
@@ -570,7 +570,7 @@ The **Lorenz curve** graphs the cumulative percentage of population (ranked poor
   - **Gini = 1:** complete inequality (one household captures 100% of national income).
 
 ### Absolute vs Relative Poverty & Single/Composite Measures
-- **Absolute poverty:** lacking sufficient income to afford basic physical survival essentials (food, clean water, shelter, basic clothing). The World Bank sets the international extreme poverty line at **$2.15/day (2017 PPP)**.
+- **Absolute poverty:** lacking sufficient income to afford basic physical survival essentials (food, clean water, shelter, basic clothing). The World Bank sets the international extreme poverty line at **$3.00/day (2021 PPP; raised from $2.15 in June 2025)**.
 - **Relative poverty:** having household income below a specified percentage (typically **50% or 60%**) of the country's *median* income — measuring exclusion from prevailing social standards.
 - **Minimum Income Standards (MIS):** estimates the minimum budget required for a household to achieve a socially acceptable standard of living in a specific society.
 - **Multidimensional Poverty Index (MPI):** a composite indicator tracking acute deprivations across **3 dimensions** — Health, Education, and Standard of Living — using 10 concrete indicators (e.g. child mortality, years of schooling, electricity, clean water, sanitation), capturing non-income poverty that monetary lines miss.
@@ -721,7 +721,7 @@ Taxes are classified by how the **Average Tax Rate (ATR)** behaves as income ris
       keyPoints: [
         "Income is a flow; wealth is a stock — wealth inequality is almost always more unequal than income inequality.",
         "On a Lorenz curve, bowing further away from the 45° line signals higher inequality; Gini = A / (A + B) spans 0 (equality) to 1 (complete inequality).",
-        "Absolute poverty tracks survival needs ($2.15/day PPP); relative poverty tracks exclusion below 50–60% of national median income; MPI captures non-income health, education, and living-standard deprivations.",
+        "Absolute poverty tracks survival needs ($3.00/day, 2021 PPP); relative poverty tracks exclusion below 50–60% of national median income; MPI captures non-income health, education, and living-standard deprivations.",
         "Progressive taxes have MTR > ATR; proportional taxes have MTR = ATR; flat indirect taxes (VAT/GST) are regressive because poorer households spend a higher fraction of income.",
         "Evaluating redistribution always weighs **equity gains** against **efficiency/fiscal trade-offs** (work incentives, capital flight, administrative cost, budget sustainability).",
       ],
@@ -793,7 +793,7 @@ Taxes are classified by how the **Average Tax Rate (ATR)** behaves as income ris
       },
       {
         front: "Absolute vs Relative Poverty & MPI",
-        back: "Absolute poverty = inability to meet basic physical survival needs ($2.15/day PPP). Relative poverty = income below 50–60% of national median. MPI measures non-income deprivations in health, education, and living standards.",
+        back: "Absolute poverty = inability to meet basic physical survival needs ($3.00/day, 2021 PPP). Relative poverty = income below 50–60% of national median. MPI measures non-income deprivations in health, education, and living standards.",
       },
       {
         front: "[HL] Marginal Tax Rate (MTR) vs Average Tax Rate (ATR)",
@@ -835,7 +835,7 @@ Taxes are classified by how the **Average Tax Rate (ATR)** behaves as income ris
         right: "Full employment occurs at the **Natural Rate of Unemployment (NRU)** — when cyclical unemployment is zero, but healthy frictional, seasonal, and unavoidable structural unemployment still exist.",
       },
       {
-        wrong: "A higher inflation rate always moves an economy down-left along a fixed Phillips Curve with lower unemployment.",
+        wrong: "A higher inflation rate always moves an economy up-left along a fixed Phillips Curve with lower unemployment.",
         right: "Only demand-pull (AD) expansions move along SRPC. Cost-push supply shocks shift **SRPC outward**, raising inflation and unemployment simultaneously (**stagflation**), and in the long run expectations return unemployment to vertical **LRPC at NRU**.",
         level: "HL",
       },

@@ -457,7 +457,7 @@ export const drills: Drill[] = [
         { text: `strengthening competition law to break up domestic price-fixing cartels and anti-competitive mergers`, pillar: "anti-monopoly regulation (encouraging competition)" },
         { text: `lowering the top corporate profit tax rate by ${pct} percentage points to boost retained earnings`, pillar: "incentive-related corporate tax cut" },
         { text: `cutting marginal personal income tax rates by ${pct} percentage points to raise post-tax work incentives`, pillar: "incentive-related personal tax cut" },
-        { text: `reforming labour laws to reduce trade-union strike restrictions and decentralise wage bargaining`, pillar: "labour-market reform (flexibility)" },
+        { text: `reforming labour laws to curb trade-union strike powers and decentralise wage bargaining`, pillar: "labour-market reform (flexibility)" },
         { text: `shortening the maximum duration of unemployment benefits to encourage faster job search`, pillar: "labour-market reform (work incentives)" },
         { text: `lowering statutory youth minimum-wage floors to reduce payroll costs for entry-level hiring`, pillar: "labour-market reform (wage flexibility)" },
         { text: `deregulating Sunday trading hours and business zoning permits across retail districts`, pillar: "deregulation (encouraging competition)" },

@@ -508,7 +508,7 @@ export const drills: Drill[] = [
         const askPc = rng.bool();
         if (askPc) {
           const traps: Trap[] = [];
-          addTrapIfDistinct(traps, pc, pe + t, "Consumers do not pay 100% of the tax unless demand is perfectly inelastic (PED = 0).");
+          addTrapIfDistinct(traps, pc, pe + t, "Consumers do not pay 100% of the tax unless demand is perfectly inelastic (PED = 0) or supply is perfectly elastic.");
           addTrapIfDistinct(traps, pc, pp, `$${pp} is the net price kept by producers (P_p = P_c − t), not consumer price P_c.`);
           return {
             prompt: `[HL] The market for ${good} has ${eqText} (price in $, quantity in single units). A **$${t}** specific indirect tax is imposed on producers. Calculate the new consumer price **P_c** (in $).`,

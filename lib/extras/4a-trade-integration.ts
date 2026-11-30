@@ -98,7 +98,7 @@ export const extras: TopicExtras = {
         '<line x1="75" y1="260" x2="75" y2="42" stroke="#1f2937" stroke-width="2"/>' +
         '<line x1="85" y1="260" x2="295" y2="50" stroke="#15803d" stroke-width="2.6"/>' +
         '<line x1="235" y1="260" x2="445" y2="50" stroke="#7c3aed" stroke-width="2.6"/>' +
-        '<line x1="150" y1="45" x2="435" y2="260" stroke="#b45309" stroke-width="2.6"/>' +
+        '<line x1="198" y1="45" x2="435" y2="260" stroke="#b45309" stroke-width="2.6"/>' +
         '<line x1="75" y1="215" x2="475" y2="215" stroke="#0369a1" stroke-width="2.2"/>' +
         '<line x1="75" y1="165" x2="330" y2="165" stroke="#7c3aed" stroke-width="1.8" stroke-dasharray="5 3"/>' +
         '<line x1="130" y1="215" x2="130" y2="260" stroke="#6b7280" stroke-width="1.3" stroke-dasharray="4 3"/>' +

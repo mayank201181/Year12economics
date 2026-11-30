@@ -631,7 +631,7 @@ Most supply-side policies do **not** only shift \`LRAS\`!
       strategies: [
         "In **Paper 1 Part (b)** essays comparing market-based vs interventionist policies, build your evaluation around **four crisp clashes**: (1) fiscal budget cost, (2) equity / income distribution, (3) time lags & short-run AD impact, and (4) market failure vs government failure.",
         "Always check the **state of the business cycle**: in a deep Keynesian recession, pure market-based supply-side reform cannot cure cyclical unemployment on its own — it must be paired with expansionary demand-side policy!",
-        "Bring concrete real-world examples (e.g. **Singapore's SkillsFuture**, **Germany's Hartz labour reforms**, or **UK 1980s privatisations**) to unlock Level 4 (13–15 marks).",
+        "Bring concrete real-world examples (e.g. **Singapore's SkillsFuture**, **Germany's Hartz labour reforms**, or **UK 1980s privatisations**) to reach the top markband (13–15 marks).",
       ],
       thinkDeeper:
         "In practice, most successful economies combine market-based and interventionist supply-side policies — for instance, Denmark's 'flexicurity' model pairs easy hiring and firing (market-based flexibility) with generous unemployment insurance and active state retraining (interventionist human capital). Why might combining the two outperform relying strictly on either approach alone?",
@@ -845,7 +845,7 @@ Most supply-side policies do **not** only shift \`LRAS\`!
         emoji: "🇩🇪",
         title: "Germany's Hartz Labour-Market Reforms (2003–2005)",
         detail:
-          "Germany enacted market-based labour reforms shortening unemployment benefit durations, modernising job centres, and expanding flexible 'mini-jobs'. Structural unemployment fell sharply from ~11% to under 4% over the next decade, though critics noted higher low-wage inequality.",
+          "Germany enacted market-based labour reforms shortening unemployment benefit durations, modernising job centres, and expanding flexible 'mini-jobs'. Unemployment fell sharply from ~11% in 2005 to under 4% by 2018, though critics noted higher low-wage inequality.",
       },
     ],
     videos: [

@@ -814,7 +814,7 @@ Given linear functions {{Q_d = a - bP}} and {{Q_s = c + dP}}:
         emoji: "💼",
         title: "UK Workplace Pension Auto-Enrolment (2012) [HL]",
         detail:
-          "Switching employees from opt-in to **default opt-out** workplace pensions lifted eligible private-sector pension participation from roughly 47% in 2012 to over 88% within a decade — textbook proof of Thaler & Sunstein's choice architecture overcoming present bias and status quo inertia.",
+          "Switching employees from opt-in to **default opt-out** workplace pensions lifted eligible employees' workplace-pension participation from roughly 55% in 2012 to about 88% within a decade — textbook proof of Thaler & Sunstein's choice architecture overcoming present bias and status quo inertia.",
       },
       {
         emoji: "🌾",
