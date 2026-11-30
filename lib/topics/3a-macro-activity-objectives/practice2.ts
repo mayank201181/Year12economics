@@ -579,12 +579,12 @@ export const morePapers: Paper[] = [
         guideRef: "inequality-lorenz-taxation",
         marks: 4,
         question:
-          "Explain how the **Multidimensional Poverty Index (MPI)** improves upon single monetary thresholds such as the World Bank **$2.15/day (2017 PPP)** absolute poverty line.",
+          "Explain how the **Multidimensional Poverty Index (MPI)** improves upon single monetary thresholds such as the World Bank **$3.00/day (2021 PPP)** absolute poverty line.",
         modelAnswer:
-          "Monetary lines such as the World Bank's $2.15/day (2017 PPP) threshold capture only whether a household's daily cash income or consumption covers bare physical survival basics, ignoring whether vital public services are actually accessible. By contrast, the Multidimensional Poverty Index is a composite measure tracking acute household deprivations across three core dimensions — Health, Education, and Standard of Living — using ten concrete indicators. These include nutrition and child mortality, years of schooling and school attendance, plus access to clean drinking water, sanitation, electricity, cooking fuel, adequate housing, and basic assets. Measuring overlapping non-income deprivations reveals families earning slightly above $2.15/day who still suffer severe poverty in healthcare, schooling, or sanitation, enabling far better-targeted public policy.",
+          "Monetary lines such as the World Bank's $3.00/day (2021 PPP) threshold capture only whether a household's daily cash income or consumption covers bare physical survival basics, ignoring whether vital public services are actually accessible. By contrast, the Multidimensional Poverty Index is a composite measure tracking acute household deprivations across three core dimensions — Health, Education, and Standard of Living — using ten concrete indicators. These include nutrition and child mortality, years of schooling and school attendance, plus access to clean drinking water, sanitation, electricity, cooking fuel, adequate housing, and basic assets. Measuring overlapping non-income deprivations reveals families earning slightly above $3.00/day who still suffer severe poverty in healthcare, schooling, or sanitation, enabling far better-targeted public policy.",
         markScheme: [
           {
-            point: "Identifies limitation of $2.15/day monetary line: tracks only cash income/consumption for bare physical survival while missing non-income needs.",
+            point: "Identifies limitation of $3.00/day monetary line: tracks only cash income/consumption for bare physical survival while missing non-income needs.",
             keywords: ["bare physical survival", "cash income", "public services"],
           },
           {
@@ -596,7 +596,7 @@ export const morePapers: Paper[] = [
             keywords: ["sanitation", "electricity", "child mortality", "schooling"],
           },
           {
-            point: "Explains analytical advantage: uncovers households earning above $2.15/day who still suffer overlapping deprivations, improving policy targeting.",
+            point: "Explains analytical advantage: uncovers households earning above $3.00/day who still suffer overlapping deprivations, improving policy targeting.",
             keywords: ["overlapping", "slightly above", "targeted"],
           },
         ],

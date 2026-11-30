@@ -1349,7 +1349,7 @@ export const mcqPapers: Paper[] = [
           "Check which D-A-T-E-C pillars the candidate hit (D, A, T) and which crucial pillars were omitted (E, C).",
           "In IB AO3 questions, strong analysis without evaluation caps out in the upper-middle band.",
         ],
-        strategy: "Evaluation (E + C) is the gatekeeper from Band 5–7 to Band 9–10",
+        strategy: "Evaluation (E + C) is the gatekeeper from Band 5–6 to Band 9–10",
       },
       {
         id: "5-hl-paper3-policy-quant-m3-q16",

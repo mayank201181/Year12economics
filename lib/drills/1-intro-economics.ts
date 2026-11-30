@@ -112,7 +112,7 @@ const ppcOpportunityCost: Drill = {
     if (rng.bool(0.5)) {
       const pctChoices = [25, 50, 100] as const;
       const pct = rng.pick(pctChoices);
-      const baseUnit = pct === 25 ? 16 : 20;
+      const baseUnit = pct === 25 ? 16 : pct === 50 ? 40 : 20;
       const xOld = rng.int(2, 10) * baseUnit;
       const xNew = clean(xOld * (1 + pct / 100));
       const newOcs = [0.5, 0.75, 1.2, 1.25, 1.5, 1.8, 2, 2.5, 3] as const;
@@ -249,8 +249,8 @@ const circularFlowNet: Drill = {
     const t3 = rng.int(45, 110);
     const m3 = rng.int(40, 100);
     const w3 = s3 + t3 + m3;
-    const known1 = rng.int(30, 80);
-    const known2 = rng.int(35, 85);
+    const known1 = rng.int(30, 55);
+    const known2 = rng.int(35, 60);
     const needed = w3 - known1 - known2;
 
     if (missingKind === "G") {

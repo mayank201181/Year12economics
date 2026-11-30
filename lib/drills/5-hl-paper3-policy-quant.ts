@@ -419,7 +419,8 @@ export const drills: Drill[] = [
       let d = rng.int(2, 6);
       if (d === b) d = b === 6 ? 4 : b + 1;
       const pw = rng.pick([20, 25, 30, 40, 50, 60, 80, 100]);
-      const ratePct = rng.pick([10, 20, 25, 30, 40]);
+      // Tier 3 keeps only rates that give a whole-dollar tariff, so every answer is exact to 1 d.p.
+      const ratePct = rng.pick([10, 20, 25, 30, 40].filter((r) => tier === 2 || (pw * r) % 100 === 0));
       const t = tier === 2 ? rng.pick([4, 6, 8, 10, 12, 16, 20]) : clean((pw * ratePct) / 100);
       const pt = clean(pw + t);
 

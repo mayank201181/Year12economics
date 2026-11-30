@@ -419,6 +419,11 @@ export const drills: Drill[] = [
       const bal = roundTo(x1 - m1, 2);
       const mlSum = roundTo(a + b, 1);
       const forgotPriceTrap = roundTo(x1 - qm1, 2);
+      // The ML sum predicts the sign exactly only for tiny changes: flag the cases where a sum at or below 1 still gives no deficit.
+      const mlNote =
+        mlSum > 1 || bal < 0
+          ? `consistent with |PED_X| + |PED_M| = \`${mlSum.toFixed(1)}\``
+          : `the Marshall–Lerner rule is exact only for very small changes, so a sum at or just below 1 can still avoid a deficit here; |PED_X| + |PED_M| = \`${mlSum.toFixed(1)}\``;
       return {
         prompt: `[HL] ${country} starts with balanced trade in domestic currency: \`X₀ = $${v0}bn\` and \`M₀ = $${v0}bn\` (initial domestic prices \`1.00\`). Its currency depreciates \`${depPct}%\` (domestic export price stays \`1.00\`; domestic import price rises \`${depPct}%\` to \`${(1 + dep).toFixed(2)}\`). Given \`|PED_X| = ${a.toFixed(1)}\` and \`|PED_M| = ${b.toFixed(1)}\`, calculate the new trade balance \`X₁ − M₁\` (in \`$bn\`, to 2 d.p., include minus sign if deficit).`,
         answer: { type: "number", value: bal, tolerance: 0.02, display: `${bal >= 0 ? "+" : "−"}$${Math.abs(bal)}bn` },
@@ -436,7 +441,7 @@ export const drills: Drill[] = [
         solution: [
           `Export volume rises \`${clean(a * depPct)}%\` → \`X₁ = ${v0} × ${clean(1 + a * dep)} = $${clean(x1)}bn\`.`,
           `Import volume falls \`${clean(b * depPct)}%\` to \`${clean(qm1)}bn\`, priced at \`${(1 + dep).toFixed(2)}\` → \`M₁ = ${clean(qm1)} × ${(1 + dep).toFixed(2)} = $${clean(m1)}bn\`.`,
-          `New trade balance = \`${clean(x1)} − ${clean(m1)} = ${num(bal)} $bn\` (the Marshall–Lerner rule is exact only for very small changes, so a sum at or just below 1 can still give a small surplus here; |PED_X| + |PED_M| = \`${mlSum.toFixed(1)}\`).`,
+          `New trade balance = \`${clean(x1)} − ${clean(m1)} = ${num(bal)} $bn\` (${mlNote}).`,
         ],
       };
     },

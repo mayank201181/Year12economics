@@ -107,7 +107,7 @@ const SVG_SUBSIDY_WELFARE = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 
 
 export const extras: TopicExtras = {
   hook:
-    "Why can a Singapore car permit auction exceed S$140,000, why did a 24p UK sugar tax make soft-drink giants secretly rewrite their recipes overnight, and how did switching ONE tiny checkbox lift workplace pension participation from 47% to 88%? Everything starts right here in Unit 2A.",
+    "Why can a Singapore car permit auction exceed S$140,000, why did a 24p UK sugar tax make soft-drink giants secretly rewrite their recipes overnight, and how did switching ONE tiny checkbox lift workplace pension participation from 55% to 88%? Everything starts right here in Unit 2A.",
   didYouKnow: [
     "At Amsterdam's Schiphol Airport, etching a tiny black housefly onto men's urinals cut bathroom spillage by 80% — Richard Thaler and Cass Sunstein's most famous example of a near-zero-cost behavioural **nudge**.",
     "Singapore's Human Organ Transplant Act (HOTA) uses an **opt-out default choice**, giving Singapore dramatically higher potential donor pools than opt-in systems without ever banning anyone from opting out.",

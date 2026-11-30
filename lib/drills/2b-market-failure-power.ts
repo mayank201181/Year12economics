@@ -359,7 +359,7 @@ export const drills: Drill[] = [
         const a = mc + 2 * b * qm;
         const pm = mc + b * qm;
         const grossMargin = (pm - mc) * qm;
-        const tfc = rng.int(1, Math.max(2, Math.floor(grossMargin / 100) - 1)) * 50;
+        const tfc = rng.int(1, Math.max(1, Math.floor(grossMargin / 100) - 1)) * 50;
         const profit = grossMargin - tfc;
         const ask = rng.pick(["price", "profit"] as const);
         const dStr = b === 1 ? `${a} - Q` : `${a} - ${b}Q`;

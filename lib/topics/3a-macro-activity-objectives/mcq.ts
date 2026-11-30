@@ -1030,14 +1030,14 @@ export const mcqPapers: Paper[] = [
         question:
           "In a wealthy economy, every resident earns well above $20/day (PPP), yet 16% of households earn less than 50% of the national median income and struggle to afford internet access, decent housing, or school trips. This situation best illustrates:",
         options: [
-          "Widespread absolute poverty measured by the World Bank $2.15/day (2017 PPP) extreme line",
+          "Widespread absolute poverty measured by the World Bank $3.00/day (2021 PPP) extreme line",
           "Significant relative poverty despite the near-elimination of extreme absolute poverty",
           "Perfect income equality paired with a Gini coefficient close to zero",
           "Severe structural deflation depressing the national median household income",
         ],
         answerIndex: 1,
         explanation:
-          "**Absolute poverty** tracks inability to meet physical survival basics (e.g. $2.15/day PPP), whereas **relative poverty** measures falling below a threshold share (often 50% or 60%) of national median income — capturing social exclusion inside affluent nations.",
+          "**Absolute poverty** tracks inability to meet physical survival basics (e.g. $3.00/day PPP), whereas **relative poverty** measures falling below a threshold share (often 50% or 60%) of national median income — capturing social exclusion inside affluent nations.",
         hints: [
           "Notice the benchmark mentioned: 50% of national median income.",
           "Which poverty concept is tied to a society's median living standard rather than survival calories?",
@@ -1382,10 +1382,10 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 0,
         explanation:
-          "**Minimum Income Standards (MIS)** estimates the minimum budget required for a household to attain a socially acceptable standard of living within a specific society — going beyond bare physical survival ($2.15/day (2017 PPP) World Bank extreme line) while grounding poverty in real-world living costs rather than an arbitrary share of median income.",
+          "**Minimum Income Standards (MIS)** estimates the minimum budget required for a household to attain a socially acceptable standard of living within a specific society — going beyond bare physical survival ($3.00/day (2021 PPP) World Bank extreme line) while grounding poverty in real-world living costs rather than an arbitrary share of median income.",
         hints: [
           "Focus on the phrase 'minimum household budget for a socially acceptable standard of living in a specific society'.",
-          "Distinguish this budget-based indicator from the international $2.15/day line and the Gini coefficient.",
+          "Distinguish this budget-based indicator from the international $3.00/day line and the Gini coefficient.",
         ],
       },
       {
@@ -1396,7 +1396,7 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Evaluate",
         guideRef: "inequality-lorenz-taxation",
         question:
-          "Country U records a very low **Gini coefficient of 0.25**, yet **70%** of its citizens subsist on less than **$2.15 per day (2017 PPP)**. What key analytical principle does Country U demonstrate?",
+          "Country U records a very low **Gini coefficient of 0.25**, yet **70%** of its citizens subsist on less than **$3.00 per day (2021 PPP)**. What key analytical principle does Country U demonstrate?",
         options: [
           "A low Gini coefficient guarantees high Real GDP per capita and minimal deprivation",
           "Absolute poverty automatically disappears whenever a country's Gini falls below 0.30",
@@ -2422,14 +2422,14 @@ export const mcqPapers: Paper[] = [
         options: [
           "Both absolute poverty and relative poverty fall by exactly half across the population",
           "Absolute poverty stays unchanged while relative poverty falls sharply to near zero",
-          "Absolute poverty falls as families cross the $2.15/day (2017 PPP) line, while relative poverty stays unchanged",
+          "Absolute poverty falls as families cross the $3.00/day (2021 PPP) line, while relative poverty stays unchanged",
           "Both absolute poverty and relative poverty increase because doubling incomes widens the Gini coefficient",
         ],
         answerIndex: 2,
         explanation:
-          "Because **absolute poverty** is anchored to a fixed survival line ($2.15/day PPP), doubling everyone's real income lifts many families above that fixed floor, reducing absolute poverty. However, **relative poverty** tracks income below 50–60% of the *national median*; when every income doubles, the median doubles too, leaving the exact same share of households below 50% of the median! Assuming relative poverty falls whenever everyone gets richer overlooks that its threshold moves upward with median income.",
+          "Because **absolute poverty** is anchored to a fixed survival line ($3.00/day PPP), doubling everyone's real income lifts many families above that fixed floor, reducing absolute poverty. However, **relative poverty** tracks income below 50–60% of the *national median*; when every income doubles, the median doubles too, leaving the exact same share of households below 50% of the median! Assuming relative poverty falls whenever everyone gets richer overlooks that its threshold moves upward with median income.",
         hints: [
-          "Notice that the absolute poverty line ($2.15/day) is fixed, whereas the relative poverty line (50% of median) moves with incomes.",
+          "Notice that the absolute poverty line ($3.00/day) is fixed, whereas the relative poverty line (50% of median) moves with incomes.",
           "If a family earning $10 vs a median of $25 both double to $20 and $50, is $20 still below 50% of $50?",
         ],
       },
@@ -2630,7 +2630,7 @@ export const mcqPapers: Paper[] = [
           "Both countries must have identical income shares in every population quintile from poorest to richest",
           "One country's statistical office must have miscalculated Area A because different curves cannot share a Gini",
           "Identical Gini scores can mask very different income distributions across bottom, middle, and top quintiles",
-          "Crossing Lorenz curves prove that both nations suffer from severe absolute poverty below $2.15 per day",
+          "Crossing Lorenz curves prove that both nations suffer from severe absolute poverty below $3.00 per day",
         ],
         answerIndex: 2,
         explanation:

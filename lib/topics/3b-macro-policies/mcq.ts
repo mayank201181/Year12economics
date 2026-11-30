@@ -2543,7 +2543,7 @@ export const mcqPapers: Paper[] = [
           "Weigh the unemployment drop (~11% to under 4%) against its impact on low-wage workers.",
         ],
         explanation:
-          "Germany's market-based Hartz reforms shortened unemployment benefit durations and expanded flexible 'mini-jobs', helping slash structural unemployment from ~11% in 2005 to under 4% by the late 2010s — yet critics highlighted rising low-wage employment and wider income inequality. Confusing Hartz reforms with Quantitative Easing or public infrastructure mixes up distinct policy toolkits.",
+          "Germany's market-based Hartz reforms shortened unemployment benefit durations and expanded flexible 'mini-jobs', helping slash unemployment from ~11% in 2005 to under 4% by the late 2010s — yet critics highlighted rising low-wage employment and wider income inequality. Confusing Hartz reforms with Quantitative Easing or public infrastructure mixes up distinct policy toolkits.",
       },
       {
         id: "3b-macro-policies-m6-q09",

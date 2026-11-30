@@ -21,15 +21,20 @@ const P3_POLICY_MARKBANDS: MarkBand[] = [
     indicators: ["Lists several generic policies instead of committing to one", "Minimal synthesis with calculated figures"],
   },
   {
-    band: "5–7",
-    marks: [5, 7],
+    band: "5–6",
+    marks: [5, 6],
+    descriptor: "An appropriate policy is identified and explained, but relevant economic theory is only partly used, support from the text/data is limited, and synthesis or evaluation is superficial.",
+  },
+  {
+    band: "7–8",
+    marks: [7, 8],
     descriptor:
       "One clear policy is recommended and explained using accurate economic theory and explicit references to the stimulus text/data; valid strengths and limitations are considered though synthesis may be uneven.",
     indicators: ["Clear transmission mechanism", "Uses stimulus figures and identifies at least one real trade-off"],
   },
   {
-    band: "8–10",
-    marks: [8, 10],
+    band: "9–10",
+    marks: [9, 10],
     descriptor:
       "A decisive, fully justified policy recommendation is tightly anchored in stimulus text, data, and prior Paper 3 calculations, backed by rigorous causal transmission and balanced evaluation of stakeholder, short- vs long-run, elasticity, and fiscal/external trade-offs plus targeted complementary support.",
     indicators: [

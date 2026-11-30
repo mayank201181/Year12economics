@@ -25,13 +25,18 @@ const MARKBANDS_8M: MarkBand[] = [
 const MARKBANDS_10M: MarkBand[] = [
   { band: "0", marks: [0, 0], descriptor: "The work does not reach a standard described by the descriptors below." },
   {
-    band: "1–3",
-    marks: [1, 3],
-    descriptor: "Limited understanding of the question with sparse, inaccurate, or generic economic terminology and missing or flawed diagrams.",
+    band: "1–2",
+    marks: [1, 2],
+    descriptor: "Little understanding of the question with sparse, inaccurate, or generic economic terminology and missing or flawed diagrams.",
   },
   {
-    band: "4–6",
-    marks: [4, 6],
+    band: "3–4",
+    marks: [3, 4],
+    descriptor: "Limited understanding of the specific demands of the question; some relevant economic terms are stated but theory is described rather than explained, and any diagram is included without explanation or contains errors.",
+  },
+  {
+    band: "5–6",
+    marks: [5, 6],
     descriptor: "Understanding of the specific demands of the question using mostly accurate economic theory and diagrams, though explanations lack depth or complete causal links.",
   },
   {
@@ -305,7 +310,7 @@ export const practice: TopicPractice = {
       ],
       answerIndex: 2,
       explanation:
-        "**Absolute poverty** tracks inability to meet essential biological survival needs (e.g. $2.15/day PPP), whereas **relative poverty** defines deprivation relative to prevailing societal living standards (commonly below 50% or 60% of national median income).",
+        "**Absolute poverty** tracks inability to meet essential biological survival needs (e.g. $3.00/day PPP), whereas **relative poverty** defines deprivation relative to prevailing societal living standards (commonly below 50% or 60% of national median income).",
       hints: [
         "Match 'absolute' with a fixed survival threshold and 'relative' with a comparison to fellow citizens.",
         "Relative poverty moves upward as a country's median income rises.",

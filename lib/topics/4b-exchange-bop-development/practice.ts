@@ -53,13 +53,18 @@ const BANDS_10_P1A: MarkBand[] = [
     descriptor: "The work does not reach a standard described by the descriptors below.",
   },
   {
-    band: "1–3",
-    marks: [1, 3],
-    descriptor: "Limited understanding of the question with superficial definitions and incomplete or inaccurate theory.",
+    band: "1–2",
+    marks: [1, 2],
+    descriptor: "Little understanding of the question with superficial definitions and incomplete or inaccurate theory.",
   },
   {
-    band: "4–6",
-    marks: [4, 6],
+    band: "3–4",
+    marks: [3, 4],
+    descriptor: "Limited understanding of the specific demands of the question; some relevant economic terms are stated but theory is described rather than explained, and any diagram is included without explanation or contains errors.",
+  },
+  {
+    band: "5–6",
+    marks: [5, 6],
     descriptor: "Generally accurate economic explanation with relevant terminology, though transmission links or diagram analysis remain partial.",
   },
   {
@@ -81,13 +86,18 @@ const BANDS_10_P3: MarkBand[] = [
     descriptor: "The work does not reach a standard described by the descriptors below.",
   },
   {
-    band: "1–3",
-    marks: [1, 3],
+    band: "1–2",
+    marks: [1, 2],
     descriptor: "Generic policy suggestion with little reference to the provided quantitative data and weak economic reasoning.",
   },
   {
-    band: "4–6",
-    marks: [4, 6],
+    band: "3–4",
+    marks: [3, 4],
+    descriptor: "A broadly relevant policy is identified with limited explanation of its economic mechanism and only brief, descriptive reference to the stimulus data; evaluation is absent or asserted.",
+  },
+  {
+    band: "5–6",
+    marks: [5, 6],
     descriptor: "Identifies a relevant policy linked to some stimulus figures and explains basic transmission mechanisms with limited evaluation.",
   },
   {

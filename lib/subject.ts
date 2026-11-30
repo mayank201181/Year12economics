@@ -19,7 +19,7 @@ export interface ExamTip {
 
 export interface CommandTermDef {
   term: IBCommandTerm;
-  ao: "AO1" | "AO2" | "AO3";
+  ao: "AO1" | "AO2" | "AO3" | "AO4";
   meaning: string;
   examTip: string;
 }
@@ -156,7 +156,7 @@ export const EXAM_TIPS: readonly ExamTip[] = [
   },
   {
     icon: "⚖️",
-    title: "Use CLASPP / Stakeholders to unlock Level 4 Evaluation",
+    title: "Use CLASPP / Stakeholders to unlock top-band Evaluation",
     text: "Evaluate every policy across **Short-run vs Long-run**, **Stakeholders** (consumers, low-income households, producers, government budget), **Assumptions/Elasticities**, and **Priorities** (efficiency vs equity).",
   },
 ];
@@ -164,8 +164,8 @@ export const EXAM_TIPS: readonly ExamTip[] = [
 export const IB_COMMAND_TERMS: readonly CommandTermDef[] = [
   { term: "Define", ao: "AO1", meaning: "Give the precise economic meaning of a concept, formula, or term.", examTip: "Hit every technical qualifier (e.g. 'responsiveness of quantity demanded to a change in price, ceteris paribus')." },
   { term: "State", ao: "AO1", meaning: "Give a specific value, name, or brief answer without explanation.", examTip: "Keep it razor-sharp — one crisp fact or figure with units." },
-  { term: "Calculate", ao: "AO2", meaning: "Obtain a numerical answer showing the relevant stages in the working.", examTip: "Write formula → exact substitution → final figure with currency/unit (`$`, `%`, `million`) to 2 d.p." },
-  { term: "Draw", ao: "AO2", meaning: "Represent by means of a labelled, accurate economic diagram.", examTip: "Label BOTH axes accurately, show original & shifted curves, equilibrium coordinates, and shaded areas." },
+  { term: "Calculate", ao: "AO4", meaning: "Obtain a numerical answer showing the relevant stages in the working.", examTip: "Write formula → exact substitution → final figure with currency/unit (`$`, `%`, `million`) to 2 d.p." },
+  { term: "Draw", ao: "AO4", meaning: "Represent by means of a labelled, accurate economic diagram.", examTip: "Label BOTH axes accurately, show original & shifted curves, equilibrium coordinates, and shaded areas." },
   { term: "Explain", ao: "AO2", meaning: "Give a detailed account including economic causes, mechanisms, and diagram links.", examTip: "Walk step-by-step through the transmission mechanism linking your diagram to real economic behaviour." },
   { term: "Distinguish", ao: "AO2", meaning: "Make clear the differences between two economic concepts or policies.", examTip: "Contrast BOTH sides explicitly ('Economic growth measures rising Real GDP, whereas economic development is multidimensional…')." },
   { term: "Outline", ao: "AO1", meaning: "Give a brief account or summary of a mechanism or policy.", examTip: "Cover 2–3 key causal links cleanly." },

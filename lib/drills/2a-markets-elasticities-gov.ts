@@ -217,7 +217,7 @@ export const drills: Drill[] = [
         const pctQ = clean(yed * pctY);
         const y1 = rng.int(3, 9) * 10000;
         const y2 = clean(y1 * (1 + pctY / 100));
-        const q1 = rng.int(4, 20) * 25;
+        const q1 = rng.int(1, 5) * 200;
         const q2 = clean(q1 * (1 + pctQ / 100));
         const traps: Trap[] = [];
         addTrapIfDistinct(traps, yed, -yed, "Never drop the plus/minus sign on YED — it distinguishes inferior from normal goods!");
@@ -312,7 +312,7 @@ export const drills: Drill[] = [
       const pesPool = [0.2, 0.4, 0.5, 0.6, 0.8, 1.2, 1.4, 1.5, 1.6, 1.8, 2.0, 2.4];
       const pes = rng.pick(pesPool);
       const pctQ = clean(pes * pctP);
-      const q1 = rng.int(4, 24) * 50;
+      const q1 = rng.int(1, 6) * 200;
       const q2 = rises ? clean(q1 * (1 + pctQ / 100)) : clean(q1 * (1 - pctQ / 100));
 
       if (tier === 2) {

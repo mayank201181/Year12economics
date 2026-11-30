@@ -526,7 +526,7 @@ William Phillips observed an inverse empirical relationship between wage inflati
         "Natural Rate of Unemployment (NRU) = Frictional + Seasonal + Structural; cyclical unemployment equals zero at full-employment output.",
         "Weighted CPI reflects expenditure shares; remember that CPI measures the *rate of change* via ((CPI₂ − CPI₁)/CPI₁) × 100, NOT simply CPI₂ − CPI₁ unless CPI₁ = 100!",
         "Disinflation = slower positive inflation (prices still rising); Deflation = negative inflation (falling average prices, risking a deflationary spiral).",
-        "National debt is a stock measured against GDP (debt-to-GDP ratio); a budget deficit is an annual flow adding to that stock.",
+        "[HL] National debt is a stock measured against GDP (debt-to-GDP ratio); a budget deficit is an annual flow adding to that stock.",
         "[HL] AD shifts cause movements *along* SRPC; supply shocks and inflation expectations *shift* SRPC; LRPC is vertical at the NRU.",
       ],
       whyItWorks:
@@ -779,8 +779,9 @@ Taxes are classified by how the **Average Tax Rate (ATR)** behaves as income ris
         back: "Demand-pull inflation results from rightward AD shifts near/beyond Y_fe (output rises). Cost-push inflation results from leftward SRAS shifts due to higher input/wage costs (output falls → stagflation).",
       },
       {
-        front: "Budget Deficit vs National Debt",
+        front: "[HL] Budget Deficit vs National Debt",
         back: "A budget deficit is an annual *flow* (G > T in a single fiscal year); national debt is the accumulated *stock* of all past deficits minus surpluses, assessed via the Debt-to-GDP ratio.",
+        level: "HL",
       },
       {
         front: "[HL] Short-Run vs Long-Run Phillips Curve (SRPC & LRPC)",
@@ -815,7 +816,7 @@ Taxes are classified by how the **Average Tax Rate (ATR)** behaves as income ris
       "[HL] Expansionary AD policies move an economy up-left along SRPC in the short run, but rising inflation expectations shift SRPC rightwards, returning unemployment to vertical LRPC at the NRU.",
       "Lorenz curves bowing further from the 45° diagonal have larger Area A and higher Gini coefficients; progressive income taxes reduce post-tax Gini while flat indirect taxes are regressive.",
       "[HL] Multi-bracket income tax taxes each *slice* of income at its own bracket rate — never multiply total income by the top marginal bracket rate!",
-      "Sustainable debt management hinges on the Debt-to-GDP ratio, interest rates relative to GDP growth, and whether borrowing finances productive capital or current consumption.",
+      "[HL] Sustainable debt management hinges on the Debt-to-GDP ratio, interest rates relative to GDP growth, and whether borrowing finances productive capital or current consumption.",
     ],
     misconceptions: [
       {

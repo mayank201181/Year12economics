@@ -58,13 +58,18 @@ const BANDS_10: MarkBand[] = [
     descriptor: "The work does not reach a standard described by the descriptors below.",
   },
   {
-    band: "1–3",
-    marks: [1, 3],
-    descriptor: "Limited understanding of the specific demands of the question; few relevant economic terms or flawed diagram explanation.",
+    band: "1–2",
+    marks: [1, 2],
+    descriptor: "Little understanding of the specific demands of the question; few relevant economic terms or flawed diagram explanation.",
   },
   {
-    band: "4–6",
-    marks: [4, 6],
+    band: "3–4",
+    marks: [3, 4],
+    descriptor: "Limited understanding of the specific demands of the question; some relevant economic terms are stated but theory is described rather than explained, and any diagram is included without explanation or contains errors.",
+  },
+  {
+    band: "5–6",
+    marks: [5, 6],
     descriptor: "Sound understanding of the question with relevant economic theory and mostly accurate diagram logic, though some links remain underdeveloped.",
     indicators: ["Defines key concepts accurately and explains at least two mechanisms clearly."],
   },

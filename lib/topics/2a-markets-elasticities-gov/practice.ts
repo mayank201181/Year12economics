@@ -3,14 +3,19 @@ import type { MarkBand, TopicPractice } from "../../types.ts";
 const P1A_BANDS: MarkBand[] = [
   { band: "0", marks: [0, 0], descriptor: "Work does not reach a standard described by the descriptors below." },
   {
-    band: "1–3",
-    marks: [1, 3],
-    descriptor: "Limited understanding of the question's specific demands; minimal or inaccurate economic theory and diagramming.",
+    band: "1–2",
+    marks: [1, 2],
+    descriptor: "Little understanding of the question's specific demands; minimal or inaccurate economic theory and diagramming.",
     indicators: ["Vague or incorrect terminology", "Missing or mislabelled diagram"],
   },
   {
-    band: "4–6",
-    marks: [4, 6],
+    band: "3–4",
+    marks: [3, 4],
+    descriptor: "Limited understanding of the specific demands of the question; some relevant economic terms are stated but theory is described rather than explained, and any diagram is included without explanation or contains errors.",
+  },
+  {
+    band: "5–6",
+    marks: [5, 6],
     descriptor: "Some understanding of economic theory with partially accurate diagrams and explanations, though causal links remain incomplete.",
     indicators: ["Relevant definitions stated", "Diagram drawn with minor labelling or shift errors"],
   },
@@ -72,8 +77,9 @@ const EIGHT_MARK_BANDS: MarkBand[] = [
 
 const P3_POLICY_BANDS: MarkBand[] = [
   { band: "0", marks: [0, 0], descriptor: "Work does not reach a standard described by the descriptors below." },
-  { band: "1–3", marks: [1, 3], descriptor: "Vague policy suggestion not anchored in the stimulus data; minimal economic reasoning." },
-  { band: "4–6", marks: [4, 6], descriptor: "Clear policy recommendation citing some data with relevant mechanism, but limited evaluation of constraints or stakeholders." },
+  { band: "1–2", marks: [1, 2], descriptor: "Vague policy suggestion not anchored in the stimulus data; minimal economic reasoning." },
+  { band: "3–4", marks: [3, 4], descriptor: "A broadly relevant policy is identified with limited explanation of its economic mechanism and only brief, descriptive reference to the stimulus data; evaluation is absent or asserted." },
+  { band: "5–6", marks: [5, 6], descriptor: "Clear policy recommendation citing some data with relevant mechanism, but limited evaluation of constraints or stakeholders." },
   { band: "7–8", marks: [7, 8], descriptor: "Well-justified single policy anchored directly in numerical data, explaining transmission mechanisms and weighing key trade-offs." },
   { band: "9–10", marks: [9, 10], descriptor: "Rigorous, data-anchored recommendation evaluating short- vs long-run trade-offs, equity/efficiency tension, elasticity limits, and complementary measures." },
 ];
@@ -878,7 +884,7 @@ export const practice: TopicPractice = {
             "[HL] A market has {{Q_d = 200 - 4P}} and {{Q_s = -40 + 8P}} (price in $, quantity in single units). The government levies a $6 specific indirect tax on producers. Calculate the post-tax consumer price {{P_c}} (in $).",
           answer: { type: "number", value: 24, display: "$24" },
           traps: [
-            { spec: { type: "number", value: 26 }, feedback: "Producers cannot pass 100% of the $6 tax onto consumers unless demand is perfectly inelastic (PED = 0)." },
+            { spec: { type: "number", value: 26 }, feedback: "Producers cannot pass 100% of the $6 tax onto consumers unless demand is perfectly inelastic (PED = 0) or supply is perfectly elastic." },
             { spec: { type: "number", value: 23 }, feedback: "The tax does not split 50/50 because demand (slope coef −4) is steeper/more inelastic than supply (+8)." },
           ],
           solution: [

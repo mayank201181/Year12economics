@@ -3,14 +3,19 @@ import type { MarkBand, TopicPractice } from "../../types.ts";
 const IB_10M_BANDS: MarkBand[] = [
   { band: "0", marks: [0, 0], descriptor: "The work does not reach a standard described by the descriptors below." },
   {
-    band: "1–3",
-    marks: [1, 3],
-    descriptor: "Limited understanding of the question with little relevant economic theory, missing or inaccurate diagram, and imprecise terminology.",
+    band: "1–2",
+    marks: [1, 2],
+    descriptor: "Little understanding of the question with little relevant economic theory, missing or inaccurate diagram, and imprecise terminology.",
     indicators: ["Definitions omitted or inaccurate", "Diagram absent or mislabelled"],
   },
   {
-    band: "4–6",
-    marks: [4, 6],
+    band: "3–4",
+    marks: [3, 4],
+    descriptor: "Limited understanding of the specific demands of the question; some relevant economic terms are stated but theory is described rather than explained, and any diagram is included without explanation or contains errors.",
+  },
+  {
+    band: "5–6",
+    marks: [5, 6],
     descriptor: "Some relevant economic theory and a partially accurate diagram, though explanation of key causal links or shifts remains incomplete.",
     indicators: ["Basic diagram drawn with minor labelling gaps", "Partial step-by-step transmission"],
   },
