@@ -788,7 +788,7 @@ export const morePapers: Paper[] = [
         question:
           "Analyse how **Behavioural Economics** distinguishes **bounded rationality**, **bounded self-control**, and **bounded selfishness** from classical *Homo economicus*, and evaluate the effectiveness of a real-world **nudge** such as the UK's 2012 automatic pension enrolment. [6 marks]",
         modelAnswer:
-          "Traditional classical models portray consumers as Homo economicus — perfectly rational, self-interested utility maximisers with unlimited calculation ability and iron willpower. Twenty-first-century Behavioural Economics (pioneered by Kahneman, Tversky, and Thaler) replaces this ideal with three empirical limits. Bounded rationality recognises that limited time, information, and cognitive capacity push people toward heuristics and biases like anchoring or framing. Bounded self-control captures willpower failures and present bias that cause individuals to procrastinate on long-term goals like saving for retirement. Bounded selfishness acknowledges that real people value fairness, reciprocity, and altruism rather than narrow personal gain alone.\n\nGovernments apply these insights through choice architecture and nudges that preserve freedom of choice. In 2012, the UK switched workplace pensions from opt-in to automatic opt-out enrolment, harnessing status-quo bias to overcome bounded self-control and lifting participation from roughly 55% to over 88% at low fiscal cost without coercing workers.\n\nNevertheless, nudges face meaningful evaluative limits: default rates may still be set too low for adequate retirement income, some critics question the paternalistic ethics of steering choices, and gentle nudges cannot solve large structural market failures such as industrial carbon pollution — where traditional price incentives (carbon taxes) and binding legal regulations remain indispensable.",
+          "Traditional classical models portray consumers as Homo economicus — perfectly rational, self-interested utility maximisers with unlimited calculation ability and iron willpower. Twenty-first-century Behavioural Economics (pioneered by Kahneman, Tversky, and Thaler) replaces this ideal with three empirical limits. Bounded rationality recognises that limited time, information, and cognitive capacity push people toward heuristics and biases like anchoring or framing. Bounded self-control captures willpower failures and present bias that cause individuals to procrastinate on long-term goals like saving for retirement. Bounded selfishness acknowledges that real people value fairness, reciprocity, and altruism rather than narrow personal gain alone.\n\nGovernments apply these insights through choice architecture and nudges that preserve freedom of choice. In 2012, the UK switched workplace pensions from opt-in to automatic opt-out enrolment, harnessing status-quo bias to overcome bounded self-control and lifting participation from roughly 55% to about 88% at low fiscal cost without coercing workers.\n\nNevertheless, nudges face meaningful evaluative limits: default rates may still be set too low for adequate retirement income, some critics question the paternalistic ethics of steering choices, and gentle nudges cannot solve large structural market failures such as industrial carbon pollution — where traditional price incentives (carbon taxes) and binding legal regulations remain indispensable.",
         markScheme: [
           {
             point:
@@ -807,7 +807,7 @@ export const morePapers: Paper[] = [
           },
           {
             point:
-              "Explains choice architecture / opt-out pension nudge in the UK (2012) raising participation from ~55% to over 88% while preserving freedom of choice.",
+              "Explains choice architecture / opt-out pension nudge in the UK (2012) raising participation from ~55% to about 88% while preserving freedom of choice.",
             keywords: ["choice architecture", "opt-out", "55%", "88%"],
           },
           {
@@ -823,7 +823,7 @@ export const morePapers: Paper[] = [
         ],
         hints: [
           "Define all THREE 'bounded' dimensions explicitly against classical *Homo economicus*.",
-          "Cite the UK 2012 auto-enrolment outcome (~55% → >88%) and explain *which* bias it harnessed.",
+          "Cite the UK 2012 auto-enrolment outcome (~55% → ~88%) and explain *which* bias it harnessed.",
           "Evaluate both the low-cost liberty strength of nudges and where taxes/regulations are still required.",
         ],
         commonError:

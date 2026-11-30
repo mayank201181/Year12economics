@@ -155,9 +155,9 @@ export const morePapers: Paper[] = [
         guideRef: "p3-micro-quantitative",
         marks: 4,
         question:
-          "A perfectly competitive manufacturer faces a market price of **$16**. At its {{MC = MR}} output of **80 units**, {{AC = $21}} and {{AVC = $14}}. Explain quantitatively why continuing to operate in the short run minimises losses compared with shutting down immediately, and identify the exact price threshold below which the firm should shut down. [4 marks]",
+          "A perfectly competitive manufacturer faces a market price of **$16**. At its {{MC = MR}} output of **80 units**, {{AC = $21}} and {{AVC = $14}}. Explain quantitatively why continuing to operate in the short run minimises losses compared with shutting down immediately, and state the price rule that tells the firm when to shut down. [4 marks]",
         modelAnswer:
-          "First, fixed costs are sunk in the short run and equal TFC = (AC − AVC) × Q = ($21 − $14) × 80 = $560; shutting down immediately forces the manufacturer to suffer this entire $560 loss with zero revenue. By continuing to produce 80 units at P = $16, total revenue ($1,280) exceeds total variable cost ($1,120) by $160 ($2 per unit), contributing $160 toward fixed overheads. This shrinks the firm's economic loss from $560 down to (P − AC) × Q = −$400 ($1,280 − $1,680). Therefore, the firm should only shut down in the short run if market price drops strictly below average variable cost of $14 (where TR < TVC and operating adds uncovered variable losses on top of fixed costs).",
+          "First, fixed costs are sunk in the short run and equal TFC = (AC − AVC) × Q = ($21 − $14) × 80 = $560; shutting down immediately forces the manufacturer to suffer this entire $560 loss with zero revenue. By continuing to produce 80 units at P = $16, total revenue ($1,280) exceeds total variable cost ($1,120) by $160 ($2 per unit), contributing $160 toward fixed overheads. This shrinks the firm's economic loss from $560 down to (P − AC) × Q = −$400 ($1,280 − $1,680). Therefore, the firm should only shut down in the short run if market price drops below average variable cost, strictly below minimum AVC (where TR < TVC at every output and operating adds uncovered variable losses on top of fixed costs). Because MC ($16) exceeds AVC ($14) at 80 units, AVC is already rising there, so minimum AVC, the exact shut-down price, lies somewhat below $14.",
         markScheme: [
           {
             point: "Computes sunk total fixed cost TFC = ($21 − $14) × 80 = $560 as the immediate shut-down loss.",
@@ -172,8 +172,8 @@ export const morePapers: Paper[] = [
             keywords: ["-$400", "$400"],
           },
           {
-            point: "Identifies the exact short-run shut-down threshold as P < AVC ($14), where TR < TVC.",
-            keywords: ["below average variable cost", "tr < tvc", "p < avc", "of $14"],
+            point: "Identifies the short-run shut-down rule as P < AVC (price below minimum AVC, which here lies below $14), where TR < TVC.",
+            keywords: ["below average variable cost", "tr < tvc", "p < avc", "minimum avc"],
           },
         ],
         hints: [

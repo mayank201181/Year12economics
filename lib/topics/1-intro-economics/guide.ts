@@ -827,7 +827,7 @@ Two major paradigm shifts define 21st-century IB Economics:
         title: "UK Auto-Enrolment Pensions: Behavioural Economics in Action",
         emoji: "🧠",
         detail:
-          "Applying Thaler and Sunstein's choice architecture, the UK switched workplace pensions from opt-in to automatic opt-out in 2012. Participation jumped from ~55% to over 88% without banning choice — overcoming bounded self-control and status-quo bias.",
+          "Applying Thaler and Sunstein's choice architecture, the UK switched workplace pensions from opt-in to automatic opt-out in 2012. Participation jumped from ~55% to about 88% without banning choice — overcoming bounded self-control and status-quo bias.",
       },
       {
         title: "Singapore's Mixed Economy: Markets + HDB & CPF",

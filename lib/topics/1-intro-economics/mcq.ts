@@ -1375,7 +1375,7 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Apply",
         guideRef: "evolution-economic-thought",
         question:
-          "In 2012, the United Kingdom switched workplace pensions from **opt-in** to **automatic opt-out** enrolment, lifting worker participation from roughly 55% to over 88% without banning anyone from leaving. Which behavioural limitation did this nudge primarily overcome?",
+          "In 2012, the United Kingdom switched workplace pensions from **opt-in** to **automatic opt-out** enrolment, lifting worker participation from roughly 55% to about 88% without banning anyone from leaving. Which behavioural limitation did this nudge primarily overcome?",
         options: [
           "Perfect mathematical rationality predicted by 19th-century marginal utility theory.",
           "Bounded self-control and status-quo bias that caused workers to procrastinate on saving.",
