@@ -495,7 +495,7 @@ const SCENARIOS: Record<ScenarioId, ScenarioConfig> = {
         pts: 0,
         label: "Omit all limitations and trade-offs (one-sided advocacy)",
         preview: "",
-        feedback: "Missing E (0/2): One-sided advocacy cannot cross from Band 5–7 into Band 8–10.",
+        feedback: "Missing E (0/2): One-sided advocacy cannot reach the top band (9–10).",
       },
     ],
     complement: [
@@ -709,7 +709,7 @@ const SCENARIOS: Record<ScenarioId, ScenarioConfig> = {
         pts: 0,
         label: "Omit trade-offs completely",
         preview: "",
-        feedback: "Missing E (0/2): Needed to unlock Band 8–10.",
+        feedback: "Missing E (0/2): Needed to unlock Band 9–10.",
       },
     ],
     complement: [
@@ -758,8 +758,9 @@ function PolicyRubricBuilder() {
     if (score === 0) return { band: "Band 0 (0/10)", tone: "bad" as const, note: "No creditable policy synthesis yet." };
     if (score <= 2) return { band: "Band 1–2", tone: "bad" as const, note: "Vague/mismatched policy with little data or theory." };
     if (score <= 4) return { band: "Band 3–4", tone: "bad" as const, note: "Generic or unfocused list; anchor in stimulus data and commit to ONE policy." };
-    if (score <= 7) return { band: "Band 5–7", tone: "brand" as const, note: "Solid analysis & data use — deepen SLAP evaluation and complementary policy to break into Band 8–10!" };
-    return { band: "Band 8–10 ★", tone: "good" as const, note: "Examiner top band! Decisive policy, quantitative anchoring, rigorous transmission, and nuanced SLAP + complementary synthesis." };
+    if (score <= 6) return { band: "Band 5–6", tone: "brand" as const, note: "Some analysis & data use — tighten the transmission chain and add SLAP evaluation to reach Band 7–8." };
+    if (score <= 8) return { band: "Band 7–8", tone: "brand" as const, note: "Solid analysis & data use — deepen SLAP evaluation and complementary policy to break into Band 9–10!" };
+    return { band: "Band 9–10 ★", tone: "good" as const, note: "Examiner top band! Decisive policy, quantitative anchoring, rigorous transmission, and nuanced SLAP + complementary synthesis." };
   }, [score]);
 
   const sections: Array<{
@@ -787,7 +788,7 @@ function PolicyRubricBuilder() {
       tryThis={[
         "Start by testing what happens when you pick a **4-policy shopping list** or **external Paper 1 examples** — watch the band drop!",
         "Switch between **Meridia**, **Veridia**, and **Borealia** to see how stimulus constraints rule out rival policies.",
-        "Upgrade all five D-A-T-E-C pillars to reach **Band 8–10 (9–10/10)** and read the assembled model synthesis below.",
+        "Upgrade all five D-A-T-E-C pillars to reach **Band 9–10** and read the assembled model synthesis below.",
       ]}
       caption={
         <span>

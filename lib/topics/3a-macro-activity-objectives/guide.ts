@@ -376,7 +376,7 @@ In **both** models, long-run economic growth requires increasing the **quantity 
         idea:
           "First, unemployment fell because **discouraged workers** stopped actively searching and dropped out of the labour force — shrinking both the numerator and denominator (**hidden unemployment**). Second, inflation dropping from 8.0% to 3.5% is **disinflation** (prices are still *rising*, just more slowly), NOT **deflation** (falling prices).",
       },
-      body: `Governments pursue five core macroeconomic objectives: sustained **economic growth**, **low unemployment**, **low and stable inflation**, a **sustainable level of national debt**, and **equitable income distribution** (covered in Section 3.4).
+      body: `Governments pursue five core macroeconomic objectives: sustained **economic growth**, **low unemployment**, **low and stable inflation**, a **sustainable level of national debt** (HL only), and **equitable income distribution** (covered in Section 3.4).
 
 ### 1. Economic Growth
 Economic growth is an increase in real GDP over time. **Actual growth** utilizes idle capacity (movement from inside a PPC toward the frontier / rightward AD shift), while **potential growth** expands productive capacity (outward PPC shift / rightward LRAS shift). Benefits include higher living standards, lower cyclical unemployment, and stronger fiscal revenues; risks include demand-pull inflation, rising import bills, income inequality, and environmental externalities.
@@ -850,7 +850,7 @@ Taxes are classified by how the **Average Tax Rate (ATR)** behaves as income ris
         right: "Tax progressivity is measured relative to **income**, not spending. Because low-income households spend a higher fraction of income than rich households, a flat 10% VAT takes a larger % of a poor household's income — making it **regressive**.",
       },
       {
-        wrong: "If a country cuts its budget deficit from $80 billion to $50 billion, its national debt falls.",
+        wrong: "[HL] If a country cuts its budget deficit from $80 billion to $50 billion, its national debt falls.",
         right: "A smaller budget deficit ($50 billion) is still a deficit (`G > T`), so the **stock of national debt still rises** by $50 billion — just more slowly! National debt only falls when the government runs a budget *surplus*.",
       },
     ],
