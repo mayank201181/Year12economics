@@ -73,8 +73,8 @@ Safety and scope:
   iaTitle: "IB Economics Portfolio of 3 Commentaries (IA)",
   cramBanner: "Stop losing easy IB Economics marks: ALWAYS use real-world examples in Paper 1 Part (b), label BOTH axes & equilibrium arrows on every diagram, check `k = 1/(MPS + MPT + MPM)` on HL Paper 3, and weigh short-run vs long-run stakeholder trade-offs!",
   searchPlaceholder: "Search, e.g. “elasticity”, “externality”, “multiplier”, “tariff” or “Phillips curve”",
-  sitcomSeriesName: "IB Economics Studio (Phase C)",
-  sitcomBlurb: "Narrated IB Economics episodes and vertical Concept Shorts will arrive in Phase C once the Year 9 video batch finishes rendering.",
+  sitcomSeriesName: "IB Economics Studio",
+  sitcomBlurb: "Animated IB Economics episodes and vertical Concept Shorts covering micro, macro, global, and Paper 3 — with examiner mark-scheme traps.",
 } as const;
 
 export const EXAM_PAPERS_META: readonly ExamPaperMeta[] = [
