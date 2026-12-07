@@ -140,6 +140,66 @@ export const SITCOM_EPISODES: SitcomEpisode[] = [
     "chapters": [],
     "pauses": [],
     "youtubeId": "QVTbjZUnDaQ"
+  },
+  {
+    "num": 9,
+    "topicId": "ep1-ia-commentaries",
+    "topicShort": "Year 13 · Internal Assessment (3 Commentaries)",
+    "title": "Eight Hundred Words Sharp",
+    "logline": "Dad urges Vani to write twelve-hundred-word commentaries on three fiery opinion columns from one magazine — so Globo and the Examiner break down the 45-mark IA portfolio, strict 800-word cap, Criterion F rules, labelled diagram discipline, Key Concept weaving, and stakeholder evaluation.",
+    "src": "",
+    "poster": "https://i.ytimg.com/vi/n6gHf_ouxas/hqdefault.jpg",
+    "vtt": "",
+    "durationSec": 513,
+    "chapters": [],
+    "pauses": [],
+    "youtubeId": "n6gHf_ouxas",
+    "yearLabel": "Year 13"
+  },
+  {
+    "num": 10,
+    "topicId": "ep2-paper1-technique",
+    "topicShort": "Year 13 · Paper 1 Essay Technique",
+    "title": "Ten Plus Fifteen",
+    "logline": "Dad insists Vani write a huge evaluation in Paper 1 Part (a) and ban real-world examples from Part (b) — so Globo and the Examiner reveal the exact 10-plus-15 markband rules, 75-minute time split, Part (b)-first question selection, CLASPP evaluation, and synthesis judgements.",
+    "src": "",
+    "poster": "https://i.ytimg.com/vi/xc0qK-_YjEU/hqdefault.jpg",
+    "vtt": "",
+    "durationSec": 502,
+    "chapters": [],
+    "pauses": [],
+    "youtubeId": "xc0qK-_YjEU",
+    "yearLabel": "Year 13"
+  },
+  {
+    "num": 11,
+    "topicId": "ep3-paper2-paper3-technique",
+    "topicShort": "Year 13 · Paper 2 Data & HL Paper 3 Policy",
+    "title": "Data, Diagrams, Policy",
+    "logline": "Dad claims Paper 2 Part (g) needs no text quotes and Paper 3's 10-mark policy prompt works best if you list five policies at once — so Globo and the Examiner dissect Paper 2's 40-mark data response, Paper 3's compulsory quantitative math, multiplier working, and single-policy discipline.",
+    "src": "",
+    "poster": "https://i.ytimg.com/vi/L0ROGJl9Z6g/hqdefault.jpg",
+    "vtt": "",
+    "durationSec": 483,
+    "chapters": [],
+    "pauses": [],
+    "youtubeId": "L0ROGJl9Z6g",
+    "yearLabel": "Year 13"
+  },
+  {
+    "num": 12,
+    "topicId": "ep4-exam-day-plan",
+    "topicShort": "Year 13 · Final Revision & Exam Day Plan",
+    "title": "Marginal Gains",
+    "logline": "Dad urges Vani to passively re-read all six hundred textbook pages the night before exams — so Globo and the Examiner design a 6-week marginal-gains plan: an 8–10 case RWE bank, 20-diagram axes drills, Paper 3 GDC sprints, 5-minute reading strategy, and exam-day time discipline.",
+    "src": "",
+    "poster": "https://i.ytimg.com/vi/YNR7EEvXohs/hqdefault.jpg",
+    "vtt": "",
+    "durationSec": 502,
+    "chapters": [],
+    "pauses": [],
+    "youtubeId": "YNR7EEvXohs",
+    "yearLabel": "Year 13"
   }
 ];
 

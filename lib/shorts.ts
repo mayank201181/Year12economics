@@ -635,6 +635,44 @@ export const SHORTS: ShortClip[] = [
     "youtubeId": "9Le0BZZbbMQ",
     "captions": [],
     "level": "HL"
+  },
+  {
+    "id": "y13-ep1-ia-commentaries-s1",
+    "topicId": "ep1-ia-commentaries",
+    "topicShort": "Year 13 · Internal Assessment (3 Commentaries)",
+    "topicIcon": "🎓",
+    "strand": "Year 13 · Exam & IA",
+    "index": 1,
+    "totalInTopic": 2,
+    "title": "Exceed 800 Words And Lose Evaluation!",
+    "summary": "IB DP2 Takeaway — Never write: Write 1,150 words so you have space for extra textbook background before your evaluation. → Write instead: Max 800 words per commentary (2,400 total). Examiners stop reading at word 800, wiping out Criterion E!",
+    "src": "",
+    "poster": "https://i.ytimg.com/vi/6FKRBwN0hpo/hqdefault.jpg",
+    "startSec": 0,
+    "endSec": 77,
+    "durationSec": 77,
+    "youtubeId": "6FKRBwN0hpo",
+    "captions": [],
+    "yearLabel": "Year 13"
+  },
+  {
+    "id": "y13-ep1-ia-commentaries-s2",
+    "topicId": "ep1-ia-commentaries",
+    "topicShort": "Year 13 · Internal Assessment (3 Commentaries)",
+    "topicIcon": "🎓",
+    "strand": "Year 13 · Exam & IA",
+    "index": 2,
+    "totalInTopic": 2,
+    "title": "Never Pick An Opinion Piece For Your IA!",
+    "summary": "IB DP2 Takeaway — Never write: Choose a passionate newspaper editorial that already argues every pro and con of the policy. → Write instead: Pick a factual news report published within 12 months from 3 different media sources — save evaluation for YOU!",
+    "src": "",
+    "poster": "https://i.ytimg.com/vi/py62WWWF-9Y/hqdefault.jpg",
+    "startSec": 0,
+    "endSec": 83,
+    "durationSec": 83,
+    "youtubeId": "py62WWWF-9Y",
+    "captions": [],
+    "yearLabel": "Year 13"
   }
 ];
 
