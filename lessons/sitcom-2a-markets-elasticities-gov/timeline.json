@@ -1,0 +1,643 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Shift Happens",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 60.971,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 9.24,
+     "cap": "IB Econ Room E1, Singapore. **Unit 2A: Demand, Supply, Elasticities & Government Intervention** (SL & HL).",
+     "who": "narr"
+    },
+    {
+     "id": "devon1",
+     "start": 9.46,
+     "end": 19.209,
+     "cap": "**Devon:** Grade this, Ms Menon! Coffee got cheaper so demand shifted right, PED stays constant on a straight line, and I put the rent ceiling above equilibrium!",
+     "who": "devon"
+    },
+    {
+     "id": "menon1",
+     "start": 19.429,
+     "end": 24.507,
+     "cap": "**Ms Menon:** Three Unit 2A traps in nine seconds, Devon — every diagram mark just vanished.",
+     "who": "ms_menon"
+    },
+    {
+     "id": "curve1",
+     "start": 24.727,
+     "end": 32.983,
+     "cap": "**Curve:** Own **price** NEVER shifts demand — it causes an **extension along** the curve! Only **non-price determinants** shift **D₁ → D₂**!",
+     "who": "curve"
+    },
+    {
+     "id": "elast1",
+     "start": 33.203,
+     "end": 42.312,
+     "cap": "**Elastic:** Slope isn't elasticity! Along linear demand, **PED** falls **∞ → 1 → 0** — and never drop the sign on **YED**!",
+     "who": "elast"
+    },
+    {
+     "id": "macro1",
+     "start": 42.532,
+     "end": 51.087,
+     "cap": "**Policy:** And a **price ceiling** binds **below** equilibrium! Today: **markets, surplus, HL behavioural, elasticities, controls, taxes & subsidies**.",
+     "who": "macro"
+    },
+    {
+     "id": "devon2",
+     "start": 51.307,
+     "end": 56.043,
+     "cap": "**Devon:** Nobody move — I'm un-shifting that demand curve before my mock gets recorded!",
+     "who": "devon"
+    },
+    {
+     "id": "title",
+     "start": 56.263,
+     "end": 59.271,
+     "cap": "**CETERIS PANIC** — Episode 2: Shift Happens.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "markets",
+   "title": "2.1–2.3 Demand, supply & equilibrium",
+   "short": "2.1–2.3 Markets",
+   "card": true,
+   "start": 60.971,
+   "end": 156.731,
+   "lines": [
+    {
+     "id": "coe",
+     "start": 62.771,
+     "end": 74.291,
+     "cap": "**Ms Menon:** In **2023**, Singapore Category A **COE** car permits topped **S$100,000** — triple 2019's **S$35,000** — as a smaller fixed quota (**PES = 0**) met surging incomes and EV demand!",
+     "who": "ms_menon"
+    },
+    {
+     "id": "demand",
+     "start": 74.511,
+     "end": 87.887,
+     "cap": "**Curve:** **Demand** is willingness & ability to buy, ceteris paribus. Own price moves **along D**; **non-price shifters** (income, substitutes/complements, tastes, expectations, population) shift **D**!",
+     "who": "curve"
+    },
+    {
+     "id": "hlwhyd",
+     "start": 88.107,
+     "end": 98.709,
+     "cap": "**Elastic:** **[HL]** Demand slopes down via the **income effect** (higher real purchasing power), **substitution effect**, and **Diminishing Marginal Utility** (falling **MB** per extra unit → **D = MB**)!",
+     "who": "elast"
+    },
+    {
+     "id": "supply",
+     "start": 98.929,
+     "end": 111.964,
+     "cap": "**Curve:** **Supply** is willingness & ability to sell. Own price moves **along S**. Shifters: **factor costs, technology, competitive/joint supply, taxes (up), subsidies (down)**, firms & shocks!",
+     "who": "curve"
+    },
+    {
+     "id": "hlwhys",
+     "start": 112.184,
+     "end": 122.936,
+     "cap": "**Ms Menon:** **[HL]** Short-run supply slopes up via **Diminishing Marginal Returns**: extra labour on fixed capital cuts **marginal product (MP)** and raises **marginal cost (MC)** — so **S = MC**!",
+     "who": "ms_menon"
+    },
+    {
+     "id": "equil",
+     "start": 123.156,
+     "end": 134.74,
+     "cap": "**Curve:** **Equilibrium (E)** clears at **Q_d = Q_s**. Above **P_e**, **excess supply (surplus)** pushes price down; below **P_e**, **excess demand (shortage)** bids price up!",
+     "who": "curve"
+    },
+    {
+     "id": "mech",
+     "start": 134.96,
+     "end": 144.688,
+     "cap": "**Policy:** Three **price mechanism** functions: **Signalling** scarcity, **Incentive** to expand or conserve, and **Rationing** scarce goods to buyers with highest willingness and ability to pay!",
+     "who": "macro"
+    },
+    {
+     "id": "simul",
+     "start": 144.908,
+     "end": 155.831,
+     "cap": "**Devon:** **[SL]** West African cocoa droughts shift supply **left** while Asian incomes shift chocolate demand **right**: **P_e rises unambiguously**, while **Q_e is indeterminate**!",
+     "who": "devon"
+    }
+   ]
+  },
+  {
+   "id": "surplus",
+   "title": "2.3 Social surplus & HL linear math",
+   "short": "2.3 Surplus [HL]",
+   "card": true,
+   "start": 156.731,
+   "end": 233.199,
+   "lines": [
+    {
+     "id": "csps",
+     "start": 158.531,
+     "end": 167.576,
+     "cap": "**Curve:** **Consumer Surplus (CS)** is willingness to pay (**D = MB**) minus **P_e**. **Producer Surplus (PS)** is **P_e** minus minimum acceptable price (**S = MC**).",
+     "who": "curve"
+    },
+    {
+     "id": "alloc",
+     "start": 167.796,
+     "end": 180.255,
+     "cap": "**Ms Menon:** Below **Q_e**, **MB > MC** misses surplus; above **Q_e**, **MC > MB** destroys surplus. With no externalities, equilibrium achieves **allocative efficiency (MB = MC)**, maximising **CS + PS**!",
+     "who": "ms_menon"
+    },
+    {
+     "id": "equity",
+     "start": 180.475,
+     "end": 191.376,
+     "cap": "**Policy:** Efficiency isn't fairness! A **$5,000** life-saving drug clears allocatively efficiently while pricing out poor families — driving the **efficiency vs equity** trade-off!",
+     "who": "macro"
+    },
+    {
+     "id": "lineq",
+     "start": 191.596,
+     "end": 204.396,
+     "cap": "**Elastic:** **[HL] Coffee beans:** **Q_d = 120 − 4P**, **Q_s = −30 + 6P** (thousand bags/wk). Set equal: **150 = 10P → P_e = $15, Q_e = 60** thousand!",
+     "who": "elast"
+    },
+    {
+     "id": "lincs",
+     "start": 204.616,
+     "end": 214.451,
+     "cap": "**Elastic:** **[HL]** Set **Q_d = 0 → P_max = 120/4 = $30**. **CS = ½ × 60 × (30 − 15) = $450 thousand** per week!",
+     "who": "elast"
+    },
+    {
+     "id": "linps",
+     "start": 214.671,
+     "end": 225.785,
+     "cap": "**Devon:** **[HL]** Set **Q_s = 0 → P_min = 30/6 = $5**. **PS = ½ × 60 × (15 − 5) = $300 thousand** → **Total Social Surplus = $750 thousand**!",
+     "who": "devon"
+    },
+    {
+     "id": "trapint",
+     "start": 226.005,
+     "end": 232.299,
+     "cap": "**Ms Menon:** **[HL] Trap!** Never use quantity intercept **a = 120** in CS — always set **Q = 0** for vertical price intercepts (**P_max = a/b**, **P_min = −c/d**)!",
+     "who": "ms_menon"
+    }
+   ]
+  },
+  {
+   "id": "behav",
+   "title": "2.4 Behavioural economics [HL]",
+   "short": "2.4 Behavioural",
+   "card": true,
+   "start": 233.199,
+   "end": 326.591,
+   "lines": [
+    {
+     "id": "organ",
+     "start": 234.999,
+     "end": 246.583,
+     "cap": "**Policy:** **[HL]** Organ-donor consent tops **99%** in **Austria** (opt-out) yet sits near **12%** in **Germany** (opt-in) — an 87-point gulf rational **Homo economicus** can't explain!",
+     "who": "macro"
+    },
+    {
+     "id": "threeb",
+     "start": 246.803,
+     "end": 258.792,
+     "cap": "**Ms Menon:** **[HL]** **Behavioural economics** uses **3 B's + I**: **Bounded rationality** (Herbert Simon — **heuristics** & **satisficing**), **Bounded self-control** (**present bias**), **Bounded selfishness**, and **Imperfect information**.",
+     "who": "ms_menon"
+    },
+    {
+     "id": "ultim",
+     "start": 259.012,
+     "end": 268.271,
+     "cap": "**Devon:** **[HL]** In the **$100 Ultimatum Game**, strict rationality accepts **$99 / $1**, yet real players reject offers below **$25–$30** to punish unfairness!",
+     "who": "devon"
+    },
+    {
+     "id": "biases",
+     "start": 268.491,
+     "end": 280.736,
+     "cap": "**Elastic:** **[HL]** **Kahneman & Tversky's biases:** **Anchoring** ($280 → **$140** jacket), **Framing** (**\"90% fat-free\"** beats **\"contains 10% fat\"**), and **Availability** (vivid crashes/floods spiking insurance).",
+     "who": "elast"
+    },
+    {
+     "id": "lossav",
+     "start": 280.956,
+     "end": 290.385,
+     "cap": "**Curve:** **[HL]** **Loss Aversion (Prospect Theory):** losing **$100** hurts **~2×** as much (**≈ −2V**) as gaining **$100** feels good (**+V**) — driving the **endowment effect** and **status quo bias**!",
+     "who": "curve"
+    },
+    {
+     "id": "arch",
+     "start": 290.605,
+     "end": 304.664,
+     "cap": "**Policy:** **[HL]** **Choice Architecture** (**libertarian paternalism**): **Default** (UK pensions **~55%→88%**, SG **HOTA**), **Restricted** (5 vs 300 funds), **Mandated**, & **Nudges** (**Nutri-Grade A–D**)!",
+     "who": "macro"
+    },
+    {
+     "id": "evaln",
+     "start": 304.884,
+     "end": 314.399,
+     "cap": "**Ms Menon:** **[HL]** Nudges have **low fiscal cost** and keep **consumer sovereignty**, yet are weak alone on addiction/carbon, risk corporate **sludge** or **5%** anchoring — and **taxes/bans are NOT nudges**!",
+     "who": "ms_menon"
+    },
+    {
+     "id": "firms",
+     "start": 314.619,
+     "end": 325.691,
+     "cap": "**Devon:** **[HL]** Firms depart from **MC = MR** profit maximization too: **principal–agent** separation drives **satisficing**, **market share / growth**, or **Corporate Social Responsibility (CSR)**!",
+     "who": "devon"
+    }
+   ]
+  },
+  {
+   "id": "elastic",
+   "title": "2.5–2.6 Elasticities: PED, YED & PES",
+   "short": "2.5–2.6 Elasticity",
+   "card": true,
+   "start": 326.591,
+   "end": 434.795,
+   "lines": [
+    {
+     "id": "peddef",
+     "start": 328.391,
+     "end": 342.129,
+     "cap": "**Elastic:** **PED = |%ΔQ_d / %ΔP|** using IB's **initial-value** formula (positive magnitude). A **20%** hike lifts peak rail TR **+14%** (**inelastic, PED < 1**) yet cuts cinema TR **−16%** (**elastic, PED > 1**)!",
+     "who": "elast"
+    },
+    {
+     "id": "latte",
+     "start": 342.349,
+     "end": 354.637,
+     "cap": "**Elastic:** **[SL] Iced latte:** **$4 → $5 (+25%)**; cups **200 → 180 (−10%)** → **PED = 0.40** (inelastic). **TR** rises **$800 → $900 (+$100)**: inelastic **P and TR move together**!",
+     "who": "elast"
+    },
+    {
+     "id": "lineartr",
+     "start": 354.857,
+     "end": 366.996,
+     "cap": "**Curve:** Straight-line demand has **constant slope** YET falling **PED**: upper half **elastic (> 1**, cut P to raise TR), midpoint **PED = 1 (TR peaks!)**, lower half **inelastic (< 1**, raise P to raise TR)!",
+     "who": "curve"
+    },
+    {
+     "id": "spat",
+     "start": 367.216,
+     "end": 375.963,
+     "cap": "**Devon:** **PED determinants — S·P·A·T:** **Substitutes** (#1!), **Proportion of income** (salt vs cars), **Addiction / necessity**, and **Time period** (more elastic long run)!",
+     "who": "devon"
+    },
+    {
+     "id": "yeddef",
+     "start": 376.183,
+     "end": 385.441,
+     "cap": "**Ms Menon:** **YED = %ΔQ_d / %ΔY** — **NEVER drop the sign!** **< 0** = **inferior** (instant noodles); **0 < YED < 1** = **normal necessity** (bread); **> 1** = **normal luxury** (fine dining)!",
+     "who": "ms_menon"
+    },
+    {
+     "id": "yedex",
+     "start": 385.661,
+     "end": 396.285,
+     "cap": "**Elastic:** **[SL]** Income **$40k → $44k (+10%)**; blueberries **50 → 62 (+24%)** → **YED = +2.4** (luxury). Under **Engel's Law**, growth shifts GDP from **primary** into **secondary & tertiary**!",
+     "who": "elast"
+    },
+    {
+     "id": "pesdef",
+     "start": 396.505,
+     "end": 408.815,
+     "cap": "**Curve:** **PES = %ΔQ_s / %ΔP** (always positive). Straight supply cutting the **P-axis** → **PES > 1**; through the **origin** → **PES = 1**; cutting the **Q-axis** → **PES < 1**!",
+     "who": "curve"
+    },
+    {
+     "id": "pesex",
+     "start": 409.035,
+     "end": 421.899,
+     "cap": "**Elastic:** **[SL]** Mugs **$10 → $12 (+20%)**; supply **80 → 92 (+15%)** → **PES = 0.75** (inelastic). Determinants **T·S·S·M·C**: **Time, Spare capacity, Stocks, Mobility, Cost escalation**!",
+     "who": "elast"
+    },
+    {
+     "id": "commod",
+     "start": 422.119,
+     "end": 433.895,
+     "cap": "**Policy:** **[HL]** **2024 cocoa** topped **$10,000/tonne** because **primary commodities** have **low PED AND low PES**, causing sharp volatility — unlike **manufactured goods** with close brands and flexible plants!",
+     "who": "macro"
+    }
+   ]
+  },
+  {
+   "id": "controls",
+   "title": "2.7 Price ceilings & price floors",
+   "short": "2.7 Price Controls",
+   "card": true,
+   "start": 434.795,
+   "end": 507.529,
+   "lines": [
+    {
+     "id": "whyint",
+     "start": 436.595,
+     "end": 446.131,
+     "cap": "**Policy:** Governments intervene for **revenue, equity, producer/worker support**, or altering consumption. Always evaluate **4 stakeholders**: **Consumers, Producers, Workers, Government budget**!",
+     "who": "macro"
+    },
+    {
+     "id": "ceil",
+     "start": 446.351,
+     "end": 457.039,
+     "cap": "**Curve:** A **binding price ceiling** MUST sit **below P_e** (above **P_e** does nothing!). Since **Q_d > Q_s**, it creates a persistent **shortage** and **DWL** (**MB > MC**)!",
+     "who": "curve"
+    },
+    {
+     "id": "ceilfx",
+     "start": 457.259,
+     "end": 468.117,
+     "cap": "**Policy:** Fallout: **queues, parallel black markets, quality decline**. **Berlin's Rent Freeze (Mietendeckel, 2020–2021)** cut sitting rents **~7–11%** yet slashed new listings **>40%** with illegal \"furniture fees\"!",
+     "who": "macro"
+    },
+    {
+     "id": "floor",
+     "start": 468.337,
+     "end": 478.535,
+     "cap": "**Curve:** A **binding price floor** MUST sit **above P_e**! Now **Q_s > Q_d**, creating a persistent **surplus**, **DWL**, and taxpayer buyout cost **P_min × (Q_s − Q_d)**!",
+     "who": "curve"
+    },
+    {
+     "id": "thai",
+     "start": 478.755,
+     "end": 488.184,
+     "cap": "**Ms Menon:** **Thailand's Rice-Pledging Floor (2011–2014)** guaranteed **40–50%** above world rates — piling up **18 million tonnes** of surplus and **>$15 billion** in losses!",
+     "who": "ms_menon"
+    },
+    {
+     "id": "minwage",
+     "start": 488.404,
+     "end": 497.407,
+     "cap": "**Devon:** A **National Minimum Wage** is a **labour-market price floor** (**W_min > W_e**): it lifts pay and equity for employed workers, yet **Q_s > Q_d** risks **unemployment**.",
+     "who": "devon"
+    },
+    {
+     "id": "mweval",
+     "start": 497.627,
+     "end": 506.629,
+     "cap": "**Policy:** Evaluate nuance: job losses may be tiny if **labour demand is inelastic**, higher pay lifts **productivity**, or employers hold **monopsony** power!",
+     "who": "macro"
+    }
+   ]
+  },
+  {
+   "id": "taxsub",
+   "title": "2.7 Indirect taxes, subsidies & HL math",
+   "short": "2.7 Tax & Subsidy",
+   "card": true,
+   "start": 507.529,
+   "end": 615.115,
+   "lines": [
+    {
+     "id": "taxshift",
+     "start": 509.329,
+     "end": 523.345,
+     "cap": "**Curve:** A **specific tax ($t)** shifts supply up (**S₁ + t**; **ad valorem** GST pivots S). Buyers pay **P_c**, firms net **P_p = P_c − t** on **S₁**, **Rev = t × Q_t**, **DWL = ½t(Q_e − Q_t)**!",
+     "who": "curve"
+    },
+    {
+     "id": "incid",
+     "start": 523.565,
+     "end": 534.723,
+     "cap": "**Elastic:** **Tax Incidence:** legal ≠ economic — **the more inelastic side pays more!** On a **$2/L** drink tax (**PED < PES**), shoppers pay **+$1.40**, firms **$0.60** (**regressive** on essentials)!",
+     "who": "elast"
+    },
+    {
+     "id": "uksg",
+     "start": 534.943,
+     "end": 545.396,
+     "cap": "**Policy:** Contrast: **UK Soft Drinks Industry Levy (2018)** cut sugar **>35%** and raised **~£330m/yr**, versus Singapore's **Nutri-Grade (2022)** labels and Grade D ad ban!",
+     "who": "macro"
+    },
+    {
+     "id": "taxhl1",
+     "start": 545.616,
+     "end": 558.373,
+     "cap": "**Elastic:** **[HL] Tax math:** **Q_d = 100 − 2P**, **Q_s = −20 + 2P** (**P_e = $30, Q_e = 40**), tax **$10**. Substitute **(P − 10)** — NEVER −20 − 10! **Q_s' = −40 + 2P → P_c = $35, P_p = $25, Q_t = 30**!",
+     "who": "elast"
+    },
+    {
+     "id": "taxhl2",
+     "start": 558.593,
+     "end": 568.343,
+     "cap": "**Devon:** **[HL]** **Govt Revenue = $10 × 30 = $300** — split 50/50 (**Consumer $150**, **Producer $150**)! **DWL = ½ × $10 × (40 − 30) = $50**!",
+     "who": "devon"
+    },
+    {
+     "id": "subshift",
+     "start": 568.563,
+     "end": 581.725,
+     "cap": "**Curve:** A **per-unit subsidy ($s)** shifts supply down (**S₁ − s**): **P_c** falls, firms get **P_p = P_c + s**, output rises **Q_sub**, **Govt Cost = s × Q_sub**, creating **DWL** (**MC > MB**)!",
+     "who": "curve"
+    },
+    {
+     "id": "subhl1",
+     "start": 581.945,
+     "end": 595.108,
+     "cap": "**Elastic:** **[HL] Subsidy math:** **Q_d = 120 − 4P**, **Q_s = 4P** (**P_e = $15, Q_e = 60**), subsidy **$5**. Substitute **(P + 5)**: **Q_s' = 20 + 4P → P_c = $12.50, P_p = $17.50, Q_sub = 70**!",
+     "who": "elast"
+    },
+    {
+     "id": "subhl2",
+     "start": 595.328,
+     "end": 603.925,
+     "cap": "**Ms Menon:** **[HL]** **Govt Cost = $5 × 70 = $350**, **DWL = ½ × $5 × (70 − 60) = $25**! Taxpayer cost exceeds CS + PS gain by **$25** (no positive externality).",
+     "who": "ms_menon"
+    },
+    {
+     "id": "p1tip",
+     "start": 604.145,
+     "end": 614.215,
+     "cap": "**Policy:** For **13–15 marks** on Paper 1 Part (b), always combine diagrams with **named real-world examples**, all **4 stakeholders**, and **short-run vs long-run** evaluation!",
+     "who": "macro"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 615.115,
+   "end": 683.504,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 616.915,
+     "end": 621.437,
+     "cap": "**Ms Menon:** Four Unit 2A memory hooks and six IB examiner traps — lock these in.",
+     "who": "ms_menon"
+    },
+    {
+     "id": "hooks",
+     "start": 621.657,
+     "end": 630.447,
+     "cap": "**Devon:** **S·P·A·T** for PED! **T·S·S·M·C** for PES! **Ceiling Below · Floor Above!** And **[HL] 3 B's + I**!",
+     "who": "devon"
+    },
+    {
+     "id": "t1",
+     "start": 630.667,
+     "end": 639.627,
+     "cap": "**Curve:** Trap 1: writing \"demand increases\" after a price drop! Own price causes a **movement along**; only **non-price determinants** shift the curve!",
+     "who": "curve"
+    },
+    {
+     "id": "t2",
+     "start": 639.847,
+     "end": 648.423,
+     "cap": "**Elastic:** Trap 2: calling linear **PED** constant, using the midpoint formula, or dropping **YED's** sign! Linear PED falls **∞ → 1 → 0**, IB uses **initial values**, and **YED < 0** is **inferior**!",
+     "who": "elast"
+    },
+    {
+     "id": "t3",
+     "start": 648.643,
+     "end": 656.429,
+     "cap": "**Policy:** Trap 3: flipping price controls! **Ceilings bind BELOW P_e** (shortages); **floors bind ABOVE P_e** (surpluses or unemployment)!",
+     "who": "macro"
+    },
+    {
+     "id": "t4",
+     "start": 656.649,
+     "end": 665.695,
+     "cap": "**Elastic:** Trap 4: claiming firms pay 100% of a tax billed to them, or omitting **P_p** on **S₁**! Burden follows **PED vs PES** — never mix **consumer burden** with **total revenue**!",
+     "who": "elast"
+    },
+    {
+     "id": "t5",
+     "start": 665.915,
+     "end": 673.829,
+     "cap": "**Curve:** Trap 5: saying subsidies have zero DWL, or calling taxes/bans **nudges**! Subsidies create overproduction **DWL** (**MC > MB**), and **[HL]** true nudges keep free choice!",
+     "who": "curve"
+    },
+    {
+     "id": "t6",
+     "start": 674.049,
+     "end": 682.604,
+     "cap": "**Ms Menon:** Trap 6 **[HL & P1b]**: solve **Q = 0 → P_max = a/b** (never **a**), substitute **(P − t)** (never **c − t**), and ALWAYS name real-world examples in Paper 1 Part (b)!",
+     "who": "ms_menon"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 683.504,
+   "end": 848.308,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 685.304,
+     "end": 691.341,
+     "cap": "**Devon:** Five rapid IB Unit 2A questions! Say each answer out loud before the timer closes.",
+     "who": "devon"
+    },
+    {
+     "id": "q1",
+     "start": 691.561,
+     "end": 703.785,
+     "cap": "**Curve:** Question 1 **[HL]**: Given **Q_d = 100 − 2P** and **Q_s = −20 + 4P**, find **P_e**, **Q_e**, and **Consumer Surplus**!",
+     "who": "curve"
+    },
+    {
+     "id": "a1",
+     "start": 708.005,
+     "end": 719.184,
+     "cap": "**Curve:** **120 = 6P → P_e = $20, Q_e = 60**. **P_max = 100/2 = $50** → **CS = ½ × 60 × (50 − 20) = $900**!",
+     "who": "curve"
+    },
+    {
+     "id": "q2",
+     "start": 719.404,
+     "end": 728.385,
+     "cap": "**Ms Menon:** Question 2 **[HL]**: Which bias says losing **$100** hurts ~2× gaining **$100** — and is a carbon tax a Thaler–Sunstein **nudge**?",
+     "who": "ms_menon"
+    },
+    {
+     "id": "a2",
+     "start": 732.605,
+     "end": 741.992,
+     "cap": "**Ms Menon:** **Loss aversion!** And **No** — taxes sharply alter incentives; true **nudges** (defaults, Nutri-Grade labels) steer choices without heavy penalties or bans!",
+     "who": "ms_menon"
+    },
+    {
+     "id": "q3",
+     "start": 742.212,
+     "end": 753.455,
+     "cap": "**Elastic:** Question 3 **[SL]**: Streaming cuts price **$20 → $16** and subscribers jump **500 → 650**. Find **PED** and change in **TR**!",
+     "who": "elast"
+    },
+    {
+     "id": "a3",
+     "start": 757.675,
+     "end": 768.32,
+     "cap": "**Elastic:** **%ΔP = −20%**, **%ΔQ_d = +30%** → **PED = 1.50** (**elastic**)! **TR** rises **$10,000 → $10,400 (+$400)**!",
+     "who": "elast"
+    },
+    {
+     "id": "q4",
+     "start": 768.54,
+     "end": 775.9,
+     "cap": "**Policy:** Question 4 **[SL]**: Where must a **price ceiling** sit to bind, what imbalance follows, and why keep the sign on **YED**?",
+     "who": "macro"
+    },
+    {
+     "id": "a4",
+     "start": 780.12,
+     "end": 790.317,
+     "cap": "**Devon:** **Below P_e** (persistent **shortage**)! Keeping **YED's** sign splits **inferior (< 0)** from **normal (> 0)** goods!",
+     "who": "devon"
+    },
+    {
+     "id": "q5",
+     "start": 790.537,
+     "end": 803.977,
+     "cap": "**Elastic:** Question 5 **[HL]**: Market **Q_d = 140 − 2P**, **Q_s = −20 + 6P** gets an **$8** specific tax. Find **P_c**, **Q_t**, and **Tax Revenue**!",
+     "who": "elast"
+    },
+    {
+     "id": "a5",
+     "start": 808.197,
+     "end": 820.485,
+     "cap": "**Elastic:** **Q_s' = −68 + 6P → 8P = 208 → P_c = $26, P_p = $18, Q_t = 88**. **Govt Revenue = $8 × 88 = $704**!",
+     "who": "elast"
+    },
+    {
+     "id": "outro",
+     "start": 820.705,
+     "end": 829.281,
+     "cap": "**Ms Menon:** Sharp microeconomic reasoning. Open **Practise** for drills, flashcards, and AI-marked IB Paper 1, Paper 2, and HL Paper 3 questions!",
+     "who": "ms_menon"
+    },
+    {
+     "id": "sting1",
+     "start": 829.501,
+     "end": 838.291,
+     "cap": "**Curve:** Five out of five, Devon! Movement split from shift, linear PED nailed, ceilings below equilibrium, and **(P − t)** locked!",
+     "who": "curve"
+    },
+    {
+     "id": "sting2",
+     "start": 838.511,
+     "end": 847.108,
+     "cap": "**Devon:** Wait — when coffee dropped a dollar my pen only moved ALONG the page, zero curves shifted! See you in Unit 2B: Market Failure!",
+     "who": "devon"
+    }
+   ]
+  }
+ ],
+ "total": 848.308
+}

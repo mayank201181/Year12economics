@@ -1,0 +1,580 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Mind the Output Gap",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 60.623,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 8.429,
+     "cap": "IB Econ Room E1, Singapore. **Unit 3A: Macroeconomic Activity, Objectives & Inequality** (SL & HL).",
+     "who": "narr"
+    },
+    {
+     "id": "devon1",
+     "start": 8.709,
+     "end": 18.501,
+     "cap": "**Devon:** Grade this, Ms Menon! I added $40 bn pensions into G, labelled AD/AS as P and Q, and cheered 8% down to 3.5% as falling prices!",
+     "who": "devon"
+    },
+    {
+     "id": "menon1",
+     "start": 18.781,
+     "end": 24.776,
+     "cap": "**Ms Menon:** Three Unit 3A traps in ten seconds, Devon — your diagram marks just entered a recession.",
+     "who": "ms_menon"
+    },
+    {
+     "id": "curve1",
+     "start": 25.056,
+     "end": 31.541,
+     "cap": "**Curve:** NEVER label AD/AS axes **P** and **Q**! Macro axes MUST be **Average Price Level (PL)** and **Real GDP (Y)**!",
+     "who": "curve"
+    },
+    {
+     "id": "elast1",
+     "start": 31.821,
+     "end": 40.461,
+     "cap": "**Elastic:** Inflation slowing **8% → 3.5%** is **disinflation** — prices still RISE! And flat **10% GST** is **regressive**, not proportional!",
+     "who": "elast"
+    },
+    {
+     "id": "macro1",
+     "start": 40.741,
+     "end": 50.875,
+     "cap": "**Policy:** Pensions are **transfer payments**, excluded from **GDP**! Today: **GDP/GNI/PPP, AD/AS, jobs, CPI, HL debt & Phillips Curve, Lorenz/Gini & HL taxes**.",
+     "who": "macro"
+    },
+    {
+     "id": "devon2",
+     "start": 51.155,
+     "end": 55.187,
+     "cap": "**Devon:** Nobody move — I'm erasing P and Q before an IB examiner sees this!",
+     "who": "devon"
+    },
+    {
+     "id": "title",
+     "start": 55.467,
+     "end": 58.923,
+     "cap": "**CETERIS PANIC** — Episode 4: Mind the Output Gap.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "gdp",
+   "title": "3.1 GDP, GNI, PPP & business cycle",
+   "short": "3.1 GDP & GNI",
+   "card": true,
+   "start": 60.623,
+   "end": 176.92,
+   "lines": [
+    {
+     "id": "countryx",
+     "start": 62.423,
+     "end": 75.265,
+     "cap": "**Ms Menon:** Country X's **Nominal GDP** jumps **$500 bn → $550 bn (+10%)**, prices rise **10%**, population **5%**. Real GDP stays **$500 bn**, so **Real GDP per capita FELL ~4.8%**!",
+     "who": "ms_menon"
+    },
+    {
+     "id": "threeways",
+     "start": 75.545,
+     "end": 90.095,
+     "cap": "**Curve:** **GDP** values **final** output inside borders via three equal methods: **Expenditure (C + I + G + (X − M))**, **Income**, and **Output (Value Added)** — exclude transfers & intermediate inputs!",
+     "who": "curve"
+    },
+    {
+     "id": "workedgdp",
+     "start": 90.375,
+     "end": 104.668,
+     "cap": "**Elastic:** **[SL]** **C = $310 bn, I = $95 bn, G = $110 bn** (cut **$40 bn** pensions!), **X = $85 bn, M = $100 bn** → **GDP = $500 bn**. Plus **−$18 bn** abroad → **GNI = $482 bn**!",
+     "who": "elast"
+    },
+    {
+     "id": "gdpgni",
+     "start": 104.948,
+     "end": 120.841,
+     "cap": "**Policy:** **GDP** is border-based; **GNI** is ownership-based (**GDP + Net Property Income from Abroad**). **Ireland 2015** (>25% jump) prompted **Modified GNI** (**GNI < GDP**); the **Philippines** has **GNI > GDP**!",
+     "who": "macro"
+    },
+    {
+     "id": "deflator",
+     "start": 121.121,
+     "end": 136.097,
+     "cap": "**Elastic:** **[SL]** **Real GDP = (Nominal ÷ Deflator) × 100**. 2024: **420 ÷ 105 × 100 = $400 bn**; 2025: **483 ÷ 115 × 100 = $420 bn** → **Real growth = 5.0%**!",
+     "who": "elast"
+    },
+    {
+     "id": "ppp",
+     "start": 136.377,
+     "end": 147.599,
+     "cap": "**Devon:** Use **R-P-P**: **Real** (deflate) → **Per Capita** (÷ population) → **PPP (Purchasing Power Parity)** for cheaper local non-tradable services like haircuts!",
+     "who": "devon"
+    },
+    {
+     "id": "cycle",
+     "start": 147.879,
+     "end": 160.252,
+     "cap": "**Curve:** The **Business Cycle** waves around **potential trend**: **Expansion → Peak** (inflationary gap) → **Recession** (**2 quarters negative real growth**) → **Trough** (deflationary gap)!",
+     "who": "curve"
+    },
+    {
+     "id": "limits",
+     "start": 160.532,
+     "end": 176.02,
+     "cap": "**Ms Menon:** GDP omits unpaid work, informal markets, inequality, leisure & pollution (oil-spill cleanup raises GDP!). Add **Green GDP**, **OECD Better Life Index**, **Happiness Index**, **NZ Wellbeing Budget** & **Bhutan GNH**!",
+     "who": "ms_menon"
+    }
+   ]
+  },
+  {
+   "id": "adas",
+   "title": "3.2 AD/AS: Monetarist vs Keynesian",
+   "short": "3.2 AD/AS Models",
+   "card": true,
+   "start": 176.92,
+   "end": 266.015,
+   "lines": [
+    {
+     "id": "adslope",
+     "start": 178.72,
+     "end": 191.051,
+     "cap": "**Curve:** **AD = C + I + G + (X − M)** plots **PL** vs **Real GDP**. Downward slope via **W-I-N** (**Wealth, Interest-rate, Net-exports**) — NEVER micro substitution!",
+     "who": "curve"
+    },
+    {
+     "id": "adshift",
+     "start": 191.331,
+     "end": 200.504,
+     "cap": "**Devon:** Non-price shocks shift **AD**: confidence, interest rates, wealth, income/corporate taxes, debt, fiscal **G**, foreign income, exchange rates, and protectionism!",
+     "who": "devon"
+    },
+    {
+     "id": "sras",
+     "start": 200.784,
+     "end": 214.203,
+     "cap": "**Curve:** **SRAS** slopes up as **nominal wages** stay fixed short run — higher PL widens profits. Wages, energy costs, indirect taxes/subsidies & import FX shift **SRAS**!",
+     "who": "curve"
+    },
+    {
+     "id": "stagflation",
+     "start": 214.483,
+     "end": 225.533,
+     "cap": "**Ms Menon:** **[SL]** An energy spike shifts **SRAS₁ → SRAS₂ left**: Real GDP drops below **Y_fe** while PL rises (**cost-push**) — **stagflation**, like Europe's **2021–2023** shock!",
+     "who": "ms_menon"
+    },
+    {
+     "id": "compare",
+     "start": 225.813,
+     "end": 238.208,
+     "cap": "**Policy:** **Monetarist / New Classical** assumes flexible wages & vertical **LRAS** (gaps self-correct via **SRAS**). **Keynesian** assumes **sticky downward wages**, giving a **3-section AS** where recessions persist!",
+     "who": "macro"
+    },
+    {
+     "id": "keynesgap",
+     "start": 238.488,
+     "end": 253.549,
+     "cap": "**Elastic:** **[SL]** With **Y_fe = $500 bn** and actual **$460 bn**, the gap is **−$40 bn = −8.0%**! Keynesian horizontal spare capacity lifts output with ~0 inflation; vertical **Y_fe** is pure inflation!",
+     "who": "elast"
+    },
+    {
+     "id": "lras",
+     "start": 253.829,
+     "end": 265.115,
+     "cap": "**Ms Menon:** Shift potential output right via **capital, human capital (education/health), R&D, infrastructure & labour**. Watch **hysteresis** (recessions scarring LRAS) & synthesise both models in Paper 1!",
+     "who": "ms_menon"
+    }
+   ]
+  },
+  {
+   "id": "unemp",
+   "title": "3.3 Growth, unemployment & NRU",
+   "short": "3.3 Unemployment",
+   "card": true,
+   "start": 266.015,
+   "end": 338.296,
+   "lines": [
+    {
+     "id": "growth",
+     "start": 267.815,
+     "end": 279.697,
+     "cap": "**Policy:** **Actual growth** uses idle capacity (AD right); **potential growth** expands capacity (outward PPC / LRAS right). Weigh living standards vs inflation, imports, inequality & pollution!",
+     "who": "macro"
+    },
+    {
+     "id": "ilo",
+     "start": 279.977,
+     "end": 289.855,
+     "cap": "**Ms Menon:** **ILO unemployed**: working-age, jobless, available, **actively seeking**. **Labour Force = Employed + Unemployed**; **U-Rate = (Unemployed ÷ Labour Force) × 100** — NOT total population!",
+     "who": "ms_menon"
+    },
+    {
+     "id": "workedunemp",
+     "start": 290.135,
+     "end": 305.025,
+     "cap": "**Elastic:** **[SL]** **19.0 m** employed + **1.0 m** unemployed = **20.0 m Labour Force** (+ **5.0 m** inactive = **25.0 m** working-age). **U-Rate = 5.0%**; **LFPR = 80.0%**!",
+     "who": "elast"
+    },
+    {
+     "id": "hidden",
+     "start": 305.305,
+     "end": 318.788,
+     "cap": "**Devon:** Country M's U-rate fell **6.4% → 5.5%** with ZERO new jobs as **discouraged workers** exited the labour force! Official data also misses **underemployed** part-timers (**hidden unemployment**)!",
+     "who": "devon"
+    },
+    {
+     "id": "fourtypes",
+     "start": 319.068,
+     "end": 328.199,
+     "cap": "**Curve:** Four types (**S-F-S-C**): **Structural** (skills/location mismatch), **Frictional** (between-job search), **Seasonal** (tourism/farming), and **Cyclical** (recession AD drop)!",
+     "who": "curve"
+    },
+    {
+     "id": "nru",
+     "start": 328.479,
+     "end": 337.396,
+     "cap": "**Ms Menon:** **Natural Rate of Unemployment (NRU) = Structural + Frictional + Seasonal**! Full employment at **Y_fe** means **zero cyclical** — NOT zero total unemployment!",
+     "who": "ms_menon"
+    }
+   ]
+  },
+  {
+   "id": "inflpc",
+   "title": "3.3 CPI, deflation & HL Phillips Curve",
+   "short": "3.3 CPI & PC [HL]",
+   "card": true,
+   "start": 338.296,
+   "end": 435.604,
+   "lines": [
+    {
+     "id": "cpi",
+     "start": 340.096,
+     "end": 357.824,
+     "cap": "**Elastic:** **[SL] Weighted CPI (2024 = 100):** Food **30% × 108 = 32.4**, Housing **50% × 104 = 52.0**, Transport **20% × 115 = 23.0** → **CPI = 107.4** → **Inflation = 7.4%**!",
+     "who": "elast"
+    },
+    {
+     "id": "cpitrap",
+     "start": 358.104,
+     "end": 370.435,
+     "cap": "**Ms Menon:** **CPI Trap!** From **120 → 126**, NEVER write 6%! Divide by **CPI₁**: **((126 − 120) ÷ 120) × 100 = 5.0%**! Limits: basket bias, **substitution bias**, quality, new goods & property prices.",
+     "who": "ms_menon"
+    },
+    {
+     "id": "disdef",
+     "start": 370.715,
+     "end": 383.088,
+     "cap": "**Policy:** **Disinflation** = slower positive inflation (**8% → 3.5%**, prices STILL rise). **Deflation** = falling prices, sparking a **deflationary spiral** (Japan's **Lost Decades**): delayed buying → AD↓ → **real debt rises**!",
+     "who": "macro"
+    },
+    {
+     "id": "hldebt",
+     "start": 383.368,
+     "end": 395.251,
+     "cap": "**Ms Menon:** **[HL]** **Budget deficit (G > T)** is an annual **flow**; **national debt** is the accumulated **stock** (**Debt-to-GDP**). Cutting deficit **$80 bn → $50 bn** STILL adds **$50 bn** to debt!",
+     "who": "ms_menon"
+    },
+    {
+     "id": "srpc",
+     "start": 395.531,
+     "end": 406.923,
+     "cap": "**Curve:** **[HL] SRPC:** **AD↑ slides up-left along SRPC₁** (lower U, higher inflation), while an **adverse oil shock shifts SRPC₁ → SRPC₂ outward** into **stagflation**!",
+     "who": "curve"
+    },
+    {
+     "id": "lrpc",
+     "start": 407.203,
+     "end": 421.496,
+     "cap": "**Curve:** **[HL] LRPC (Friedman & Phelps):** AD↑ moves **A (NRU, 2%) → B (U₁, 5%)**. Higher **inflation expectations** & wages shift **SRPC right** to **C (NRU, 5%)** — **LRPC vertical at NRU**!",
+     "who": "curve"
+    },
+    {
+     "id": "pcmirror",
+     "start": 421.776,
+     "end": 434.704,
+     "cap": "**Devon:** **[HL]** **AD Slides Along; AS & Expectations Shift!** **AD↑ ↔ up-left SRPC**; **SRAS← ↔ SRPC→**; **LRAS→ ↔ LRPC←**!",
+     "who": "devon"
+    }
+   ]
+  },
+  {
+   "id": "ineq",
+   "title": "3.4 Inequality, Lorenz, Gini & poverty",
+   "short": "3.4 Inequality",
+   "card": true,
+   "start": 435.604,
+   "end": 510.293,
+   "lines": [
+    {
+     "id": "eqvs",
+     "start": 437.404,
+     "end": 448.817,
+     "cap": "**Ms Menon:** **Equality** = identical outcomes (positive fact); **equity** = fairness (normative judgement). **Income** is a **flow**; **wealth** is a **stock** of net assets — far more unequal!",
+     "who": "ms_menon"
+    },
+    {
+     "id": "lorenz",
+     "start": 449.097,
+     "end": 463.455,
+     "cap": "**Curve:** **Lorenz Curve** plots cumulative % population vs income against the **45° equality line**. Further bow = higher inequality! **Gini = A ÷ (A + B) = 2A** (**0** to **1**)!",
+     "who": "curve"
+    },
+    {
+     "id": "ginicalc",
+     "start": 463.735,
+     "end": 480.737,
+     "cap": "**Elastic:** **[SL/HL]** **A = 0.18, B = 0.32 → Gini = 0.18 ÷ 0.50 = 0.36**! **Denmark & Norway ~0.26–0.28** vs **South Africa >0.60** — yet low Gini ≠ low absolute poverty!",
+     "who": "elast"
+    },
+    {
+     "id": "poverty",
+     "start": 481.017,
+     "end": 496.271,
+     "cap": "**Policy:** **Absolute poverty** = survival basics (**$3.00/day, 2021 PPP**). **Relative poverty** = below **50–60% of median**. Add **MIS** & composite **MPI** (**Health, Education, Living** — 10 indicators)!",
+     "who": "macro"
+    },
+    {
+     "id": "causes",
+     "start": 496.551,
+     "end": 509.393,
+     "cap": "**Devon:** Unequal human capital, wealth, skill-biased tech & regressive taxes widen gaps — trapping mobility & cutting **aggregate consumption** (higher low-income **MPC**), weighed vs incentives!",
+     "who": "devon"
+    }
+   ]
+  },
+  {
+   "id": "tax",
+   "title": "3.4 Taxation, HL math & redistribution",
+   "short": "3.4 Tax [HL]",
+   "card": true,
+   "start": 510.293,
+   "end": 601.775,
+   "lines": [
+    {
+     "id": "taxtypes",
+     "start": 512.093,
+     "end": 523.976,
+     "cap": "**Ms Menon:** Classify taxes by **Average Tax Rate (ATR)** as income rises: **Progressive** (**ATR↑, MTR > ATR**), **Proportional** (**ATR flat**), **Regressive** (**ATR↓** — flat VAT/GST)!",
+     "who": "ms_menon"
+    },
+    {
+     "id": "gstreg",
+     "start": 524.256,
+     "end": 540.661,
+     "cap": "**Elastic:** Flat **10% GST**: Worker A ($20k, spends $18k) → **$1,800 = 9.0%**; Worker B ($100k, spends $50k) → **$5,000 = 5.0%** — **regressive**!",
+     "who": "elast"
+    },
+    {
+     "id": "taxladder",
+     "start": 540.941,
+     "end": 556.749,
+     "cap": "**Elastic:** **[HL] Country K on $60,000:** **$15k × 0% = $0**; **$25k × 10% = $2,500**; **$20k × 25% = $5,000** → **Total Tax = $7,500**! NEVER $60,000 × 25%!",
+     "who": "elast"
+    },
+    {
+     "id": "mtratr",
+     "start": 557.029,
+     "end": 570.149,
+     "cap": "**Devon:** **[HL]** **MTR = 25%** (ONLY on the **next** dollar — take-home pay NEVER drops!) and **ATR = ($7,500 ÷ $60,000) × 100 = 12.50%**! **MTR > ATR** proves progressive!",
+     "who": "devon"
+    },
+    {
+     "id": "vatworked",
+     "start": 570.429,
+     "end": 588.392,
+     "cap": "**Policy:** **[HL]** **12% VAT**: HH1 ($25k, spends $20k) → **$2,400 = 9.6%**; HH2 ($120k, spends $60k) → **$7,200 = 6.0%**! **Singapore's GST (7% → 9%)** paired with **GST Vouchers**!",
+     "who": "macro"
+    },
+    {
+     "id": "policies",
+     "start": 588.672,
+     "end": 600.875,
+     "cap": "**Ms Menon:** Redistribution: **Transfer payments** (means-tested vs universal), **UBI** (poverty traps vs fiscal cost), **education & health** (lifts **equity AND LRAS**!), & **minimum wages** — weigh **equity vs efficiency**!",
+     "who": "ms_menon"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 601.775,
+   "end": 668.451,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 603.575,
+     "end": 608.268,
+     "cap": "**Ms Menon:** Four Unit 3A memory hooks and six IB examiner traps — lock these in.",
+     "who": "ms_menon"
+    },
+    {
+     "id": "hooks",
+     "start": 608.548,
+     "end": 618.959,
+     "cap": "**Devon:** **R-P-P** (Real → Per Capita → PPP)! **W-I-N** (AD slope)! **S-F-S-C** (Unemployment & NRU)! And **[HL] AD Slides Along · AS & Expectations Shift!**",
+     "who": "devon"
+    },
+    {
+     "id": "t1",
+     "start": 619.239,
+     "end": 628.092,
+     "cap": "**Curve:** Trap 1: labelling AD/AS axes **P** and **Q**! ALWAYS write **Average Price Level (PL)** and **Real GDP (Y)** — with clear Keynesian zones!",
+     "who": "curve"
+    },
+    {
+     "id": "t2",
+     "start": 628.372,
+     "end": 633.001,
+     "cap": "**Elastic:** Trap 2: adding **transfer payments** into **G**, or forgetting **−M**! Cross transfers out before summing **C + I + G + (X − M)**!",
+     "who": "elast"
+    },
+    {
+     "id": "t3",
+     "start": 633.281,
+     "end": 641.239,
+     "cap": "**Policy:** Trap 3: writing **126 − 120 = 6%** or calling **disinflation** falling prices! Divide by **CPI₁** (**5%**); disinflation still means **rising prices**!",
+     "who": "macro"
+    },
+    {
+     "id": "t4",
+     "start": 641.519,
+     "end": 649.156,
+     "cap": "**Devon:** Trap 4: ignoring **discouraged workers** when U falls, or claiming full employment equals **0%** instead of **NRU**!",
+     "who": "devon"
+    },
+    {
+     "id": "t5",
+     "start": 649.436,
+     "end": 659.505,
+     "cap": "**Curve:** Trap 5 **[HL]**: thinking a smaller deficit shrinks debt, or sliding along **SRPC** in oil shocks! Supply shocks **shift SRPC right**, and **LRPC is vertical at NRU**!",
+     "who": "curve"
+    },
+    {
+     "id": "t6",
+     "start": 659.785,
+     "end": 667.551,
+     "cap": "**Ms Menon:** Trap 6 **[HL & P1b]**: multiplying full income by top **MTR**, calling flat VAT proportional, or confusing **equity** with **equality**! Slice brackets and cite real countries!",
+     "who": "ms_menon"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 668.451,
+   "end": 822.344,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 670.251,
+     "end": 675.989,
+     "cap": "**Devon:** Five rapid IB Unit 3A questions! Say each answer out loud before the timer closes.",
+     "who": "devon"
+    },
+    {
+     "id": "q1",
+     "start": 676.269,
+     "end": 686.317,
+     "cap": "**Elastic:** Question 1 **[SL]**: **C = $240 bn, I = $70 bn, G = $85 bn, X = $60 bn, M = $75 bn**, plus **$20 bn** pensions. Calculate **GDP**!",
+     "who": "elast"
+    },
+    {
+     "id": "a1",
+     "start": 690.597,
+     "end": 697.851,
+     "cap": "**Elastic:** Exclude **$20 bn** pensions! **GDP = 240 + 70 + 85 + (60 − 75) = $380 billion**!",
+     "who": "elast"
+    },
+    {
+     "id": "q2",
+     "start": 698.131,
+     "end": 708.712,
+     "cap": "**Ms Menon:** Question 2 **[SL]**: Nominal GDP **$660 bn** (**Deflator = 110**), and **CPI** rises **120 → 126**. Find **Real GDP** and **inflation**!",
+     "who": "ms_menon"
+    },
+    {
+     "id": "a2",
+     "start": 712.992,
+     "end": 719.456,
+     "cap": "**Ms Menon:** **Real GDP = (660 ÷ 110) × 100 = $600 bn**! **Inflation = ((126 − 120) ÷ 120) × 100 = 5.0%**!",
+     "who": "ms_menon"
+    },
+    {
+     "id": "q3",
+     "start": 719.736,
+     "end": 730.317,
+     "cap": "**Curve:** Question 3 **[SL]**: **28.2 m** employed and **1.8 m** unemployed seeking work. Find the **unemployment rate** — and both **AD/AS axes**!",
+     "who": "curve"
+    },
+    {
+     "id": "a3",
+     "start": 734.597,
+     "end": 742.0,
+     "cap": "**Devon:** **Labour Force = 30.0 m → U-Rate = 6.0%**! Axes: **Average Price Level (PL)** and **Real GDP (Y)**!",
+     "who": "devon"
+    },
+    {
+     "id": "q4",
+     "start": 742.28,
+     "end": 751.389,
+     "cap": "**Policy:** Question 4 **[HL]**: A sharp oil shock raises costs. Which curve shifts on **AD/AS**, how does **SRPC** move, and what follows?",
+     "who": "macro"
+    },
+    {
+     "id": "a4",
+     "start": 755.669,
+     "end": 763.264,
+     "cap": "**Policy:** **SRAS shifts left** and **SRPC shifts outward/right** — creating **stagflation** (higher inflation AND higher unemployment)!",
+     "who": "macro"
+    },
+    {
+     "id": "q5",
+     "start": 763.544,
+     "end": 778.648,
+     "cap": "**Elastic:** Question 5 **[HL]**: Brackets **0%** ($0–$10k), **10%** ($10k–$30k), **25%** (>$30k). Find **total tax** on **$40,000**, plus **Gini** for **A = 0.16, B = 0.34**!",
+     "who": "elast"
+    },
+    {
+     "id": "a5",
+     "start": 782.928,
+     "end": 791.248,
+     "cap": "**Elastic:** **$0 + $2,000 + $2,500 = $4,500** total tax! And **Gini = 0.16 ÷ 0.50 = 0.32**!",
+     "who": "elast"
+    },
+    {
+     "id": "outro",
+     "start": 791.528,
+     "end": 800.061,
+     "cap": "**Ms Menon:** Crisp macroeconomic analysis. Open **Practise** for drills, flashcards, and AI-marked IB Paper 1, Paper 2, and HL Paper 3 questions!",
+     "who": "ms_menon"
+    },
+    {
+     "id": "sting1",
+     "start": 800.341,
+     "end": 810.88,
+     "cap": "**Curve:** Five out of five, Devon! Axes locked on **PL & Real GDP**, pensions out of **G**, disinflation split from deflation, and brackets sliced clean!",
+     "who": "curve"
+    },
+    {
+     "id": "sting2",
+     "start": 811.16,
+     "end": 821.144,
+     "cap": "**Devon:** Wait — if my IB grade climbs one extra point, does my whole exam jump a tax bracket? Just kidding — see you in Unit 3B: Macro Policy!",
+     "who": "devon"
+    }
+   ]
+  }
+ ],
+ "total": 822.344
+}

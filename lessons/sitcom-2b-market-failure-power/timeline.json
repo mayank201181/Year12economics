@@ -1,0 +1,636 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Who Pays for the Smog?",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 59.684,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 7.192,
+     "cap": "IB Econ Room E1, Singapore. Unit 2B: **Market Failure, Market Power & Equity** (SL + HL).",
+     "who": "narr"
+    },
+    {
+     "id": "devon1",
+     "start": 7.472,
+     "end": 18.331,
+     "cap": "**Devon:** Grade my mock, Ms Menon! Hospitals are public goods, my welfare triangle points to Qₘ, and monopoly price sits at MC = MR. Seven?",
+     "who": "devon"
+    },
+    {
+     "id": "menon1",
+     "start": 18.611,
+     "end": 23.944,
+     "cap": "**Ms Menon:** Three classic IB traps in ten seconds, Devon — SL and HL marks gone.",
+     "who": "ms_menon"
+    },
+    {
+     "id": "curve1",
+     "start": 24.224,
+     "end": 33.675,
+     "cap": "**Curve:** Welfare triangles ALWAYS point to **Q∗** — and monopolies cross **MC = MR**, then go UP to **D = AR** for price!",
+     "who": "curve"
+    },
+    {
+     "id": "elast1",
+     "start": 33.955,
+     "end": 40.675,
+     "cap": "**Elastic:** Hospitals are rivalrous and excludable — **merit goods**, NOT public goods! Street lights trigger **free-riding**.",
+     "who": "elast"
+    },
+    {
+     "id": "macro1",
+     "start": 40.955,
+     "end": 50.725,
+     "cap": "**Policy:** Unit 2B covers **externalities**, **common pool resources**, and **public goods** (SL), plus **asymmetric info**, **market power**, **game theory**, and **equity** (HL).",
+     "who": "macro"
+    },
+    {
+     "id": "devon2",
+     "start": 51.005,
+     "end": 54.333,
+     "cap": "**Devon:** Hold rolling — grabbing my ruler before Paper 1 starts!",
+     "who": "devon"
+    },
+    {
+     "id": "title",
+     "start": 54.613,
+     "end": 57.984,
+     "cap": "**CETERIS PANIC** — Episode 3: Who Pays for the Smog?",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "extern",
+   "title": "2.8 Externalities & welfare loss (SL)",
+   "short": "2.8 Externalities",
+   "card": true,
+   "start": 59.684,
+   "end": 159.981,
+   "lines": [
+    {
+     "id": "define",
+     "start": 61.484,
+     "end": 70.593,
+     "cap": "**Ms Menon:** **SL core:** **Market failure** happens when free markets miss **allocative efficiency** (**MSB = MSC**).",
+     "who": "ms_menon"
+    },
+    {
+     "id": "coal",
+     "start": 70.873,
+     "end": 82.649,
+     "cap": "**Curve:** An **externality** is an unpriced third-party spillover. Coal power with **$60** private cost and benefit plus **$25** health damage costs **$85** — a **$25** net loss!",
+     "who": "curve"
+    },
+    {
+     "id": "four",
+     "start": 82.929,
+     "end": 96.988,
+     "cap": "**Curve:** **Neg. Prod.** (coal) & **Neg. Cons.** (**demerit** cigarettes) **overallocate** (**Qₘ > Q∗**); **Pos. Prod.** (R&D) & **Pos. Cons.** (**merit** vaccines) **underallocate** (**Qₘ < Q∗**).",
+     "who": "curve"
+    },
+    {
+     "id": "triangle",
+     "start": 97.268,
+     "end": 106.185,
+     "cap": "**Ms Menon:** Label the vertical axis **Price, Costs & Benefits ($)** — never just \"Price\"! Base at **Qₘ**, tip aimed straight at **Q∗** (left negative, right positive)!",
+     "who": "ms_menon"
+    },
+    {
+     "id": "taxmath",
+     "start": 106.465,
+     "end": 120.609,
+     "cap": "**Elastic:** **Coal math:** **MPB = 100 − Q**, **MPC = 20 + Q**, external cost **$20** (**MSC = 40 + Q**). **Qₘ = 40** (**$60**) vs **Q∗ = 30** (**$70**) → **DWL = ½ × 10 × $20 = $100**!",
+     "who": "elast"
+    },
+    {
+     "id": "pigou",
+     "start": 120.889,
+     "end": 133.348,
+     "cap": "**Policy:** A **$20 Pigouvian tax** shifts **MPC** to **MSC**, hitting **Q∗ = 30** (not zero!). **Singapore's Carbon Tax** rose from **S$5** to **S$25** (2024) and **S$45/t** (2026), funding **U-Save rebates**!",
+     "who": "macro"
+    },
+    {
+     "id": "vacmath",
+     "start": 133.628,
+     "end": 147.729,
+     "cap": "**Elastic:** **Flu vaccines:** **MPB = 60 − 0.5Q**, **+$20** herd immunity (**MSB = 80 − 0.5Q**). **Qₘ = 40k** vs **Q∗ = 60k** → **DWL = $200,000** pointing right! A **$20 subsidy** lets patients pay **$30**, clinics earn **$50**!",
+     "who": "elast"
+    },
+    {
+     "id": "evalpol",
+     "start": 148.009,
+     "end": 159.081,
+     "cap": "**Policy:** Evaluate two policies! **Cap-and-trade** (**EU ETS**) cuts emissions cheaply yet risks **carbon leakage**. Weigh **inelastic PED**, subsidy **budget cost**, **legislation**, and **nudges**!",
+     "who": "macro"
+    }
+   ]
+  },
+  {
+   "id": "goods",
+   "title": "2.8–2.10 CPRs, public goods & info",
+   "short": "2.9–2.10 Goods/Info",
+   "card": true,
+   "start": 159.981,
+   "end": 264.548,
+   "lines": [
+    {
+     "id": "grid",
+     "start": 161.781,
+     "end": 173.045,
+     "cap": "**Ms Menon:** **SL RE-Check:** **Rivalrous** (consumption leaves less for others) and **Excludable** (non-payers blocked). Coffee is **private**; Netflix & **Singapore ERP** are **club goods**!",
+     "who": "ms_menon"
+    },
+    {
+     "id": "cpr",
+     "start": 173.325,
+     "end": 184.525,
+     "cap": "**Curve:** **Common pool resources (CPRs)** — ocean tuna, aquifers, forests, air — are **rivalrous**, **non-excludable**, triggering **Hardin's Tragedy of the Commons (1968)**!",
+     "who": "curve"
+    },
+    {
+     "id": "ostrom",
+     "start": 184.805,
+     "end": 195.877,
+     "cap": "**Policy:** Nobel laureate **Elinor Ostrom** studied **Törbel's Swiss Alpine pastures** (**500+ years**), proving **collective self-governance** works via clear boundaries, local rules, monitoring, and graduated sanctions!",
+     "who": "macro"
+    },
+    {
+     "id": "public",
+     "start": 196.157,
+     "end": 207.592,
+     "cap": "**Elastic:** **Pure public goods** — defence, street lights, **Marina Barrage** — are **non-rivalrous** and **non-excludable** → **free-riding** and **missing market**! State hospitals are **merit goods**!",
+     "who": "elast"
+    },
+    {
+     "id": "siren",
+     "start": 207.872,
+     "end": 222.08,
+     "cap": "**Curve:** **Coastal siren:** Districts A & B value it at **$180k** and **$140k** vs **$250k** cost → **$320k** total (**+$70k** gain!), yet both free-ride — justifying **direct provision** or **contracting out**.",
+     "who": "curve"
+    },
+    {
+     "id": "asym",
+     "start": 222.36,
+     "end": 231.683,
+     "cap": "**Ms Menon:** **HL (2.10):** **Asymmetric information** means one side knows more. **AB-MA**: **Adverse selection** = hidden **info BEFORE**; **Moral hazard** = hidden **action AFTER**!",
+     "who": "ms_menon"
+    },
+    {
+     "id": "lemons",
+     "start": 231.963,
+     "end": 241.648,
+     "cap": "**Elastic:** **Akerlof's Lemons [HL]:** Peaches worth **$14k** (min **$12k**), lemons **$6k**. Buyers offer **E(V) = $10k < $12k** — peaches exit, leaving only lemons! Same in health insurance!",
+     "who": "elast"
+    },
+    {
+     "id": "moral",
+     "start": 241.928,
+     "end": 251.464,
+     "cap": "**Devon:** **Moral hazard** hits **after** signing: insured owners skip locks, or **\"too-big-to-fail\"** banks take reckless bets expecting a **2008-style** bailout!",
+     "who": "devon"
+    },
+    {
+     "id": "remedy",
+     "start": 251.744,
+     "end": 263.648,
+     "cap": "**Policy:** **SI-SU [HL]:** **Signalling** by the **informed** (warranties, degrees); **Screening** by the **uninformed** (mechanics, deductibles). Governments add **licensing**, **Basel III**, and **hawker hygiene grades**!",
+     "who": "macro"
+    }
+   ]
+  },
+  {
+   "id": "costs",
+   "title": "2.11 Costs, revenues & shut-down [HL]",
+   "short": "2.11 Costs [HL]",
+   "card": true,
+   "start": 264.548,
+   "end": 360.664,
+   "lines": [
+    {
+     "id": "sr",
+     "start": 266.348,
+     "end": 276.524,
+     "cap": "**Ms Menon:** **HL (2.11):** In the **short run**, capital is fixed. Adding labour triggers **Diminishing Marginal Returns**: **MP** falls, so **MC** rises steeply!",
+     "who": "ms_menon"
+    },
+    {
+     "id": "curves",
+     "start": 276.804,
+     "end": 288.644,
+     "cap": "**Curve:** **TC = TFC + TVC**; **AC = AFC + AVC**. Gold rule: **MC ALWAYS cuts AVC and AC strictly at their minimum points**!",
+     "who": "curve"
+    },
+    {
+     "id": "lrac",
+     "start": 288.924,
+     "end": 300.572,
+     "cap": "**Policy:** Long run: all inputs vary. Falling **LRAC** = **economies of scale** to **MES**; rising **LRAC** = **diseconomies of scale** (bureaucracy) — distinct from SR diminishing returns!",
+     "who": "macro"
+    },
+    {
+     "id": "rev",
+     "start": 300.852,
+     "end": 314.889,
+     "cap": "**Elastic:** **TR = P × Q**, **AR = P**. **Price takers**: horizontal **P = D = AR = MR**. **Price makers**: linear **P = a − bQ** gives **MR = a − 2bQ** (twice as steep)!",
+     "who": "elast"
+    },
+    {
+     "id": "profit",
+     "start": 315.169,
+     "end": 325.303,
+     "cap": "**Ms Menon:** Profit peaks at **MC = MR**. **P > AC** = **abnormal profit**; **P = AC** = **normal profit** (covers **opportunity cost**); **P < AC** = **economic loss**.",
+     "who": "ms_menon"
+    },
+    {
+     "id": "shutdown",
+     "start": 325.583,
+     "end": 336.057,
+     "cap": "**Curve:** **Shut-down rule:** Shut down in SR only if **P < AVC**! If **AVC ≤ P < AC**, **stay open** in SR to offset fixed costs, then exit in LR!",
+     "who": "curve"
+    },
+    {
+     "id": "wheat",
+     "start": 336.337,
+     "end": 348.156,
+     "cap": "**Elastic:** **Wheat farm [HL]:** **Q = 200**, **P = $18**, **TFC = $1,400**, **TVC = $3,000** → **AVC = $15**, **AC = $22**. Operating loses **−$800**, beating shut-down (**−$1,400**) by **$600**!",
+     "who": "elast"
+    },
+    {
+     "id": "alt",
+     "start": 348.436,
+     "end": 359.764,
+     "cap": "**Devon:** Alternative goals: **revenue max (MR = 0)**, **sales max (AR = AC)**, **Herbert Simon's satisficing**, or **CSR**!",
+     "who": "devon"
+    }
+   ]
+  },
+  {
+   "id": "monopoly",
+   "title": "2.11 Perfect comp. vs monopoly [HL]",
+   "short": "2.11 PC vs Monopoly",
+   "card": true,
+   "start": 360.664,
+   "end": 455.969,
+   "lines": [
+    {
+     "id": "pc",
+     "start": 362.464,
+     "end": 372.256,
+     "cap": "**Ms Menon:** **HL Perfect Competition:** Many firms, identical goods, zero barriers → **price takers**. Entry wipes out SR profit; exit ends losses — locking LR **normal profit**!",
+     "who": "ms_menon"
+    },
+    {
+     "id": "pceff",
+     "start": 372.536,
+     "end": 382.648,
+     "cap": "**Curve:** Long-run PC hits **P = MR = MC = min AC** — BOTH **allocative (P = MC)** and **productive efficiency (min AC)** at once!",
+     "who": "curve"
+    },
+    {
+     "id": "mondef",
+     "start": 382.928,
+     "end": 392.763,
+     "cap": "**Ms Menon:** **HL Monopoly:** Single firm behind high **barriers**. **Cross, Up, Down, Box**: **Cross** **MC = MR** (**Qₘ**), **Up** to **D = AR** (**Pₘ**), **Down** to **AC** (**Cₘ**), shade **Box**!",
+     "who": "ms_menon"
+    },
+    {
+     "id": "mondwl",
+     "start": 393.043,
+     "end": 404.755,
+     "cap": "**Curve:** Monopoly restricts output (**Qₘ < Qₚc**) and sets **Pₘ > MC**, keeping **LR abnormal profit**, failing BOTH efficiencies (plus **X-inefficiency**), and creating **DWL**!",
+     "who": "curve"
+    },
+    {
+     "id": "biotech",
+     "start": 405.035,
+     "end": 421.653,
+     "cap": "**Elastic:** **Biotech [HL]:** **P = 120 − 2Q**, **MC = $20**, **TFC = $400**. **MC = MR** → **Qₘ = 25**; up to D → **Pₘ = $70**! **TR = $1,750**, **TC = $900** (**AC = $36**) → **Profit = $850**!",
+     "who": "elast"
+    },
+    {
+     "id": "biodwl",
+     "start": 421.933,
+     "end": 432.856,
+     "cap": "**Elastic:** Competitive **P = MC** gives **Qₚc = 50**, **Pₚc = $20** → **DWL = ½ × ($70 − $20) × (50 − 25) = $625**!",
+     "who": "elast"
+    },
+    {
+     "id": "natural",
+     "start": 433.136,
+     "end": 445.851,
+     "cap": "**Policy:** **Natural monopoly** (**SP Group / EMA**, UK **Ofgem**): falling **LRAC** puts **MC < AC**. **P = MC** causes permanent losses (needs subsidy), so regulators often set **P = AC**!",
+     "who": "macro"
+    },
+    {
+     "id": "schump",
+     "start": 446.131,
+     "end": 455.069,
+     "cap": "**Devon:** Plus **Schumpeter's dynamic efficiency**: abnormal profits can fund risky long-run **R&D** in pharmaceuticals or semiconductor chips!",
+     "who": "devon"
+    }
+   ]
+  },
+  {
+   "id": "oligop",
+   "title": "2.11 Monopolistic & oligopoly [HL]",
+   "short": "2.11 Mono & Oligop",
+   "card": true,
+   "start": 455.969,
+   "end": 552.085,
+   "lines": [
+    {
+     "id": "moncomp",
+     "start": 457.769,
+     "end": 467.519,
+     "cap": "**Ms Menon:** **HL Monopolistic Competition** (cafés, salons): many firms, **low barriers**, and **product differentiation** drive elastic **D = AR** and **non-price competition**.",
+     "who": "ms_menon"
+    },
+    {
+     "id": "mclr",
+     "start": 467.799,
+     "end": 479.063,
+     "cap": "**Curve:** Entry shifts demand **left** until **D = AR** touches the **downward** flank of **AC** above **MC = MR** → LR **normal profit** and **excess capacity**, traded for **variety**!",
+     "who": "curve"
+    },
+    {
+     "id": "oligdef",
+     "start": 479.343,
+     "end": 490.201,
+     "cap": "**Ms Menon:** **HL Oligopoly** (Boeing/Airbus, supermarkets): **few large firms**, **high barriers**, and **mutual interdependence**. **CRₙ > 60%** signals strong oligopoly!",
+     "who": "ms_menon"
+    },
+    {
+     "id": "crmath",
+     "start": 490.481,
+     "end": 503.751,
+     "cap": "**Elastic:** **Supermarket CR₄ [HL]:** Top five shares **30%, 22%, 16%, 12%, 7%** → **CR₄ = 80%**. Firms 4 & 5 merge (**19%**) → post-merger **CR₄ = 87%**!",
+     "who": "elast"
+    },
+    {
+     "id": "collude",
+     "start": 504.031,
+     "end": 514.505,
+     "cap": "**Policy:** **Collusive oligopoly**: **overt cartels** (**OPEC+**) fix quotas; **tacit collusion** uses **price leadership**. **Non-collusive** rivals fear **price wars**, causing **price rigidity**.",
+     "who": "macro"
+    },
+    {
+     "id": "game",
+     "start": 514.785,
+     "end": 527.116,
+     "cap": "**Curve:** **Prisoner's Dilemma!** SkyJet & PacificAir pick **High** or **Discount**. Payoffs (**$m**): **(90, 90)**, **(40, 115)**, **(115, 40)**, **(55, 55)**.",
+     "who": "curve"
+    },
+    {
+     "id": "nash",
+     "start": 527.396,
+     "end": 540.409,
+     "cap": "**Elastic:** **115 > 90** and **55 > 40** make **Discount** strictly **dominant** → unique **Nash equilibrium ($55m, $55m)**, losing **$70m** vs collusion! Only **tit-for-tat** curbs cheating!",
+     "who": "elast"
+    },
+    {
+     "id": "reg",
+     "start": 540.689,
+     "end": 551.185,
+     "cap": "**Policy:** Regulators — **CCCS**, **CMA**, **EU Commission**, **FTC** — use cartel **fines**, **leniency whistleblowers**, **merger blocks**, and **RPI − X** caps.",
+     "who": "macro"
+    }
+   ]
+  },
+  {
+   "id": "equity",
+   "title": "2.12 Markets & equity [HL]",
+   "short": "2.12 Equity [HL]",
+   "card": true,
+   "start": 552.085,
+   "end": 610.308,
+   "lines": [
+    {
+     "id": "eqdef",
+     "start": 553.885,
+     "end": 563.165,
+     "cap": "**Ms Menon:** **HL (2.12):** Even efficient free markets **cannot guarantee equity**! **Equality** is **positive** (identical shares); **Equity** is **normative** (**fairness**).",
+     "who": "ms_menon"
+    },
+    {
+     "id": "endow",
+     "start": 563.445,
+     "end": 571.552,
+     "cap": "**Policy:** Failure 1: **Unequal initial factor endowments** — unequal wealth, land, inheritance, and human capital compound across generations.",
+     "who": "macro"
+    },
+    {
+     "id": "votes",
+     "start": 571.832,
+     "end": 581.709,
+     "cap": "**Curve:** Failure 2: **Effective demand (\"dollar votes\")** — markets serve only buyers willing **and able** to pay, excluding poorer families from healthcare and schooling.",
+     "who": "curve"
+    },
+    {
+     "id": "power",
+     "start": 581.989,
+     "end": 590.672,
+     "cap": "**Elastic:** Failure 3: **Market power** — monopolies set **P > MC**, transferring surplus regressively from ordinary buyers to wealthier shareholders.",
+     "who": "elast"
+    },
+    {
+     "id": "tradeoff",
+     "start": 590.952,
+     "end": 599.037,
+     "cap": "**Policy:** **Progressive taxes**, **transfers**, **merit subsidies**, **minimum wages**, and **antitrust** promote equity — balanced against **efficiency trade-offs**!",
+     "who": "macro"
+    },
+    {
+     "id": "paper1",
+     "start": 599.317,
+     "end": 609.408,
+     "cap": "**Ms Menon:** **Paper 1 Part (b):** Define **equity vs equality**, draw labelled diagrams, compare TWO policies via **PED**, **budget**, **stakeholders**, and **real-world examples**!",
+     "who": "ms_menon"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 610.308,
+   "end": 678.947,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 612.108,
+     "end": 616.119,
+     "cap": "**Ms Menon:** Four Unit 2B memory hooks and six IB examiner traps.",
+     "who": "ms_menon"
+    },
+    {
+     "id": "hooks",
+     "start": 616.399,
+     "end": 622.777,
+     "cap": "**Devon:** **Arrowhead Points to Q∗**! **RE-Check**! **Cross, Up, Down, Box**! And **AB-MA · SI-SU**!",
+     "who": "devon"
+    },
+    {
+     "id": "t1",
+     "start": 623.057,
+     "end": 631.612,
+     "cap": "**Curve:** Trap 1 (SL): labelling externality axes \"Price\" or aiming DWL at **Qₘ**! Label **Price, Costs & Benefits ($)** and point at **Q∗**!",
+     "who": "curve"
+    },
+    {
+     "id": "t2",
+     "start": 631.892,
+     "end": 639.871,
+     "cap": "**Elastic:** Trap 2 (SL): calling hospitals **public goods**, or cutting pollution to zero! They're **merit goods**, and **Q∗** stays positive!",
+     "who": "elast"
+    },
+    {
+     "id": "t3",
+     "start": 640.151,
+     "end": 649.687,
+     "cap": "**Ms Menon:** Trap 3 [HL]: shutting down at **P < AC**, or calling **normal profit** \"$0 accounting\"! Stay open if **P ≥ AVC**; normal profit covers **opportunity cost**!",
+     "who": "ms_menon"
+    },
+    {
+     "id": "t4",
+     "start": 649.967,
+     "end": 659.332,
+     "cap": "**Curve:** Trap 4 [HL]: reading monopoly price at **MC = MR**, or missing **min AC**! Go **up** to **D = AR** for **Pₘ**, and cut **min AC**!",
+     "who": "curve"
+    },
+    {
+     "id": "t5",
+     "start": 659.612,
+     "end": 669.063,
+     "cap": "**Elastic:** Trap 5 [HL]: LR monopolistic tangency at **min AC**, or mixing **diminishing returns** with **diseconomies**! Touch the **downward** flank of **AC**!",
+     "who": "elast"
+    },
+    {
+     "id": "t6",
+     "start": 669.343,
+     "end": 678.047,
+     "cap": "**Policy:** Trap 6 [HL]: thinking **Nash** maxes joint profit, or skipping **examples**! Cite **Singapore Carbon Tax**, **EU ETS**, **Ostrom**, or **OPEC+**!",
+     "who": "macro"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 678.947,
+   "end": 822.259,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 680.747,
+     "end": 685.888,
+     "cap": "**Devon:** Five rapid Unit 2B questions! Call out each answer before the timer closes.",
+     "who": "devon"
+    },
+    {
+     "id": "q1",
+     "start": 686.168,
+     "end": 696.429,
+     "cap": "**Curve:** Q1 (SL): **MPB = 100 − Q**, **MPC = 20 + Q**, external cost **$30** (**MSC = 50 + Q**). Find **Qₘ**, **Q∗**, and **DWL**!",
+     "who": "curve"
+    },
+    {
+     "id": "a1",
+     "start": 700.709,
+     "end": 708.624,
+     "cap": "**Curve:** **Qₘ = 40**; **Q∗ = 25**. **DWL = ½ × 15 × $30 = $225**, pointing **left** to **Q∗**!",
+     "who": "curve"
+    },
+    {
+     "id": "q2",
+     "start": 708.904,
+     "end": 714.749,
+     "cap": "**Elastic:** Q2 (SL): Classify **ocean tuna** and **street lights** with **RE-Check** — and name each failure!",
+     "who": "elast"
+    },
+    {
+     "id": "a2",
+     "start": 719.029,
+     "end": 726.304,
+     "cap": "**Elastic:** **Tuna**: rivalrous, non-excludable → **CPR** (**Tragedy of the Commons**). **Street lights**: non-rivalrous, non-excludable → **Public Good** (**missing market**)!",
+     "who": "elast"
+    },
+    {
+     "id": "q3",
+     "start": 726.584,
+     "end": 734.797,
+     "cap": "**Ms Menon:** Q3 [HL]: At **Q = 100**, **P = $12**, **TFC = $800**, **TVC = $1,500**. Stay open or shut down — and optimal loss?",
+     "who": "ms_menon"
+    },
+    {
+     "id": "a3",
+     "start": 739.077,
+     "end": 746.523,
+     "cap": "**Ms Menon:** **AVC = $15 > P ($12)**. Operating loses **$1,100** vs **$800** shut down — **shut down** for **$800**!",
+     "who": "ms_menon"
+    },
+    {
+     "id": "q4",
+     "start": 746.803,
+     "end": 757.917,
+     "cap": "**Elastic:** Q4 [HL]: **P = 100 − 2Q** (**MR = 100 − 4Q**), **MC = $20**, **TFC = $300**. Find **Qₘ**, **Pₘ**, and **abnormal profit**!",
+     "who": "elast"
+    },
+    {
+     "id": "a4",
+     "start": 762.197,
+     "end": 770.709,
+     "cap": "**Devon:** **Qₘ = 20**, up to D → **Pₘ = $60**. **TR = $1,200**, **TC = $700** → **Abnormal profit = $500**!",
+     "who": "devon"
+    },
+    {
+     "id": "q5",
+     "start": 770.989,
+     "end": 782.851,
+     "cap": "**Policy:** Q5 [HL]: Contrast **adverse selection** vs **moral hazard** timing, and name the **Nash equilibrium** for **(90,90), (40,115), (115,40), (55,55)**!",
+     "who": "macro"
+    },
+    {
+     "id": "a5",
+     "start": 787.131,
+     "end": 794.725,
+     "cap": "**Policy:** **Adverse selection** = **before**; **moral hazard** = **after**! Unique **Nash equilibrium** = **(Discount, Discount) = ($55m, $55m)**!",
+     "who": "macro"
+    },
+    {
+     "id": "outro",
+     "start": 795.005,
+     "end": 803.944,
+     "cap": "**Ms Menon:** Sharp diagrams and balanced evaluation. Open **Practise** for drills, flashcards, and AI-marked IB Paper 1, 2, and HL Paper 3 questions!",
+     "who": "ms_menon"
+    },
+    {
+     "id": "sting1",
+     "start": 804.224,
+     "end": 814.123,
+     "cap": "**Curve:** Five out of five, Devon! Every welfare triangle aimed at **Q∗**, hospitals back in merit goods, and monopoly price lifted to **D = AR**!",
+     "who": "curve"
+    },
+    {
+     "id": "sting2",
+     "start": 814.403,
+     "end": 821.059,
+     "cap": "**Devon:** Awesome — now can I free-ride on your study notes? Just kidding, Ms Menon — see you in Unit 3: Macroeconomics!",
+     "who": "devon"
+    }
+   ]
+  }
+ ],
+ "total": 822.259
+}

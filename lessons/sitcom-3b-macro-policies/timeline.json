@@ -1,0 +1,622 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Pushing on a String",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 62.244,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 8.557,
+     "cap": "IB Econ Room E1, Singapore. Unit 3B: **Demand-Side & Supply-Side Policies** — SL plus HL.",
+     "who": "narr"
+    },
+    {
+     "id": "devon1",
+     "start": 8.837,
+     "end": 18.779,
+     "cap": "**Devon:** Easy 7, Ms Menon! The central bank cuts income tax, trimming a deficit shrinks debt, k is 1 over MPC, and rail shifts ONLY LRAS!",
+     "who": "devon"
+    },
+    {
+     "id": "menon1",
+     "start": 19.059,
+     "end": 24.072,
+     "cap": "**Ms Menon:** Four IB examiner traps in ten seconds, Devon — every policy lever is tangled!",
+     "who": "ms_menon"
+    },
+    {
+     "id": "macro1",
+     "start": 24.352,
+     "end": 33.44,
+     "cap": "**Policy:** **Central banks** run **monetary policy** (rates, money); **governments** run **fiscal policy** (taxes, spending)! A **deficit** is a flow; **debt** is a stock!",
+     "who": "macro"
+    },
+    {
+     "id": "elast1",
+     "start": 33.72,
+     "end": 45.261,
+     "cap": "**Elastic:** At **HL**, the Keynesian multiplier is **k = 1 ÷ (1 − MPC) = 1 ÷ (MPS + MPT + MPM)** — NEVER **1 ÷ MPC**!",
+     "who": "elast"
+    },
+    {
+     "id": "curve1",
+     "start": 45.541,
+     "end": 53.648,
+     "cap": "**Curve:** Rail shifts **AD now** before **LRAS** later — on **Average Price Level** and **Real GDP**, NEVER P and Q!",
+     "who": "curve"
+    },
+    {
+     "id": "devon2",
+     "start": 53.928,
+     "end": 57.149,
+     "cap": "**Devon:** Wait — cheap credit can fail too? Rebuild my policy desk!",
+     "who": "devon"
+    },
+    {
+     "id": "title",
+     "start": 57.429,
+     "end": 60.544,
+     "cap": "**CETERIS PANIC** — Episode 5: Pushing on a String.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "monpol",
+   "title": "3.5 Monetary policy & transmission (SL)",
+   "short": "3.5 Monetary (SL)",
+   "card": true,
+   "start": 62.244,
+   "end": 155.267,
+   "lines": [
+    {
+     "id": "cbrole",
+     "start": 64.044,
+     "end": 73.729,
+     "cap": "**Ms Menon:** **SL:** **Monetary policy** is demand-side policy by the **central bank** (**Fed**, **BoE**, **ECB**, **MAS**), steering **interest rates** and **money supply**.",
+     "who": "ms_menon"
+    },
+    {
+     "id": "indep",
+     "start": 74.009,
+     "end": 83.268,
+     "cap": "**Policy:** Central banks act as **government banker**, **lender of last resort**, and sole issuer, using **operational independence** for **2% CPI inflation targeting**.",
+     "who": "macro"
+    },
+    {
+     "id": "realrate",
+     "start": 83.548,
+     "end": 97.116,
+     "cap": "**Elastic:** **Real rate ≈ nominal − inflation.** Nominal **3.5%** as inflation jumps **2.0% → 5.5%** flips **r_real** from **+1.5%** to **−2.0%** — looser policy!",
+     "who": "elast"
+    },
+    {
+     "id": "cix",
+     "start": 97.396,
+     "end": 107.956,
+     "cap": "**Curve:** Remember **C–I–X** for rate cuts: cheaper loans and **wealth effects** boost **C↑**; lower hurdles lift **I↑**; hot-money outflows depreciate the currency, lifting **(X − M)↑**!",
+     "who": "curve"
+    },
+    {
+     "id": "adshift",
+     "start": 108.236,
+     "end": 118.177,
+     "cap": "**Curve:** That shifts **AD₁ → AD₂** on **Average Price Level** and **Real GDP**, closing a **deflationary gap** and cutting **cyclical unemployment**.",
+     "who": "curve"
+    },
+    {
+     "id": "tight",
+     "start": 118.457,
+     "end": 134.308,
+     "cap": "**Ms Menon:** **Contractionary** hikes cut **C**, **I**, and **(X − M)** via appreciation, shifting **AD left**. After **9%+ CPI** (2022), the **Fed (5.25–5.50%)** and **BoE (5.25%)** slowed inflation!",
+     "who": "ms_menon"
+    },
+    {
+     "id": "zlb",
+     "start": 134.588,
+     "end": 144.124,
+     "cap": "**Devon:** Yet zero rates in the **Eurozone** and **Bank of Japan** stalled! Why? The **zero lower bound (ZLB)** and **low confidence** — **\"pushing on a string\"**!",
+     "who": "devon"
+    },
+    {
+     "id": "moneval",
+     "start": 144.404,
+     "end": 154.367,
+     "cap": "**Policy:** **Evaluate:** Fast (4–6 week cycles), **25 bps** steps, independent, zero debt. Limits: **12–18 month lags**, **ZLB**, weak confidence, and **stagflation**!",
+     "who": "macro"
+    }
+   ]
+  },
+  {
+   "id": "monhl",
+   "title": "3.5 Money creation & tools [HL]",
+   "short": "3.5 Money [HL]",
+   "card": true,
+   "start": 155.267,
+   "end": 238.239,
+   "lines": [
+    {
+     "id": "frac",
+     "start": 157.067,
+     "end": 165.088,
+     "cap": "**Ms Menon:** **HL:** Under **fractional reserve banking**, banks keep a **minimum reserve ratio (r)** and lend the rest — **creating money whenever they grant loans**!",
+     "who": "ms_menon"
+    },
+    {
+     "id": "chain",
+     "start": 165.368,
+     "end": 180.344,
+     "cap": "**Elastic:** At **r = 10%**, **$1,000** in Bank A leaves **$100** reserve and **$900** lent to Bank B, keeping **$90** and lending **$810**! **1 ÷ r = 10** → **$10,000** deposits (**$9,000** new money)!",
+     "who": "elast"
+    },
+    {
+     "id": "omomath",
+     "start": 180.624,
+     "end": 193.232,
+     "cap": "**Elastic:** **HL Example:** Buying **$20m** of bonds at **r = 10%**: **1 ÷ 0.10 = 10 → $200m** max expansion! **Cash drain**, excess reserves, and wary borrowers shrink creation.",
+     "who": "elast"
+    },
+    {
+     "id": "mmgraph",
+     "start": 193.512,
+     "end": 203.987,
+     "cap": "**Curve:** **HL Money Market:** Axes **Interest Rate (i)** and **Quantity of Money (Q_m)**. Draw **Money Supply (M_s)** **VERTICAL** crossing downward **Money Demand (M_d)**!",
+     "who": "curve"
+    },
+    {
+     "id": "mmshift",
+     "start": 204.267,
+     "end": 213.611,
+     "cap": "**Curve:** Shifting **M_s1 → M_s2** right cuts **i₁ → i₂**. Pair Money Market beside **AD₁ → AD₂** on Paper 1 for top marks!",
+     "who": "curve"
+    },
+    {
+     "id": "tools",
+     "start": 213.891,
+     "end": 223.64,
+     "cap": "**Policy:** Three standard **HL tools**: **Open-Market Operations** (buy bonds → **M_s right, i↓**; sell → **i↑**), **reserve ratio**, and **discount/base rate**!",
+     "who": "macro"
+    },
+    {
+     "id": "qe",
+     "start": 223.92,
+     "end": 237.339,
+     "cap": "**Ms Menon:** Tool 4: **Quantitative Easing (QE)** creates **electronic reserves** to buy **long-term** bonds (bidding a **$50** coupon bond from **$1,000** at **5%** to **$1,250** at **4%**) — NOT printing cash — yet widens **wealth inequality**!",
+     "who": "ms_menon"
+    }
+   ]
+  },
+  {
+   "id": "fiscal",
+   "title": "3.6 Fiscal policy & stabilizers (SL)",
+   "short": "3.6 Fiscal (SL)",
+   "card": true,
+   "start": 238.239,
+   "end": 336.339,
+   "lines": [
+    {
+     "id": "rev",
+     "start": 240.039,
+     "end": 253.841,
+     "cap": "**Ms Menon:** **SL:** **Fiscal policy** is **government** **taxes (T)** and **spending (G)**. Revenues: **direct taxes**, **indirect taxes** (VAT, GST, excises), and **SOE sales or privatisation**.",
+     "who": "ms_menon"
+    },
+    {
+     "id": "cct",
+     "start": 254.121,
+     "end": 263.977,
+     "cap": "**Policy:** **C–C–T** spending: **Current** (salaries → **G**), **Capital** (rail, schools → **G now** + **LRAS later**), and **Transfers** (pensions, aid → excluded from **G**, boosts **C**!).",
+     "who": "macro"
+    },
+    {
+     "id": "flowstock",
+     "start": 264.257,
+     "end": 272.897,
+     "cap": "**Elastic:** **Budget Balance (T − G)** is a yearly **flow**; **National Debt** is the cumulative **stock**, judged by **Debt-to-GDP %**!",
+     "who": "elast"
+    },
+    {
+     "id": "countryx",
+     "start": 273.177,
+     "end": 289.305,
+     "cap": "**Elastic:** **Country X:** GDP **$800bn**, debt **$520bn**, tax **$260bn**, spending **$292bn**. Deficit **= −$32bn** (**4.0%** GDP). New debt **= $552bn** (**69.0%**)! Only a **surplus** cuts debt!",
+     "who": "elast"
+    },
+    {
+     "id": "autostab",
+     "start": 289.585,
+     "end": 298.183,
+     "cap": "**Ms Menon:** **Automatic stabilizers** — **progressive taxes** (\"fiscal drag\" in booms) and **unemployment benefits** — cushion **AD** with **zero legislative delay**!",
+     "who": "ms_menon"
+    },
+    {
+     "id": "discret",
+     "start": 298.463,
+     "end": 312.009,
+     "cap": "**Curve:** **Discretionary expansionary** policy (**G↑, T↓**) shifts **AD₁ → AD₂**, closing a **deflationary gap** (**Y₁ → Y₂**, mild **PL₁ → PL₂**) on **Keynesian AS**. **Contractionary** cools booms!",
+     "who": "curve"
+    },
+    {
+     "id": "compose",
+     "start": 312.289,
+     "end": 325.068,
+     "cap": "**Policy:** **$10bn** **transfers** hit high-MPC families fast; **$10bn** **rail** takes **2–5 years** yet lifts **LRAS**! In **2020**, **$2.2tn US CARES** and **UK Furlough** acted at **ZLB**.",
+     "who": "macro"
+    },
+    {
+     "id": "fisceval",
+     "start": 325.348,
+     "end": 335.439,
+     "cap": "**Devon:** Fiscal stimulus shines at **ZLB** and aids **equity**, yet faces **legislative lags**, **political bias**, **debt-servicing costs**, saved tax cuts, and **stagflation**!",
+     "who": "devon"
+    }
+   ]
+  },
+  {
+   "id": "mult",
+   "title": "3.6 Multiplier & crowding out [HL]",
+   "short": "3.6 Multiplier [HL]",
+   "card": true,
+   "start": 336.339,
+   "end": 447.644,
+   "lines": [
+    {
+     "id": "stm",
+     "start": 338.139,
+     "end": 351.707,
+     "cap": "**Ms Menon:** **HL:** Extra income splits four ways: **MPC + MPS + MPT + MPM = 1**. **S–T–M (\"Stop The Multiplier!\")**: **Savings**, **Taxes**, **iMports** give **MPW = 1 − MPC**!",
+     "who": "ms_menon"
+    },
+    {
+     "id": "cascade",
+     "start": 351.987,
+     "end": 364.701,
+     "cap": "**Elastic:** Inject **ΔG = +$10bn** with **MPS 0.10**, **MPT 0.20**, **MPM 0.10** (**MPW = 0.40, MPC = 0.60**): Rounds add **$10.0bn**, **$6.0bn**, **$3.6bn**, **$2.16bn**!",
+     "who": "elast"
+    },
+    {
+     "id": "formula",
+     "start": 364.981,
+     "end": 377.781,
+     "cap": "**Elastic:** That sums to **k = 1 ÷ 0.40 = 2.5 → ΔReal GDP = $25.0bn**, stopping once leakages equal **$10bn**! NEVER write **1 ÷ MPC**!",
+     "who": "elast"
+    },
+    {
+     "id": "countryz",
+     "start": 378.061,
+     "end": 396.6,
+     "cap": "**Curve:** **Country Z [HL]:** **0.15 + 0.25 + 0.10 = 0.50 → k = 2**. **$18bn** investment yields **$36bn** GDP! Open economies (**Singapore, Ireland**) have high **MPM**, shrinking **k**.",
+     "who": "curve"
+    },
+    {
+     "id": "countryw",
+     "start": 396.88,
+     "end": 411.557,
+     "cap": "**Elastic:** **Country W [HL]:** **$480bn** vs **$560bn** leaves **$80bn**. **MPC = 0.75 → k = 4 → ΔG = $20bn**! Spending **$80bn** overshoots by **$240bn**!",
+     "who": "elast"
+    },
+    {
+     "id": "aslimit",
+     "start": 411.837,
+     "end": 421.907,
+     "cap": "**Ms Menon:** **Caveat:** Full **k × ΔG** works ONLY on horizontal spare-capacity **Keynesian AS**! Upward AS erodes real gains; at **Y_fe**, real **k ≈ 0**!",
+     "who": "ms_menon"
+    },
+    {
+     "id": "crowdout",
+     "start": 422.187,
+     "end": 433.685,
+     "cap": "**Curve:** **Crowding out [HL]:** Deficit borrowing lifts **loanable funds** demand → **i₁ → i₂** → private **I↓** and **C↓** pull **AD₁ → AD₂** back to **AD₃**!",
+     "who": "curve"
+    },
+    {
+     "id": "regimes",
+     "start": 433.965,
+     "end": 446.744,
+     "cap": "**Policy:** Near **Y_fe** (**Monetarist**), crowding out is severe — like **Sept 2022 UK Mini-Budget** (**£45bn** tax cuts spiking gilt yields). In a **Keynesian slump**, stimulus can **\"crowd in\"** investment!",
+     "who": "macro"
+    }
+   ]
+  },
+  {
+   "id": "supply",
+   "title": "3.7 Supply-side policies (SL)",
+   "short": "3.7 Supply-Side",
+   "card": true,
+   "start": 447.644,
+   "end": 541.072,
+   "lines": [
+    {
+     "id": "lras",
+     "start": 449.444,
+     "end": 460.324,
+     "cap": "**Ms Menon:** **SL:** **Supply-side policies** expand factor **quantity, quality, and efficiency** — shifting **LRAS₁ → LRAS₂** for **non-inflationary growth (Y_p1 → Y_p2, PL₁ → PL₂)** and lower **NRU**!",
+     "who": "ms_menon"
+    },
+    {
+     "id": "mktcomp",
+     "start": 460.604,
+     "end": 471.121,
+     "cap": "**Policy:** **Market-based** Pillar 1 — **Competition**: **deregulation**, **privatisation** (caution: unregulated **natural monopolies**!), **trade liberalisation**, and **anti-monopoly rules**.",
+     "who": "macro"
+    },
+    {
+     "id": "mktlab",
+     "start": 471.401,
+     "end": 485.289,
+     "cap": "**Elastic:** Pillars 2 & 3 — **Labour reforms** (weaker unions, lower benefits and minimum wages) and **direct tax cuts**. **Germany's Hartz reforms** cut joblessness **~11% → under 4%**, widening inequality!",
+     "who": "elast"
+    },
+    {
+     "id": "htii",
+     "start": 485.569,
+     "end": 497.303,
+     "cap": "**Ms Menon:** **Interventionist** policies use **H–T–I–I**: **Human capital** (education, STEM, healthcare), **Tech** (R&D grants), **Infrastructure** (rail, ports, grids), and **Industrial** SME support!",
+     "who": "ms_menon"
+    },
+    {
+     "id": "sgcase",
+     "start": 497.583,
+     "end": 505.177,
+     "cap": "**Devon:** Like **Singapore's SkillsFuture**, STEM funding, and **Tuas Mega Port** — cutting **structural unemployment** despite an ageing workforce!",
+     "who": "devon"
+    },
+    {
+     "id": "classify",
+     "start": 505.457,
+     "end": 516.017,
+     "cap": "**Policy:** **Classify:** AI/STEM training and clean-energy R&D are **interventionist**; airline privatisation and a **25% → 18%** corporate tax cut are **market-based**!",
+     "who": "macro"
+    },
+    {
+     "id": "dual",
+     "start": 516.297,
+     "end": 525.513,
+     "cap": "**Curve:** **Dual Effect!** Building (**G↑**) and tax cuts (**C↑, I↑**) shift **AD right immediately** long before **LRAS** finishes shifting!",
+     "who": "curve"
+    },
+    {
+     "id": "portmath",
+     "start": 525.793,
+     "end": 540.172,
+     "cap": "**Elastic:** **Worked Example:** Modern ports and STEM lift **Y_p** **$500bn → $540bn**: **+8%**! Building boosts **AD** first (temp. inflation), then completion shifts **LRAS** right **8%**!",
+     "who": "elast"
+    }
+   ]
+  },
+  {
+   "id": "eval",
+   "title": "Policy evaluation & Paper 1 synthesis",
+   "short": "Policy Synthesis",
+   "card": true,
+   "start": 541.072,
+   "end": 602.793,
+   "lines": [
+    {
+     "id": "clash",
+     "start": 542.872,
+     "end": 551.875,
+     "cap": "**Ms Menon:** For **15-mark Paper 1** supply-side essays, hit **four clashes**: **fiscal cost**, **5–15 year lags**, **equity (Gini)**, and **market vs government failure**!",
+     "who": "ms_menon"
+    },
+    {
+     "id": "tradeoffs",
+     "start": 552.155,
+     "end": 562.651,
+     "cap": "**Policy:** Market-based saves cash yet risks **higher Gini**, pollution, and **zero slump boost**. Interventionist is **pro-equity** and lifts **AD** now, yet strains budgets and risks **\"picking losers\"**!",
+     "who": "macro"
+    },
+    {
+     "id": "stag",
+     "start": 562.931,
+     "end": 572.083,
+     "cap": "**Curve:** Against **cost-push stagflation**, tight demand cuts inflation ONLY by deepening recession — **supply-side reforms** lower costs structurally!",
+     "who": "curve"
+    },
+    {
+     "id": "matrix",
+     "start": 572.363,
+     "end": 582.731,
+     "cap": "**Policy:** **Deep slump / ZLB:** pair **fiscal (G↑)**, **automatic stabilizers**, and **QE** — market-based supply-side fails on flat Keynesian AS! **Boom:** fast **monetary hikes**!",
+     "who": "macro"
+    },
+    {
+     "id": "hybrid",
+     "start": 583.011,
+     "end": 593.656,
+     "cap": "**Devon:** Real countries combine tools! **Denmark's \"flexicurity\"** pairs flexible hiring with benefits and retraining; **Singapore** pairs **MAS S$NEER** with **SkillsFuture**!",
+     "who": "devon"
+    },
+    {
+     "id": "rubric",
+     "start": 593.936,
+     "end": 601.893,
+     "cap": "**Ms Menon:** **Paper 1 Top Band:** Crisp definitions, paired diagrams, **SR vs LR**, **lags**, **confidence**, **equity**, and named **real-world cases**!",
+     "who": "ms_menon"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 602.793,
+   "end": 686.024,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 604.593,
+     "end": 609.201,
+     "cap": "**Ms Menon:** Four Unit 3B memory hooks and six IB examiner traps — lock these in.",
+     "who": "ms_menon"
+    },
+    {
+     "id": "hooks",
+     "start": 609.481,
+     "end": 621.279,
+     "cap": "**Devon:** **C–I–X** (monetary)! **C–C–T** (Current, Capital, Transfers)! **S–T–M** (Stop The Multiplier)! **H–T–I–I** (Human capital, Tech, Infrastructure, Industrial)!",
+     "who": "devon"
+    },
+    {
+     "id": "t1",
+     "start": 621.559,
+     "end": 634.721,
+     "cap": "**Curve:** Trap 1 (SL): labelling AD/AS **P** and **Q**, or letting the **central bank** cut tax! Label **Average Price Level** & **Real GDP** — central bank = monetary, government = fiscal!",
+     "who": "curve"
+    },
+    {
+     "id": "t2",
+     "start": 635.001,
+     "end": 645.092,
+     "cap": "**Elastic:** Trap 2 [HL]: upward-sloping **M_s**, or **QE** printing cash! **M_s** is **vertical**; **QE** creates electronic reserves to buy long-term bonds!",
+     "who": "elast"
+    },
+    {
+     "id": "t3",
+     "start": 645.372,
+     "end": 652.156,
+     "cap": "**Ms Menon:** Trap 3 (SL): equating **deficit** with **debt**, or putting **transfers** in **G**! Deficit is a **flow**; debt is a **stock**; transfers boost **C**!",
+     "who": "ms_menon"
+    },
+    {
+     "id": "t4",
+     "start": 652.436,
+     "end": 664.468,
+     "cap": "**Elastic:** Trap 4 [HL]: writing **k = 1 ÷ MPC**, dropping **MPT** or **MPM**, or full **k** at **Y_fe**! Sum all three leakages (**1 − MPC**) and note price erosion!",
+     "who": "elast"
+    },
+    {
+     "id": "t5",
+     "start": 664.748,
+     "end": 675.628,
+     "cap": "**Curve:** Trap 5 (SL): saying supply-side NEVER shifts **AD**, or **privatisation** always cuts prices! Building boosts **AD** now; **natural monopolies** need regulation!",
+     "who": "curve"
+    },
+    {
+     "id": "t6",
+     "start": 675.908,
+     "end": 685.124,
+     "cap": "**Policy:** Trap 6: tight **AD** curing **stagflation** painlessly, or skipping **examples**! Cite **Fed/BoE**, **BoJ**, **UK 2022**, **Hartz**, and **SkillsFuture**!",
+     "who": "macro"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 686.024,
+   "end": 833.752,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 687.824,
+     "end": 692.923,
+     "cap": "**Devon:** Five rapid Unit 3B questions! Call out each answer before the timer closes.",
+     "who": "devon"
+    },
+    {
+     "id": "q1",
+     "start": 693.203,
+     "end": 701.011,
+     "cap": "**Elastic:** Q1 (SL): Nominal **4.5%**, CPI **6.0%**. Find the **real rate** and the **three AD channels**!",
+     "who": "elast"
+    },
+    {
+     "id": "a1",
+     "start": 705.291,
+     "end": 713.547,
+     "cap": "**Elastic:** **4.5% − 6.0% = −1.5%**! **C–I–X**: **Consumption**, **Investment**, and **Net Exports (X − M)**!",
+     "who": "elast"
+    },
+    {
+     "id": "q2",
+     "start": 713.827,
+     "end": 723.299,
+     "cap": "**Ms Menon:** Q2 [HL]: **$15m** reserve injection at **r = 20% (0.20)** (full lending, no cash drain). Find max money-supply growth!",
+     "who": "ms_menon"
+    },
+    {
+     "id": "a2",
+     "start": 727.579,
+     "end": 734.875,
+     "cap": "**Ms Menon:** **1 ÷ 0.20 = 5 → $15m × 5 = $75 million**!",
+     "who": "ms_menon"
+    },
+    {
+     "id": "q3",
+     "start": 735.155,
+     "end": 745.032,
+     "cap": "**Policy:** Q3 (SL): Tax **$420bn**, spending **$465bn**, GDP **$900bn**. Find **deficit % of GDP** — and does cutting a deficit shrink debt?",
+     "who": "macro"
+    },
+    {
+     "id": "a3",
+     "start": 749.312,
+     "end": 754.987,
+     "cap": "**Policy:** **$45bn ÷ $900bn = 5%**! And **NO** — only a **budget surplus** shrinks debt!",
+     "who": "macro"
+    },
+    {
+     "id": "q4",
+     "start": 755.267,
+     "end": 768.792,
+     "cap": "**Curve:** Q4 [HL]: **$60bn** deflationary gap; **MPS 0.15**, **MPT 0.10**, **MPM 0.15**. Find **k** and required **ΔG**!",
+     "who": "curve"
+    },
+    {
+     "id": "a4",
+     "start": 773.072,
+     "end": 782.075,
+     "cap": "**Devon:** **MPW = 0.40 → k = 2.5 → ΔG = $60bn ÷ 2.5 = $24bn**!",
+     "who": "devon"
+    },
+    {
+     "id": "q5",
+     "start": 782.355,
+     "end": 792.04,
+     "cap": "**Policy:** Q5 (SL): Potential GDP rises **$600bn → $654bn**. Find **% growth**, and classify removing telecom licensing red tape!",
+     "who": "macro"
+    },
+    {
+     "id": "a5",
+     "start": 796.32,
+     "end": 802.507,
+     "cap": "**Policy:** **54 ÷ 600 = 9%**! Cutting telecom red tape is **market-based deregulation**!",
+     "who": "macro"
+    },
+    {
+     "id": "outro",
+     "start": 802.787,
+     "end": 810.957,
+     "cap": "**Ms Menon:** Sharp links and balanced evaluation. Open **Practise** for drills, flashcards, and AI-marked IB Paper 1, 2, and HL Paper 3 questions!",
+     "who": "ms_menon"
+    },
+    {
+     "id": "sting1",
+     "start": 811.237,
+     "end": 823.717,
+     "cap": "**Curve:** Five out of five, Devon! Vertical **M_s**, **Average Price Level** vs **Real GDP**, **k = 1 ÷ (1 − MPC)**, and dual **AD–LRAS** shifts locked in!",
+     "who": "curve"
+    },
+    {
+     "id": "sting2",
+     "start": 823.997,
+     "end": 832.552,
+     "cap": "**Devon:** Now to boost my study multiplier by cutting my marginal propensity to procrastinate — see you in Unit 4: The Global Economy!",
+     "who": "devon"
+    }
+   ]
+  }
+ ],
+ "total": 833.752
+}

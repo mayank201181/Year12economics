@@ -1,0 +1,573 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "No Economy Is an Island",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 71.588,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 8.024,
+     "cap": "IB Econ Room E1, Singapore. **Unit 4B: Exchange Rates, Balance of Payments & Economic Development** (SL & HL).",
+     "who": "narr"
+    },
+    {
+     "id": "devon1",
+     "start": 8.304,
+     "end": 21.083,
+     "cap": "**Devon:** Grade my paper, Ms Menon! Floating SGD devalued on P-and-Q axes, a US deficit unbalanced its BoP, remittances went to Finance, and higher GII rocks!",
+     "who": "devon"
+    },
+    {
+     "id": "menon1",
+     "start": 21.363,
+     "end": 26.141,
+     "cap": "**Ms Menon:** Four Unit 4B examiner traps in nine seconds, Devon — your marks just crashed.",
+     "who": "ms_menon"
+    },
+    {
+     "id": "curve1",
+     "start": 26.421,
+     "end": 39.115,
+     "cap": "**Curve:** NEVER label forex axes **P** and **Q**! Label **USD per SGD** vs **Quantity of SGD** — floating currencies **depreciate**; ONLY fixed pegs **devalue**!",
+     "who": "curve"
+    },
+    {
+     "id": "elast1",
+     "start": 39.395,
+     "end": 48.845,
+     "cap": "**Elastic:** Overall **BoP ALWAYS sums to zero** (**CA + KA + FA = 0**)! **Remittances** sit in **Secondary Income**, and for **GII** and **MPI**, **LOWER** is better!",
+     "who": "elast"
+    },
+    {
+     "id": "macro1",
+     "start": 49.125,
+     "end": 59.963,
+     "cap": "**Policy:** No economy is an island — Singapore trades **3× GDP**! Today: **4.5** forex, **4.6** BoP & **[HL] J-curve**, **4.7–4.9** indicators & traps, **4.10** strategies.",
+     "who": "macro"
+    },
+    {
+     "id": "devon2",
+     "start": 60.243,
+     "end": 65.619,
+     "cap": "**Devon:** Hold the camera — relabelling USD per SGD before Paper 2!",
+     "who": "devon"
+    },
+    {
+     "id": "title",
+     "start": 65.899,
+     "end": 69.888,
+     "cap": "**CETERIS PANIC** — Episode 7: No Economy Is an Island.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "forex",
+   "title": "4.5 Floating, fixed & managed rates",
+   "short": "4.5 Exchange Rates",
+   "card": true,
+   "start": 71.588,
+   "end": 169.557,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 73.388,
+     "end": 88.215,
+     "cap": "**Ms Menon:** An **exchange rate** prices one currency in another (**1 SGD = 0.75 USD**). As the Yen slid **110 → 150+ JPY/USD**, a stronger SGD curbed imported inflation yet squeezed microchip exporters!",
+     "who": "ms_menon"
+    },
+    {
+     "id": "floating",
+     "start": 88.495,
+     "end": 99.055,
+     "cap": "**Curve:** In a **floating** regime, pure market **D** and **S** set the rate. **D₁ → D₂** lifts **e₁ → e₂** (**appreciation**, **0.72 → 0.76 USD**); a market fall is **depreciation**.",
+     "who": "curve"
+    },
+    {
+     "id": "tiifs",
+     "start": 99.335,
+     "end": 111.132,
+     "cap": "**Devon:** **T-I-I-F-S** shifters: **Trade** (exports shift **D right**; imports shift **Supply S right**, NOT D left!), **Inflation**, **Interest rates** (**hot money** → appreciation), **FDI/remittances**, and **Speculation**!",
+     "who": "devon"
+    },
+    {
+     "id": "conv",
+     "start": 111.412,
+     "end": 129.268,
+     "cap": "**Elastic:** **[SL]** **1 USD** falls **1.40 → 1.33 SGD**. A **SGD 2,660** laptop = **2,660 ÷ 1.33 = 2,000 USD**. USD change: **((1.33 − 1.40) ÷ 1.40) × 100 = −5%** (depreciated 5%); inverse **SGD** appreciated **5.26%**!",
+     "who": "elast"
+    },
+    {
+     "id": "fixed",
+     "start": 129.548,
+     "end": 144.204,
+     "cap": "**Curve:** Fixed pegs (**7.80 HKD = 1 USD**) use **revaluation/devaluation**. If Country Z's **2.00** Zeta peg drops to **1.80**, buy Zetas with **finite reserves** or **hike rates**!",
+     "who": "curve"
+    },
+    {
+     "id": "managed",
+     "start": 144.484,
+     "end": 156.196,
+     "cap": "**Policy:** Under a **managed float**, Singapore's **MAS** guides the **S$NEER** basket inside a policy band — adjusting **slope, width, and centre**, tightening **5 times** (2021–2022) to curb imported inflation!",
+     "who": "macro"
+    },
+    {
+     "id": "macrofx",
+     "start": 156.476,
+     "end": 168.657,
+     "cap": "**Ms Menon:** **Appreciation** cuts imported inflation and **USD debt** yet slows AD and export jobs; **depreciation** reverses both! **Floating** keeps **monetary autonomy**; **fixed** cuts risk yet sacrifices rate independence.",
+     "who": "ms_menon"
+    }
+   ]
+  },
+  {
+   "id": "bop",
+   "title": "4.6 Balance of Payments & deficits",
+   "short": "4.6 Balance of Pay.",
+   "card": true,
+   "start": 169.557,
+   "end": 265.991,
+   "lines": [
+    {
+     "id": "accounts",
+     "start": 171.357,
+     "end": 184.712,
+     "cap": "**Ms Menon:** **BoP** logs **credits (+)** IN & **debits (−)** OUT: **Current (G-S-P-S)** — Goods, Services, Primary (profits) & Secondary (**remittances**) — plus **Capital** & **Financial (FDI, Portfolio, Reserves)**.",
+     "who": "ms_menon"
+    },
+    {
+     "id": "zero",
+     "start": 184.992,
+     "end": 197.621,
+     "cap": "**Curve:** Double-entry locks **CA + KA + FA + Net Errors & Omissions = 0**! Under floating rates, a **>$700 bn** US Current Account deficit MUST match an equal **Capital + Financial surplus**!",
+     "who": "curve"
+    },
+    {
+     "id": "worked",
+     "start": 197.901,
+     "end": 216.739,
+     "cap": "**Elastic:** **[SL] Country K ($bn):** Goods **−55**, Services **+23**, Primary **−18**, Secondary **+12** → **CA = −$38 bn**. With **KA = +$3 bn**, **FA = +$35 bn**. Since **FDI (+22) + Portfolio (+19) = +41**, **Reserves = −$6 bn** (a debit!).",
+     "who": "elast"
+    },
+    {
+     "id": "imbal",
+     "start": 217.019,
+     "end": 230.608,
+     "cap": "**Policy:** Persistent **CA deficits** risk debt, Primary Income drain, and **hot-money sudden stops** — unless modest and funded by productive **FDI**! Persistent **surpluses** curb consumption, appreciate currencies, and spark **retaliation**.",
+     "who": "macro"
+    },
+    {
+     "id": "switch",
+     "start": 230.888,
+     "end": 242.259,
+     "cap": "**Devon:** **Expenditure-Switching** shifts demand to home goods via **depreciation** or **tariffs/quotas** — risking **imported inflation**, Marshall–Lerner failure, WTO breaches, and **retaliation**!",
+     "who": "devon"
+    },
+    {
+     "id": "reduce",
+     "start": 242.539,
+     "end": 252.693,
+     "cap": "**Ms Menon:** **Expenditure-Reducing** fiscal or monetary tightening cuts AD and **Y**, slashing imports fast when **MPM** is high — yet triggers **recession**, **unemployment**, and hot-money **appreciation**!",
+     "who": "ms_menon"
+    },
+    {
+     "id": "supply",
+     "start": 252.973,
+     "end": 265.091,
+     "cap": "**Policy:** **Supply-Side Policies** (schooling, infrastructure, R&D, deregulation) lower costs and shift **LRAS right**: best long-run cure without recession, despite **long lags** and **fiscal cost**!",
+     "who": "macro"
+    }
+   ]
+  },
+  {
+   "id": "jcurve",
+   "title": "4.6 [HL] Marshall–Lerner & J-Curve",
+   "short": "4.6 J-Curve [HL]",
+   "card": true,
+   "start": 265.991,
+   "end": 350.069,
+   "lines": [
+    {
+     "id": "puzzle",
+     "start": 267.791,
+     "end": 276.708,
+     "cap": "**Devon:** **[HL]** If depreciation makes exports cheaper and imports pricier, why do trade deficits often get **WORSE** for six to twelve months first?",
+     "who": "devon"
+    },
+    {
+     "id": "mlcond",
+     "start": 276.988,
+     "end": 293.287,
+     "cap": "**Elastic:** **[HL] Marshall–Lerner:** Depreciation improves **(X − M)** **if and only if** **|PED_X| + |PED_M| > 1** (ALWAYS take **absolute values**!). Below **1**, pricier imports (**price effect**) beat volumes, worsening the deficit!",
+     "who": "elast"
+    },
+    {
+     "id": "jdraw",
+     "start": 293.567,
+     "end": 307.135,
+     "cap": "**Curve:** **[HL] The J-Curve** plots **Current Account (X − M)** vs **Time** (**+ Surplus** above zero, **− Deficit** below). After depreciation at **t₀**, the balance **dips deeper** before climbing into surplus!",
+     "who": "curve"
+    },
+    {
+     "id": "srlr",
+     "start": 307.415,
+     "end": 319.297,
+     "cap": "**Ms Menon:** **[HL]** **Short run:** locked contracts and slow switching keep **|PED_X| + |PED_M| < 1**, spiking import bills instantly. **Long run:** contracts expire and buyers switch, lifting the sum **> 1** so volumes dominate!",
+     "who": "ms_menon"
+    },
+    {
+     "id": "workedm",
+     "start": 319.577,
+     "end": 336.943,
+     "cap": "**Elastic:** **[HL] Country M** depreciates **12%**. At **6 months**: **|−0.35| + |−0.40| = 0.75 < 1** (CA **worsens**). At **18 months**: **|−0.80| + |−0.65| = 1.45 > 1** (CA **improves** — classic **J-curve**!).",
+     "who": "elast"
+    },
+    {
+     "id": "trap",
+     "start": 337.223,
+     "end": 349.169,
+     "cap": "**Policy:** **[HL]** Commodity exporters (oil, cocoa) with inelastic exports and essential imports can stay **< 1** even long run — their J-curve never recovers! **Japan's 2022–2024 Yen slump** also brought sharp import-cost lags.",
+     "who": "macro"
+    }
+   ]
+  },
+  {
+   "id": "devind",
+   "title": "4.7–4.8 Growth, HDI, IHDI, GII & MPI",
+   "short": "4.7-4.8 Indicators",
+   "card": true,
+   "start": 350.069,
+   "end": 436.943,
+   "lines": [
+    {
+     "id": "contrast",
+     "start": 351.869,
+     "end": 366.184,
+     "cap": "**Ms Menon:** **Equatorial Guinea** (**>$18k**, ~60 yr life) vs **Costa Rica** (80+ yr, ~100% renewables): **growth** is GDP; **development** is **multidimensional** (Sen's **capabilities**, **17 UN SDGs**)!",
+     "who": "ms_menon"
+    },
+    {
+     "id": "single",
+     "start": 366.464,
+     "end": 380.779,
+     "cap": "**Curve:** **GNI = GDP + Net Factor Income from Abroad**. MNC profit repatriation leaves **GNI < GDP** (Ireland); remittances push **GNI > GDP**. Use **PPP** so cheaper local haircuts, rent, and food aren't understated!",
+     "who": "curve"
+    },
+    {
+     "id": "hdi",
+     "start": 381.059,
+     "end": 395.245,
+     "cap": "**Elastic:** **HDI (0–1, higher = better)** weights **three** equal pillars: **Health** (life expectancy), **Education** (mean & expected schooling), and **Standard of Living** (GNI/capita, PPP $). Limit: **ignores inequality, gender & ecology**!",
+     "who": "elast"
+    },
+    {
+     "id": "comp",
+     "start": 395.525,
+     "end": 409.563,
+     "cap": "**Devon:** **H-I-H Up; G-M-G Down**! Higher is better for **HDI**, **IHDI** (**IHDI ≤ HDI**), and **Happy Planet Index** (low footprint). **LOWER** is better for **GII**, **MPI**, and **Gini**!",
+     "who": "devon"
+    },
+    {
+     "id": "workedab",
+     "start": 409.843,
+     "end": 427.08,
+     "cap": "**Elastic:** **[SL] Country A vs B:** Country A's GNI (**$12,100**) lags GDP (**$15,200**) by **$3,100**; HDI **0.750 → IHDI 0.540** loses **28%**, GII **0.490**! Country B (**0.740 → 0.666**) loses only **10%**, GII **0.210** — far more inclusive!",
+     "who": "elast"
+    },
+    {
+     "id": "link",
+     "start": 427.36,
+     "end": 436.043,
+     "cap": "**Policy:** Oil enclaves show **growth without development** — yet sustaining **development without growth** is nearly impossible because universal clinics, clean water, and schools need a growing **tax base**!",
+     "who": "macro"
+    }
+   ]
+  },
+  {
+   "id": "barriers",
+   "title": "4.9 Poverty cycle & barriers",
+   "short": "4.9 Barriers",
+   "card": true,
+   "start": 436.943,
+   "end": 514.237,
+   "lines": [
+    {
+     "id": "cycle",
+     "start": 438.743,
+     "end": 452.183,
+     "cap": "**Curve:** The **Poverty Cycle**: **Low income** → **low savings & tax** → **low physical, human & natural investment** → **low productivity & weak growth** → trapping generations until schooling, health, credit, aid, or FDI breaks it!",
+     "who": "curve"
+    },
+    {
+     "id": "primary",
+     "start": 452.463,
+     "end": 466.82,
+     "cap": "**Elastic:** **Primary-product dependence** (copper, cocoa): inelastic **|PED| < 1** & **PES < 1** drive violent **price volatility**, while low **YED** worsens long-run **Terms of Trade** (**ToT = (P_X ÷ P_M) × 100**, **Prebisch–Singer**)!",
+     "who": "elast"
+    },
+    {
+     "id": "econbar",
+     "start": 467.1,
+     "end": 476.337,
+     "cap": "**Ms Menon:** Other **economic barriers**: weak **infrastructure & credit** (no collateral), large **informal sectors** & **capital flight**, inequality, and **external debt** (**Debt-Service Ratio = Debt Servicing ÷ Exports × 100**) crowding out schools!",
+     "who": "ms_menon"
+    },
+    {
+     "id": "instbar",
+     "start": 476.617,
+     "end": 487.647,
+     "cap": "**Policy:** **Institutional barriers**: weak **property rights & rule of law** block land collateral and investment; **corruption** drains merit goods; **conflict** destroys capital and sparks brain drain!",
+     "who": "macro"
+    },
+    {
+     "id": "socbar",
+     "start": 487.927,
+     "end": 500.876,
+     "cap": "**Devon:** **Gender inequality** wastes half a nation's human capital — educating women lifts wages, cuts **GII**, and funds child schooling! Add weak **merit goods**, landlocked freight costs, tropical disease, and **climate shocks**!",
+     "who": "devon"
+    },
+    {
+     "id": "binding",
+     "start": 501.156,
+     "end": 513.337,
+     "cap": "**Ms Menon:** Group barriers into **Economic, Institutional, and Social**, then pinpoint the **binding constraint**! **Botswana** escaped the resource curse after **1966** via property rights, anti-corruption, its **Pula Fund**, and health/schooling!",
+     "who": "ms_menon"
+    }
+   ]
+  },
+  {
+   "id": "strat",
+   "title": "4.10 Trade, FDI, aid & institutions",
+   "short": "4.10 Strategies",
+   "card": true,
+   "start": 514.237,
+   "end": 604.716,
+   "lines": [
+    {
+     "id": "trade",
+     "start": 516.037,
+     "end": 533.808,
+     "cap": "**Curve:** **ISI** shields infant firms yet breeds inefficiency; **Export Promotion** (**Vietnam's Đổi Mới >45% → <2%**) wins global scale — plus **diversification**, **ASEAN/AfCFTA** & **Fairtrade**!",
+     "who": "curve"
+    },
+    {
+     "id": "fdi",
+     "start": 534.088,
+     "end": 546.739,
+     "cap": "**Elastic:** **FDI & MNCs** (Samsung, Intel in Vietnam) fill **savings & FX gaps** (Financial credit), create jobs, and transfer tech — yet **profit repatriation** drains **Primary Income** and **transfer pricing** erodes tax!",
+     "who": "elast"
+    },
+    {
+     "id": "aid",
+     "start": 547.019,
+     "end": 561.397,
+     "cap": "**Ms Menon:** Split **humanitarian** vs **ODA**. **Tied aid** (**$400m ÷ 1.25 = $320m**) loses **20%**! **Multilateral/NGO** avoid ties (watch **Dutch Disease**); **HIPC** debt relief & **remittances** help too!",
+     "who": "ms_menon"
+    },
+    {
+     "id": "fininc",
+     "start": 561.677,
+     "end": 575.843,
+     "cap": "**Devon:** **Bangladesh's Grameen Bank** (Muhammad Yunus) pioneered collateral-free **microfinance** for rural women — cutting **GII**, though tiny loans can't build grids. **Kenya's M-Pesa** mobile banking lifted **~194,000 households (~2%)** out of extreme poverty!",
+     "who": "devon"
+    },
+    {
+     "id": "imfwb",
+     "start": 576.123,
+     "end": 589.541,
+     "cap": "**Policy:** **World Bank (IBRD/IDA)** funds **long-term development & poverty reduction** (roads, schools, clinics). **IMF** provides **short-term BoP crisis loans** — criticised when **austerity conditionality** cuts subsidies and deepens recessions!",
+     "who": "macro"
+    },
+    {
+     "id": "balance",
+     "start": 589.821,
+     "end": 603.816,
+     "cap": "**Ms Menon:** **IB Synthesis:** Pure **markets** risk inequality; pure **intervention** risks **government failure**. In **Country T** (**14%** girls' schooling), deploy **multilateral aid first** — then **FDI**!",
+     "who": "ms_menon"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 604.716,
+   "end": 697.909,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 606.516,
+     "end": 611.231,
+     "cap": "**Ms Menon:** Three Unit 4B memory hooks and six IB examiner traps — lock these in.",
+     "who": "ms_menon"
+    },
+    {
+     "id": "hooks",
+     "start": 611.511,
+     "end": 624.887,
+     "cap": "**Devon:** **T-I-I-F-S** (FX shifters)! **G-S-P-S** (Current Account)! And **H-I-H Up (HDI, IHDI, HPI) · G-M-G Down (GII, MPI, Gini)**!",
+     "who": "devon"
+    },
+    {
+     "id": "t1",
+     "start": 625.167,
+     "end": 639.375,
+     "cap": "**Curve:** Trap 1: generic **P/Q** forex axes, calling floating falls \"devaluation\", or shifting **D left** for imports! Label **USD per SGD**; floating **depreciates**; imports shift **S right**!",
+     "who": "curve"
+    },
+    {
+     "id": "t2",
+     "start": 639.655,
+     "end": 652.433,
+     "cap": "**Elastic:** Trap 2: claiming a CA deficit unbalances BoP, or misplacing remittances! **CA + KA + FA = 0**; **remittances** = **Secondary**, MNC profits = **Primary**, factories = **FDI**!",
+     "who": "elast"
+    },
+    {
+     "id": "t3",
+     "start": 652.713,
+     "end": 662.377,
+     "cap": "**Elastic:** Trap 3 **[HL]**: forgetting **absolute values** in Marshall–Lerner or expecting instant gains! Check **|PED_X| + |PED_M| > 1** — locked contracts cause the **J-curve** dip!",
+     "who": "elast"
+    },
+    {
+     "id": "t4",
+     "start": 662.657,
+     "end": 673.153,
+     "cap": "**Policy:** Trap 4: cheering higher **GII** or **MPI**, or equating GDP/capita with development! **GII & MPI** improve toward **0**; check **GNI, PPP, IHDI & HPI**!",
+     "who": "macro"
+    },
+    {
+     "id": "t5",
+     "start": 673.433,
+     "end": 686.169,
+     "cap": "**Devon:** Trap 5: lumping all aid together or mixing **IMF** and **World Bank**! Split humanitarian vs ODA and tied vs untied; **IMF** = **short-term BoP**, **World Bank** = **long-term development**!",
+     "who": "devon"
+    },
+    {
+     "id": "t6",
+     "start": 686.449,
+     "end": 697.009,
+     "cap": "**Ms Menon:** Trap 6: zero country examples in Paper 1(b) essays! Cite **MAS S$NEER, Japan Yen, Vietnam, M-Pesa, Grameen & Botswana**, and pair **markets with institutions**!",
+     "who": "ms_menon"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 697.909,
+   "end": 841.541,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 699.709,
+     "end": 705.853,
+     "cap": "**Devon:** Five rapid IB Unit 4B questions! Say each answer out loud before the timer closes.",
+     "who": "devon"
+    },
+    {
+     "id": "q1",
+     "start": 706.133,
+     "end": 715.605,
+     "cap": "**Curve:** Question 1 **[SL]**: Floating **1 GBP** rises **1.25 → 1.35 USD**. Name the change and percentage!",
+     "who": "curve"
+    },
+    {
+     "id": "a1",
+     "start": 719.885,
+     "end": 724.877,
+     "cap": "**Curve:** **Appreciation of 8%** (**((1.35 − 1.25) ÷ 1.25) × 100 = 8%**) — floating rates **appreciate**, NEVER revalue!",
+     "who": "curve"
+    },
+    {
+     "id": "q2",
+     "start": 725.157,
+     "end": 737.019,
+     "cap": "**Elastic:** Question 2 **[SL]**: Goods **−$40 bn**, Services **+$15 bn**, Primary **−$10 bn**, Secondary **+$7 bn**, Capital **+$2 bn**, Errors **0**. Find **CA** and **FA**!",
+     "who": "elast"
+    },
+    {
+     "id": "a2",
+     "start": 741.299,
+     "end": 746.397,
+     "cap": "**Elastic:** **CA = −$28 bn**! Since **CA + KA + FA = 0**, **FA = +$26 bn** surplus!",
+     "who": "elast"
+    },
+    {
+     "id": "q3",
+     "start": 746.677,
+     "end": 758.731,
+     "cap": "**Policy:** Question 3 **[HL]**: After depreciation, 6-month **PED_X = −0.35, PED_M = −0.40**; 18-month **−0.80, −0.65**. Predict the Current Account!",
+     "who": "macro"
+    },
+    {
+     "id": "a3",
+     "start": 763.011,
+     "end": 770.072,
+     "cap": "**Devon:** Short run **0.75 < 1** (deficit **worsens**); long run **1.45 > 1** (CA **improves**) — classic **J-curve**!",
+     "who": "devon"
+    },
+    {
+     "id": "q4",
+     "start": 770.352,
+     "end": 779.888,
+     "cap": "**Ms Menon:** Question 4 **[SL]**: **HDI = 0.640**, **IHDI = 0.480**. Find percentage inequality loss — and is **lower GII** better or worse?",
+     "who": "ms_menon"
+    },
+    {
+     "id": "a4",
+     "start": 784.168,
+     "end": 787.731,
+     "cap": "**Ms Menon:** **((0.640 − 0.480) ÷ 0.640) × 100 = 25% loss**! And a **lower GII** (toward **0**) is **better**!",
+     "who": "ms_menon"
+    },
+    {
+     "id": "q5",
+     "start": 788.011,
+     "end": 797.632,
+     "cap": "**Policy:** Question 5 **[SL]**: **$400 m** tied aid priced **25% above** world prices. Find its real value — and distinguish **IMF** vs **World Bank**!",
+     "who": "macro"
+    },
+    {
+     "id": "a5",
+     "start": 801.912,
+     "end": 809.379,
+     "cap": "**Policy:** **400 ÷ 1.25 = $320 million**! **IMF** = short-term **BoP stability**; **World Bank** = long-term **development**!",
+     "who": "macro"
+    },
+    {
+     "id": "outro",
+     "start": 809.659,
+     "end": 817.979,
+     "cap": "**Ms Menon:** Outstanding global economics. Open **Practise** for drills, flashcards, and AI-marked IB Paper 1, Paper 2, and HL Paper 3 questions!",
+     "who": "ms_menon"
+    },
+    {
+     "id": "sting1",
+     "start": 818.259,
+     "end": 829.629,
+     "cap": "**Curve:** Five out of five, Devon! Forex axes locked on **USD per SGD**, BoP at zero, **J-curve** nailed, and **GII** pointing down!",
+     "who": "curve"
+    },
+    {
+     "id": "sting2",
+     "start": 829.909,
+     "end": 840.341,
+     "cap": "**Devon:** Wait — if I buy Tokyo ramen when the Yen drops, is that FDI? Nope — Services tourism debit! Unit 4B done, see you at the IB exams!",
+     "who": "devon"
+    }
+   ]
+  }
+ ],
+ "total": 841.541
+}

@@ -1,0 +1,535 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "No Free Lunch",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 64.207,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 10.883,
+     "cap": "IB Econ Room E1, Singapore. IB DP Economics opens with **Unit 1: Introduction to Economics** (SL & HL core).",
+     "who": "narr"
+    },
+    {
+     "id": "devon1",
+     "start": 11.163,
+     "end": 20.933,
+     "cap": "**Devon:** Grade my sheet, Ms Menon! Public schools are free goods, cash is capital, and moving inside a PPC to the curve is potential growth. Easy 7?",
+     "who": "devon"
+    },
+    {
+     "id": "menon1",
+     "start": 21.213,
+     "end": 27.165,
+     "cap": "**Ms Menon:** Three IB examiner traps in nine seconds, Devon — SL and HL marks gone on sight.",
+     "who": "ms_menon"
+    },
+    {
+     "id": "curve1",
+     "start": 27.445,
+     "end": 36.555,
+     "cap": "**Curve:** Interior to boundary is **actual growth**! **Potential growth** shifts the whole **PPC** outward — and never label PPC axes Price and Quantity!",
+     "who": "curve"
+    },
+    {
+     "id": "elast1",
+     "start": 36.835,
+     "end": 46.264,
+     "cap": "**Elastic:** State schools and healthcare are free at the point of use, yet they are **economic goods** with an **opportunity cost**! And **capital** means physical machinery, not cash.",
+     "who": "elast"
+    },
+    {
+     "id": "macro1",
+     "start": 46.544,
+     "end": 55.248,
+     "cap": "**Policy:** Unit 1 builds your toolkit: **PPC**, **circular flow**, **positive vs normative** analysis, the **9 Key Concepts**, and four centuries of thought.",
+     "who": "macro"
+    },
+    {
+     "id": "devon2",
+     "start": 55.528,
+     "end": 59.325,
+     "cap": "**Devon:** Wait — hold the camera — can I erase that before my IA check-in?",
+     "who": "devon"
+    },
+    {
+     "id": "title",
+     "start": 59.605,
+     "end": 62.507,
+     "cap": "**CETERIS PANIC** — Episode 1: No Free Lunch.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "scarcity",
+   "title": "1.1 Scarcity, opportunity cost & factors",
+   "short": "1.1 Scarcity & FoP",
+   "card": true,
+   "start": 64.207,
+   "end": 160.725,
+   "lines": [
+    {
+     "id": "problem",
+     "start": 66.007,
+     "end": 73.004,
+     "cap": "**Ms Menon:** **Scarcity** means finite resources meet infinite wants — forcing societies to answer **what**, **how**, and **for whom** to produce.",
+     "who": "ms_menon"
+    },
+    {
+     "id": "opcost",
+     "start": 73.284,
+     "end": 90.735,
+     "cap": "**Curve:** **Opportunity cost** is strictly the **next best alternative foregone**. On Singapore's **~735 km²**, building a coastal port or Changi Terminal 5 instead of BTO housing or an eco-park carries real opportunity cost even on state land!",
+     "who": "curve"
+    },
+    {
+     "id": "freegood",
+     "start": 91.015,
+     "end": 107.313,
+     "cap": "**Elastic:** **Economic goods** are scarce with opportunity cost — phones, piped water, zero-priced NHS or public schools. **Free goods** like sunlight, seawater, or unpolluted air have zero opportunity cost — though urban clean air now needs scarce abatement!",
+     "who": "elast"
+    },
+    {
+     "id": "factors",
+     "start": 107.593,
+     "end": 121.673,
+     "cap": "**Ms Menon:** Four **factors of production** (**CELL → R-W-I-P**): **Land** earns **Rent**; **Labour** (effort plus **human capital** training) earns **Wages**; **Capital** earns **Interest**; **Entrepreneurship** (organising, innovating, bearing risk) earns **Profit**.",
+     "who": "ms_menon"
+    },
+    {
+     "id": "capital",
+     "start": 121.953,
+     "end": 124.94,
+     "cap": "**Devon:** Wait — so bank cash and shares aren't physical capital?",
+     "who": "devon"
+    },
+    {
+     "id": "capfix",
+     "start": 125.22,
+     "end": 140.879,
+     "cap": "**Elastic:** Right! **Capital** means human-made physical assets making other goods — machines, factories, ports, software, roads. Money is only a medium of exchange! Factor incomes sum to **Y = Rent + Wages + Interest + Profit**.",
+     "who": "elast"
+    },
+    {
+     "id": "concepts",
+     "start": 141.159,
+     "end": 159.825,
+     "cap": "**Policy:** Weave the **9 Key Concepts** into essays: **Scarcity, Sustainability**; **Choice, Change**; **Efficiency, Equity, Economic well-being**; **Interdependence, Intervention**. SL: P1 **30%**, P2 **40%**, IA **30%**; HL: P1 **20%**, P2 **30%**, P3 **30%**, IA **20%**.",
+     "who": "macro"
+    }
+   ]
+  },
+  {
+   "id": "ppc",
+   "title": "1.1 The PPC & opportunity cost math",
+   "short": "1.1 The PPC",
+   "card": true,
+   "start": 160.725,
+   "end": 268.999,
+   "lines": [
+    {
+     "id": "define",
+     "start": 162.525,
+     "end": 177.587,
+     "cap": "**Curve:** A **Production Possibilities Curve (PPC)** shows the **maximum combinations of two goods** producible when resources are **fully and efficiently employed** at fixed technology. Label both axes with specific goods — **Capital** vs **Consumer Goods**!",
+     "who": "curve"
+    },
+    {
+     "id": "points",
+     "start": 177.867,
+     "end": 189.899,
+     "cap": "**Ms Menon:** Points **on** the curve (A, B, C) are **productively efficient**. Interior **U** shows **unemployed resources**: moving north-east to the curve is **actual growth** with **zero** opportunity cost! Exterior **X** is unattainable.",
+     "who": "ms_menon"
+    },
+    {
+     "id": "shifts",
+     "start": 190.179,
+     "end": 205.304,
+     "cap": "**Curve:** An outward shift **PPC₁ → PPC₂** shows **potential growth** from more factor **quantity**, higher **quality** (training, investment), or better **technology**. War, disaster, emigration, or depreciation shift the curve **inward**.",
+     "who": "curve"
+    },
+    {
+     "id": "concave",
+     "start": 205.584,
+     "end": 224.485,
+     "cap": "**Elastic:** Per-unit **OC = Units sacrificed ÷ Units gained**. On a **bowed-out (concave)** PPC: **A (0, 100) → B (20, 90)** gives **10 ÷ 20 = 0.5** capital goods per consumer good; **C (40, 70) → D (60, 40)** gives **30 ÷ 20 = 1.5**!",
+     "who": "elast"
+    },
+    {
+     "id": "whyinc",
+     "start": 224.765,
+     "end": 238.205,
+     "cap": "**Devon:** Opportunity cost tripled (**0.5 → 1.5**) because factors are specialised — moving civil engineers to ports is easy, but pulling specialist biomedical engineers out of healthcare crushes healthcare output!",
+     "who": "devon"
+    },
+    {
+     "id": "linear",
+     "start": 238.485,
+     "end": 252.949,
+     "cap": "**Curve:** A **linear** PPC needs **perfectly adaptable** factors, keeping opportunity cost **constant**: with max **80 laptops** or **200 smartphones**, 1 laptop always costs **200 ÷ 80 = 2.5 smartphones**!",
+     "who": "curve"
+    },
+    {
+     "id": "growth",
+     "start": 253.229,
+     "end": 268.099,
+     "cap": "**Policy:** Country **Alpha** (high capital goods today) expands net capital above depreciation, shifting its PPC further outward in ten years than **Beta** (high consumer goods) — an **intertemporal trade-off**. Even a **pivotal** solar-tech shift frees workers to raise both goods!",
+     "who": "macro"
+    }
+   ]
+  },
+  {
+   "id": "flow",
+   "title": "1.1 Circular flow & economic systems",
+   "short": "1.1 Circular Flow",
+   "card": true,
+   "start": 268.999,
+   "end": 381.773,
+   "lines": [
+    {
+     "id": "twosec",
+     "start": 270.799,
+     "end": 287.119,
+     "cap": "**Curve:** In the **two-sector model**, **households** supply factors to **firms** for factor incomes and spend them on **consumer expenditure (C)**. **Real** and **money flows** run opposite, giving **National Output ≡ Income (Y) ≡ Expenditure**!",
+     "who": "curve"
+    },
+    {
+     "id": "fivesec",
+     "start": 287.399,
+     "end": 302.631,
+     "cap": "**Policy:** Add banks, government, and trade for the **five-sector model**: **Leakages (W = S + T + M)** — **Savings, Taxation, Imports** (**STM**) — drain income; **Injections (J = I + G + X)** — **Investment, Government spending, Exports** (**IGX**) — add spending!",
+     "who": "macro"
+    },
+    {
+     "id": "balance",
+     "start": 302.911,
+     "end": 318.74,
+     "cap": "**Ms Menon:** Equilibrium needs **aggregate** balance (**I + G + X = S + T + M**), NOT S = I, T = G, M = X separately! **J > W** expands income; **J < W** — like hoarding **$20 billion** in idle savings — leaves unsold stock and **contracts** income.",
+     "who": "ms_menon"
+    },
+    {
+     "id": "workex",
+     "start": 319.02,
+     "end": 336.961,
+     "cap": "**Elastic:** Worked example! **S = $45 bn, T = $60 bn, M = $35 bn** → **W = $140 bn**. **I = $50 bn, G = $55 bn, X = $50 bn** → **J = $155 bn**. Net flow **155 − 140 = +$15 bn** → **expands** despite a budget surplus (**T = 60 > G = 55**)!",
+     "who": "elast"
+    },
+    {
+     "id": "covid",
+     "start": 337.241,
+     "end": 351.385,
+     "cap": "**Devon:** During **2020 COVID-19 lockdowns**, precautionary **S** jumped while **X** and **I** plunged — so governments injected massive **G** (Singapore's five Resilience and Fortitude budgets) to stop contraction!",
+     "who": "devon"
+    },
+    {
+     "id": "systems",
+     "start": 351.665,
+     "end": 366.577,
+     "cap": "**Ms Menon:** **Free-market** systems use private property and the **price mechanism** (choice, innovation, efficiency — yet pollution, monopolies, inequality). **Centrally planned** systems use state quotas (basic needs, lower inequality — yet shortages, bureaucracy, weak incentives).",
+     "who": "ms_menon"
+    },
+    {
+     "id": "mixed",
+     "start": 366.857,
+     "end": 380.873,
+     "cap": "**Policy:** Every modern economy is **mixed** — Singapore, USA, Sweden, China. Singapore blends free trade with **HDB** (>75% resident households), state land, **CPF**, and **Temasek/GIC** — always watching for **government failure**!",
+     "who": "macro"
+    }
+   ]
+  },
+  {
+   "id": "method",
+   "title": "1.2 Positive, normative & ceteris paribus",
+   "short": "1.2 Methodology",
+   "card": true,
+   "start": 381.773,
+   "end": 473.105,
+   "lines": [
+    {
+     "id": "science",
+     "start": 383.573,
+     "end": 395.179,
+     "cap": "**Ms Menon:** As a **social science** studying human behaviour, economics **observes** patterns, builds simplified **models**, derives **predictions**, and tests for **refutability** — constantly revising since nations aren't controlled labs.",
+     "who": "ms_menon"
+    },
+    {
+     "id": "ceteris",
+     "start": 395.459,
+     "end": 410.627,
+     "cap": "**Curve:** **Ceteris paribus** — Latin for **\"all other things being equal\"** — holds confounding factors like weather and income constant to isolate one causal link, like higher coffee prices cutting quantity demanded. Critiquing it earns top IB evaluation marks!",
+     "who": "curve"
+    },
+    {
+     "id": "posnorm",
+     "start": 410.907,
+     "end": 430.853,
+     "cap": "**Elastic:** **Positive statements** describe **what is, was, or will be** — empirically **testable**, whether true OR false! Even \"Unemployment in Japan is 50%\" or a 15% wage rise cutting retail jobs by 3% is **positive**. **Normative statements** are untestable **value judgements** (should, ought, fair, too high)!",
+     "who": "elast"
+    },
+    {
+     "id": "wealth",
+     "start": 431.133,
+     "end": 446.813,
+     "cap": "**Devon:** Split the minister's quote! **\"Introducing a 2% wealth tax on assets above $10 million will raise $4 billion annually\"** is **positive** (testable even if receipts are $2.5 bn). **\"…we should implement it immediately to create a fairer society.\"** is **normative**!",
+     "who": "devon"
+    },
+    {
+     "id": "equity",
+     "start": 447.093,
+     "end": 460.533,
+     "cap": "**Policy:** **Equality** is **positive** and measurable — sameness, like a flat **$1,000** tax (tracked by the **Gini coefficient**). **Equity** is **normative** — **fairness**. **Progressive taxes** and **means-tested bursaries** treat people unequally for equity!",
+     "who": "macro"
+    },
+    {
+     "id": "policy",
+     "start": 460.813,
+     "end": 472.205,
+     "cap": "**Ms Menon:** Economists can agree **positively** that a sugar tax cuts soda sales by **12%** while hitting lower incomes harder, yet disagree **normatively** on whether the health gain outweighs the regressive burden!",
+     "who": "ms_menon"
+    }
+   ]
+  },
+  {
+   "id": "thought",
+   "title": "1.2 Evolution of economic thought",
+   "short": "1.2 Economic Thought",
+   "card": true,
+   "start": 473.105,
+   "end": 590.509,
+   "lines": [
+    {
+     "id": "smith",
+     "start": 474.905,
+     "end": 489.007,
+     "cap": "**Ms Menon:** **18th century:** **Adam Smith** (The Wealth of Nations, **1776**) challenged mercantilism with **laissez-faire**, **division of labour** (his **pin factory**), and the **Invisible Hand** — yet backed defence, justice, infrastructure, education, and curbing monopolies!",
+     "who": "ms_menon"
+    },
+    {
+     "id": "marx",
+     "start": 489.287,
+     "end": 506.908,
+     "cap": "**Curve:** **19th century:** **Marginalists** (Jevons, Menger, Walras, Marshall) built **marginal utility**, and **Say's Law** claimed **\"supply creates its own demand\"** at full employment. **Karl Marx** (Das Kapital, **1867**) countered that capitalists capture **surplus value**, driving crises.",
+     "who": "curve"
+    },
+    {
+     "id": "keynes",
+     "start": 507.188,
+     "end": 523.252,
+     "cap": "**Policy:** **20th century (1930s):** **25%** US Great Depression unemployment broke classical Say's Law! **John Maynard Keynes** (The General Theory, **1936**) argued **aggregate demand** drives output: **sticky downward wages** and weak **animal spirits** justify active **fiscal stimulus**!",
+     "who": "macro"
+    },
+    {
+     "id": "monet",
+     "start": 523.532,
+     "end": 539.852,
+     "cap": "**Elastic:** **1970s–1980s:** Oil shocks caused **stagflation** (high inflation plus high unemployment). **Milton Friedman** (Monetarism), **Friedrich Hayek**, and **Robert Lucas** (New Classical) blamed excess money growth and lags, reviving **laissez-faire**, deregulation, and privatisation.",
+     "who": "elast"
+    },
+    {
+     "id": "behav",
+     "start": 540.132,
+     "end": 556.964,
+     "cap": "**Devon:** **21st century — Behavioural Economics!** **Kahneman, Tversky, and Thaler** replaced rational **Homo economicus** with **bounded rationality**, **self-control**, **selfishness**, and biases. **UK 2012 opt-out pension nudges** jumped participation from **~55%** to **~88%**!",
+     "who": "devon"
+    },
+    {
+     "id": "doughnut",
+     "start": 557.244,
+     "end": 574.353,
+     "cap": "**Policy:** **Sustainability:** Rejecting linear **\"take–make–dispose\"**, the **Circular Economy** repairs and recycles (**Fairphone**, **EU Right-to-Repair**). **Kate Raworth's Doughnut (2017)** seeks a **\"safe and just space for humanity\"** between an inner **social foundation** and an outer **ecological ceiling** — adopted by **Amsterdam (2020)**!",
+     "who": "macro"
+    },
+    {
+     "id": "crisis",
+     "start": 574.633,
+     "end": 589.609,
+     "cap": "**Ms Menon:** AO3 contrast in a **12% unemployment**, high-carbon recession: **Classical** waits for falling wages; **Keynesian** boosts AD via fiscal stimulus; **Doughnut/Circular** deploys **green regenerative stimulus** (transit, retrofits, recycling) inside planetary boundaries!",
+     "who": "ms_menon"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 590.509,
+   "end": 678.604,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 592.309,
+     "end": 596.875,
+     "cap": "**Ms Menon:** Four Unit 1 memory hooks and six IB examiner traps — lock these in.",
+     "who": "ms_menon"
+    },
+    {
+     "id": "hooks",
+     "start": 597.155,
+     "end": 613.325,
+     "cap": "**Devon:** **CELL → R-W-I-P**! **STM** leakages vs **IGX** injections! **9 Key Concepts** (2S, 2C, 3E, 2I)! And **18-Smith · 19-Marg/Marx · 20-Keynes/Mon · 21-Behav/Doughnut**!",
+     "who": "devon"
+    },
+    {
+     "id": "t1",
+     "start": 613.605,
+     "end": 622.928,
+     "cap": "**Elastic:** Trap 1: calling zero-priced public schools or NHS **free goods**, or calling cash **capital**! They're **economic goods**; physical **capital** earns **interest**!",
+     "who": "elast"
+    },
+    {
+     "id": "t2",
+     "start": 623.208,
+     "end": 633.597,
+     "cap": "**Curve:** Trap 2: labelling PPC axes **Price and Quantity**, or drawing a straight line for increasing opportunity cost! Label two goods and curve it **concave**!",
+     "who": "curve"
+    },
+    {
+     "id": "t3",
+     "start": 633.877,
+     "end": 643.563,
+     "cap": "**Ms Menon:** Trap 3: saying opportunity cost is \"all foregone options\" (strictly the **next best alternative**), or confusing **actual growth** (U → curve) with **potential growth** (outward shift)!",
+     "who": "ms_menon"
+    },
+    {
+     "id": "t4",
+     "start": 643.843,
+     "end": 654.787,
+     "cap": "**Policy:** Trap 4: requiring **S = I, T = G, M = X** individually — only total **I + G + X = S + T + M** matters! And real flows run opposite to money flows!",
+     "who": "macro"
+    },
+    {
+     "id": "t5",
+     "start": 655.067,
+     "end": 665.456,
+     "cap": "**Elastic:** Trap 5: calling false or future-tense statements **normative**, or mixing up **equity** and **equality**! Positive means **testable**; **equality** is sameness, **equity** is fairness!",
+     "who": "elast"
+    },
+    {
+     "id": "t6",
+     "start": 665.736,
+     "end": 677.704,
+     "cap": "**Devon:** Trap 6: calling **Adam Smith** zero-government or **Keynes** central planning! Smith backed defence and infrastructure; Keynes stabilised mixed capitalism — weave in the **9 Key Concepts**!",
+     "who": "devon"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 678.604,
+   "end": 831.623,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 680.404,
+     "end": 685.801,
+     "cap": "**Devon:** Five rapid IB Unit 1 questions! Call out each answer before the timer closes.",
+     "who": "devon"
+    },
+    {
+     "id": "q1",
+     "start": 686.081,
+     "end": 697.495,
+     "cap": "**Curve:** Question 1: On a bowed-out PPC, moving **C (40 consumer, 70 capital) → D (60 consumer, 40 capital)**, find the **per-unit opportunity cost** of 1 consumer good!",
+     "who": "curve"
+    },
+    {
+     "id": "a1",
+     "start": 701.775,
+     "end": 712.719,
+     "cap": "**Curve:** Sacrifice **70 − 40 = 30** capital goods for **60 − 40 = 20** consumer goods → **30 ÷ 20 = 1.5 capital goods** per consumer good!",
+     "who": "curve"
+    },
+    {
+     "id": "q2",
+     "start": 712.999,
+     "end": 719.121,
+     "cap": "**Elastic:** Question 2: Why is state-funded healthcare or public schooling an **economic good**, NOT a free good?",
+     "who": "elast"
+    },
+    {
+     "id": "a2",
+     "start": 723.401,
+     "end": 731.252,
+     "cap": "**Elastic:** Free at the point of use, yet it uses scarce doctors, teachers, buildings, and tax revenue — creating a real **opportunity cost**!",
+     "who": "elast"
+    },
+    {
+     "id": "q3",
+     "start": 731.532,
+     "end": 743.457,
+     "cap": "**Policy:** Question 3: Given **S = $30 bn, T = $50 bn, M = $40 bn**, and **I = $35 bn, G = $45 bn, X = $25 bn**, find net flow **(I + G + X) − (S + T + M)** and whether income expands or contracts!",
+     "who": "macro"
+    },
+    {
+     "id": "a3",
+     "start": 747.737,
+     "end": 757.444,
+     "cap": "**Devon:** Injections **35 + 45 + 25 = $105 bn**; leakages **30 + 50 + 40 = $120 bn** → Net flow **105 − 120 = −$15 bn**, so national income **contracts**!",
+     "who": "devon"
+    },
+    {
+     "id": "q4",
+     "start": 757.724,
+     "end": 769.884,
+     "cap": "**Ms Menon:** Question 4: Is **\"Raising Singapore's carbon tax from S$25 to S$45 per tonne of CO₂ will reduce industrial carbon emissions, ceteris paribus.\"** positive or normative — and why?",
+     "who": "ms_menon"
+    },
+    {
+     "id": "a4",
+     "start": 774.164,
+     "end": 781.289,
+     "cap": "**Ms Menon:** **Positive!** Even in future tense, it makes an objective, empirically **testable** prediction under ceteris paribus, with no value judgement!",
+     "who": "ms_menon"
+    },
+    {
+     "id": "q5",
+     "start": 781.569,
+     "end": 788.652,
+     "cap": "**Policy:** Question 5: Who overturned **Say's Law** in The General Theory (**1936**), and what two rings define **Kate Raworth's Doughnut Economy**?",
+     "who": "macro"
+    },
+    {
+     "id": "a5",
+     "start": 792.932,
+     "end": 803.535,
+     "cap": "**Policy:** **John Maynard Keynes** (sticky wages & deficient AD justify fiscal stimulus); Raworth's Doughnut balances an inner **social foundation** with an outer **ecological ceiling**!",
+     "who": "macro"
+    },
+    {
+     "id": "outro",
+     "start": 803.815,
+     "end": 810.855,
+     "cap": "**Ms Menon:** Sharp economic reasoning. Open **Practise** for drills, flashcards, and AI-marked IB Paper 1 and Paper 2 questions!",
+     "who": "ms_menon"
+    },
+    {
+     "id": "sting1",
+     "start": 811.135,
+     "end": 820.095,
+     "cap": "**Curve:** Five out of five, Devon! Zero Price-and-Quantity PPC axes, physical capital locked, positive split from normative — fully exam-ready!",
+     "who": "curve"
+    },
+    {
+     "id": "sting2",
+     "start": 820.375,
+     "end": 830.423,
+     "cap": "**Devon:** Wait — I almost wrote that Adam Smith invented the Doughnut Economy using a free lunch! Erasing fast — see you in Unit 2A: Markets and Elasticity!",
+     "who": "devon"
+    }
+   ]
+  }
+ ],
+ "total": 831.623
+}
