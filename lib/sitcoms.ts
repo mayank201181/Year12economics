@@ -8,6 +8,7 @@ export interface SitcomInfo {
   dek: string;
   minutes: number;
   chapters: number;
+  youtubeId?: string;
 }
 
 export const SITCOMS: Record<string, SitcomInfo> = {
@@ -17,7 +18,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "No Free Lunch",
     "dek": "Devon calls state schools free goods, labels cash as capital, and plots Price on a PPC, so Ms Menon, Curve, Elastic and Policy rebuild scarcity, opportunity cost, circular flow, methodology, the 9 Key Concepts and four centuries of thought — eight scenes.",
     "minutes": 14,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "vQPVjQhTcio"
   },
   "2a-markets-elasticities-gov": {
     "href": "/lessons/sitcom-2a-markets-elasticities-gov.html",
@@ -25,7 +27,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Shift Happens",
     "dek": "Devon shifts the demand curve when only price changed, assumes PED stays constant along a straight line, and puts a rent ceiling above equilibrium, so Ms Menon, Curve, Elastic and Policy rebuild markets, social surplus, HL behavioural economics, elasticities, price controls, indirect taxes and subsidies — nine scenes.",
     "minutes": 14,
-    "chapters": 9
+    "chapters": 9,
+    "youtubeId": "RTHMIAUofoo"
   },
   "2b-market-failure-power": {
     "href": "/lessons/sitcom-2b-market-failure-power.html",
@@ -33,7 +36,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Who Pays for the Smog?",
     "dek": "Devon calls state hospitals pure public goods, aims his welfare loss triangle the wrong way, and reads monopoly price off MC = MR, so Ms Menon, Curve, Elastic and Policy unpack externalities, common pool resources, public goods, asymmetric information, HL market power, game theory and equity — nine scenes.",
     "minutes": 14,
-    "chapters": 9
+    "chapters": 9,
+    "youtubeId": "IPYkeG7ARx8"
   },
   "3a-macro-activity-objectives": {
     "href": "/lessons/sitcom-3a-macro-activity-objectives.html",
@@ -41,7 +45,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Mind the Output Gap",
     "dek": "Devon adds state pensions into GDP, labels AD/AS axes P and Q, cheers disinflation as falling prices, and calls flat GST proportional, so Ms Menon, Curve, Elastic and Policy rebuild GDP, GNI, PPP, Monetarist vs Keynesian AD/AS, unemployment, CPI, HL debt and Phillips Curves, Lorenz/Gini, and HL tax calculations — nine scenes.",
     "minutes": 14,
-    "chapters": 9
+    "chapters": 9,
+    "youtubeId": "1koqmfFtYik"
   },
   "3b-macro-policies": {
     "href": "/lessons/sitcom-3b-macro-policies.html",
@@ -49,7 +54,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Pushing on a String",
     "dek": "Devon asks the central bank to cut income tax, confuses deficits with national debt, writes the multiplier as 1 over MPC, and ignores supply-side AD shifts, so Ms Menon, Curve, Elastic and Policy master monetary policy, HL money creation, fiscal budgets, automatic stabilizers, the HL Keynesian multiplier, crowding out, and supply-side reforms — nine scenes.",
     "minutes": 14,
-    "chapters": 9
+    "chapters": 9,
+    "youtubeId": "DkPOIYqDCLQ"
   },
   "4a-trade-integration": {
     "href": "/lessons/sitcom-4a-trade-integration.html",
@@ -57,7 +63,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Terms of Trade-Off",
     "dek": "Devon claims an absolute leader never gains from trade, drops consumer prices below world price under a subsidy, calls quota rents tax revenue, and gives Free Trade Areas a Common External Tariff, so Ms Menon, Curve, Elastic and Policy rebuild free trade, HL comparative advantage, tariffs, quotas, subsidies, protectionism evaluation, trading blocs, HL trade diversion, and the WTO — nine scenes.",
     "minutes": 14,
-    "chapters": 9
+    "chapters": 9,
+    "youtubeId": "zFOi1iqVtUA"
   },
   "4b-exchange-bop-development": {
     "href": "/lessons/sitcom-4b-exchange-bop-development.html",
