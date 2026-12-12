@@ -72,7 +72,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "No Economy Is an Island",
     "dek": "Devon says a floating currency devalued, labels forex axes P and Q, claims a Current Account deficit unbalances the Balance of Payments, and cheers a rising GII, so Ms Menon, Curve, Elastic and Policy rebuild exchange-rate regimes, MAS S$NEER, BoP accounting, HL Marshall-Lerner and the J-curve, HDI/IHDI/GII/MPI, the poverty cycle, and global development strategies — nine scenes.",
     "minutes": 14,
-    "chapters": 9
+    "chapters": 9,
+    "youtubeId": "B7Es6lPlntQ"
   },
   "5-hl-paper3-policy-quant": {
     "href": "/lessons/sitcom-5-hl-paper3-policy-quant.html",
@@ -80,6 +81,7 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Model Behaviour",
     "dek": "Devon subtracts a specific tax straight from c, multiplies gross income by the top tax bracket, subtracts raw CPI points, and writes a five-policy shopping list with zero data, so Ms Menon, Curve, Elastic and Policy rebuild HL Paper 3 linear markets, firm schedules, Real GDP, CPI, progressive taxes, multipliers, tariffs, forex, BoP and the Band 9–10 D-A-T-E-C Policy Recommendation — nine scenes.",
     "minutes": 14,
-    "chapters": 9
+    "chapters": 9,
+    "youtubeId": "E9FI2BR5Vw4"
   }
 };
